@@ -15,8 +15,8 @@ const MIN_INTERVAL_SEC = 30;   // 同じ人の連続投稿の間隔
 const MAX_PER_DAY = 20;        // 同じ人の1日の投稿数
 
 function env() {
-  const url = process.env.PFT_DB_URL || process.env.SUPABASE_URL;
-  const key = process.env.PFT_DB_KEY || process.env.SUPABASE_SERVICE_ROLE_KEY;
+  const url = (process.env.PFT_DB_URL || process.env.SUPABASE_URL || '').trim();
+  const key = (process.env.PFT_DB_KEY || process.env.SUPABASE_SERVICE_ROLE_KEY || '').trim();
   return url && key ? { url: url.replace(/\/$/, ''), key } : null;
 }
 

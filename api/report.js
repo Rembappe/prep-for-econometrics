@@ -5,8 +5,8 @@ const crypto = require('crypto');
 
 module.exports = async function handler(req, res) {
   res.setHeader('Cache-Control', 'no-store');
-  const url = (process.env.PFT_DB_URL || process.env.SUPABASE_URL || '').replace(/\/$/, '');
-  const key = process.env.PFT_DB_KEY || process.env.SUPABASE_SERVICE_ROLE_KEY;
+  const url = (process.env.PFT_DB_URL || process.env.SUPABASE_URL || '').trim().replace(/\/$/, '');
+  const key = (process.env.PFT_DB_KEY || process.env.SUPABASE_SERVICE_ROLE_KEY || '').trim();
   if (!url || !key) return res.status(503).json({ error: 'not_configured' });
   if (req.method !== 'POST') { res.setHeader('Allow', 'POST'); return res.status(405).json({ error: 'method' }); }
 
