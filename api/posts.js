@@ -2,7 +2,7 @@
 // GET  /api/posts?board=general            → 表示中の投稿一覧
 // POST /api/posts {board, parent_id, nickname, body, website}
 //
-// Vercel の環境変数：SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY, IP_SALT
+// Vercel の環境変数：PFT_DB_URL, PFT_DB_KEY, PFT_IP_SALT
 
 const crypto = require('crypto');
 
@@ -15,14 +15,14 @@ const MIN_INTERVAL_SEC = 30;   // 同じ人の連続投稿の間隔
 const MAX_PER_DAY = 20;        // 同じ人の1日の投稿数
 
 function env() {
-  const url = process.env.SUPABASE_URL || process.env.NEXT_PUBLIC_SUPABASE_URL;
-  const key = process.env.SUPABASE_SERVICE_ROLE_KEY;
+  const url = process.env.PFT_DB_URL || process.env.SUPABASE_URL;
+  const key = process.env.PFT_DB_KEY || process.env.SUPABASE_SERVICE_ROLE_KEY;
   return url && key ? { url: url.replace(/\/$/, ''), key } : null;
 }
 
 function ipHash(req) {
   const ip = String(req.headers['x-forwarded-for'] || req.socket?.remoteAddress || '').split(',')[0].trim();
-  return crypto.createHash('sha256').update((process.env.IP_SALT || 'prep-for-tests') + ip).digest('hex').slice(0, 32);
+  return crypto.createHash('sha256').update((process.env.PFT_IP_SALT || process.env.IP_SALT || 'prep-for-tests') + ip).digest('hex').slice(0, 32);
 }
 
 async function sb(cfg, path, opts = {}) {
