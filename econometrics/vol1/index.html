@@ -40,9 +40,9 @@ a{color:inherit}
 .crumbs a{display:inline-flex;align-items:center;min-height:44px;color:var(--ink2);text-decoration:none}
 .crumbs a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
 .crumbs [aria-current]{color:var(--ink)}
+.note{font-size:14px;color:var(--ink3);margin:16px 0 0;max-width:46em}
 .top h1{font-size:clamp(28px,4.2vw,40px);letter-spacing:-.01em}
 .lead{color:var(--ink2);max-width:46em;margin-top:16px;font-size:17px}
-.note{font-size:14px;color:var(--ink3);margin:16px 0 0;max-width:46em}
 .meta{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:24px;color:var(--ink2);font-size:14px}
 .meta span{display:inline-flex;align-items:center;gap:8px}
 .ic{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
@@ -74,21 +74,21 @@ a{color:inherit}
 <header class="top">
 <div class="wrap">
 <nav class="crumbs" aria-label="現在地"><a href="../../">Prep For Tests</a><span aria-hidden="true">›</span><a href="../">計量経済学I</a><span aria-hidden="true">›</span><span aria-current="page">vol.1</span></nav>
-<h1>計量経済学I　第5〜9回の復習ノート</h1>
-<p class="lead">計量経済学Iの第5〜9回（中心極限定理・仮説検定・信頼区間・重回帰）を、高校数学からつないで復習するための資料です。ゴールは、配布された演習問題を自力で解けるようになること。最初の第0章で、この先に出てくる記号と言葉を高校数学からつなぎ直します。そのあと各回を「解説 → 例題 → 練習」の順で進め、最後に配布された演習問題に挑戦します。</p>
-<p class="note">非公式・学生作成の復習資料です。講義資料や小テストの問題文は含みません。内容の誤りに気づいたらGoogleフォームでお知らせください。</p>
+<h1>計量経済学I　第5〜9回の復習と第2回小テスト対策</h1>
+<p class="lead">ゴールは、第2回小テスト演習の6問（各5択・正しいものをすべて選ぶ）を自力で解けるようになること。最初の第0章で、この先に出てくる記号と言葉を高校数学からつなぎ直します。そのあと各回を「解説 → 例題 → 練習」の順で進め、最後に本番形式の6問を解きます。</p>
+<p class="note">※非公式・学生作成の資料です。最後の演習問題6問は、授業で配布された「計量経済学I 第2回小テスト演習」（担当教員作成）の問題文を、出典を明記して掲載しています。内容の誤りに気づいたらGoogleフォームでお知らせください。</p>
 <div class="meta">
 <span><svg class="ic"><use href="#i-hash"/></svg>知らない記号が出たら、各章の冒頭にある記号リンクから第0章に戻れます</span>
 <span><svg class="ic"><use href="#i-alert"/></svg>つまずきやすい所には「ひとこと」を置いています</span>
 </div>
 <nav class="route" aria-label="学習の道筋">
 <div class="st" data-ch="ch0"><a href="#ch0"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">第0章</span><span class="t">記号と前提</span><span class="qq">高校数学と第1〜4回の復習</span></a></div>
-<div class="st" data-ch="ch5"><a href="#ch5"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">第5回</span><span class="t">標本平均のぶれ</span><span class="qq">この先すべての土台</span></a></div>
-<div class="st" data-ch="ch6"><a href="#ch6"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">第6回</span><span class="t">仮説検定</span><span class="qq">z検定・t検定・p値</span></a></div>
-<div class="st" data-ch="ch7"><a href="#ch7"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">第7回</span><span class="t">傾きの検定と信頼区間</span><span class="qq">残差・自由度・区間の幅</span></a></div>
-<div class="st soft" data-ch="ch8"><a href="#ch8"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">第8回</span><span class="t">推論の使い方</span><span class="qq">概要のみ</span></a></div>
-<div class="st" data-ch="ch9"><a href="#ch9"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">第9回</span><span class="t">重回帰</span><span class="qq">ダミー変数・補助回帰</span></a></div>
-<div class="st" data-ch="finish"><a href="#finish"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">仕上げ</span><span class="t">配布の演習問題に挑戦</span><span class="qq">解く手順と復習先</span></a></div>
+<div class="st" data-ch="ch5"><a href="#ch5"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">第5回</span><span class="t">標本平均のぶれ</span><span class="qq">問1〜4の土台</span></a></div>
+<div class="st" data-ch="ch6"><a href="#ch6"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">第6回</span><span class="t">仮説検定</span><span class="qq">問1・問2</span></a></div>
+<div class="st" data-ch="ch7"><a href="#ch7"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">第7回</span><span class="t">傾きの検定と信頼区間</span><span class="qq">問3・問4</span></a></div>
+<div class="st soft" data-ch="ch8"><a href="#ch8"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">第8回</span><span class="t">推論の使い方</span><span class="qq">出題なし。概要のみ</span></a></div>
+<div class="st" data-ch="ch9"><a href="#ch9"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">第9回</span><span class="t">重回帰</span><span class="qq">問5・問6</span></a></div>
+<div class="st" data-ch="test"><a href="#test"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">本番</span><span class="t">小テスト演習 6問</span><span class="qq">全問自力で</span></a></div>
 </nav>
 <div class="prog"><span id="progTxt">0 / 7 完了</span><span class="bar"><span id="progBar"></span></span></div>
 </div>
@@ -186,7 +186,7 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 <a href="#ch9" data-s="ch9">第9回 重回帰</a>
 <a href="#sheet" data-s="sheet">公式と分布表</a>
 <a href="#traps" data-s="traps">ひっかけ一覧</a>
-<a href="#finish" data-s="finish">仕上げ</a>
+<a href="#test" data-s="test">本番 6問</a>
 </nav>
 <main>
 
@@ -234,7 +234,7 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 
 <h3 id="s-norm"><svg class="ic"><use href="#i-book"/></svg>0-4　正規分布 N(<i>μ</i>, <i>σ</i>²) と Φ（ファイ）</h3>
 <p>正規分布は左右対称の山型の分布です。N(<i>μ</i>, <i>σ</i>²) と書いたら「中心が <i>μ</i>、分散が <i>σ</i>² の正規分布」。<i>Y</i> ~ N(<i>μ</i>, <i>σ</i>²) の「~」は「この分布に従う」と読みます。</p>
-<aside class="col"><svg class="ic"><use href="#i-alert"/></svg><div><b class="ct">つまずきポイント：カッコの2番目は分散</b><p>N(45, 4) の 4 は分散で、標準偏差は √4 = 2。試験でもよく狙われるところです。</p></div></aside>
+<aside class="col"><svg class="ic"><use href="#i-alert"/></svg><div><b class="ct">つまずきポイント：カッコの2番目は分散</b><p>N(45, 4) の 4 は分散で、標準偏差は √4 = 2。小テスト問2アはまさにここを聞いています。</p></div></aside>
 <p>連続な分布では、確率は<span class="str">曲線の下の面積</span>で表します。Pr(<i>a</i> ≤ <i>Y</i> ≤ <i>b</i>) は「<i>Y</i> が <i>a</i> 以上 <i>b</i> 以下になる確率」。Pr は probability の略で、高校の P( ) と同じです。</p>
 <h4>標準化</h4>
 <p>期待値を引いて標準偏差で割ると、どんな正規分布も「中心0・標準偏差1」の<span class="str">標準正規分布 N(0, 1)</span> になります。これを標準化といい、ふつう <i>Z</i> と書きます。</p>
@@ -318,7 +318,7 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 <section class="ch" id="ch5">
 <span class="num">第5回　中心極限定理と正規分布の性質</span>
 <h2>標本平均はどのくらいぶれるか</h2>
-<div class="tags"><span class="tag k">この先の計算すべての土台</span><span class="tag">目安 35分</span></div>
+<div class="tags"><span class="tag k">小テスト 問2ア・オ</span><span class="tag">問1〜4の計算の土台</span><span class="tag">目安 35分</span></div>
 <div class="syms"><span>この章の記号</span><a href="#s-sigma">Σ・バー・<i>S<sub>XX</sub></i></a><a href="#s-e">E・Var・sd</a><a href="#s-norm">N(<i>μ</i>, <i>σ</i>²)・Φ</a><a href="#s-hat">ハット</a><a href="#s-reg">回帰モデル</a></div>
 
 <div class="must">
@@ -409,7 +409,7 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 </ol>
 <details><summary>答えと解き方</summary><div class="ans">
 <p>(1) <i>X̄</i> = 3、ずれ −2, −1, 0, 1, 2、<i>S<sub>XX</sub></i> = 10。sd = 3/√10 ≈ <span class="str">0.949</span>。</p>
-<p>(2) ずれを2倍にすると二乗は4倍で <i>S<sub>XX</sub></i> = 40、√40 は √10 の2倍。sd ≈ 0.474 で<span class="str">半分</span>。第7回の「区間の幅」でも同じ計算を使います。</p>
+<p>(2) ずれを2倍にすると二乗は4倍で <i>S<sub>XX</sub></i> = 40、√40 は √10 の2倍。sd ≈ 0.474 で<span class="str">半分</span>。小テスト問3イと同じ構造。</p>
 </div></details>
 </div>
 <button class="donebtn" data-done="ch5" aria-pressed="false"><svg class="ic"><use href="#i-check"/></svg><span>第5回を完了にする</span></button>
@@ -419,7 +419,7 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 <section class="ch" id="ch6">
 <span class="num">第6回　仮説検定</span>
 <h2>観測された差は「偶然」で片づけられるか</h2>
-<div class="tags"><span class="tag k">z検定・t検定・p値・2種類の過誤</span><span class="tag">目安 50分</span></div>
+<div class="tags"><span class="tag k">小テスト 問1 全選択肢</span><span class="tag k">問2 全選択肢</span><span class="tag">目安 50分</span></div>
 <div class="syms"><span>この章の記号</span><a href="#s-norm">Φ・分位点 Φ<sup>−1</sup></a><a href="#s-hat">sd と se</a><a href="#s-misc">obs・|  |</a><a href="#s-pop">大文字と小文字</a></div>
 
 <div class="must">
@@ -434,7 +434,7 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 </div>
 <div class="over">
 <h4><svg class="ic"><use href="#i-eye"/></svg>概要だけでよい</h4>
-<p>検出力の計算式、必要な標本サイズの式、<i>t</i> 分布の式そのもの。まずは「有意水準を下げると第二種の過誤はどうなるか」という向きが分かれば十分です。</p>
+<p>検出力の計算式、必要な標本サイズの式、<i>t</i> 分布の式そのもの。小テストでは「有意水準を下げると第二種の過誤はどうなるか」の向きだけが問われます。</p>
 </div>
 
 <h3><svg class="ic"><use href="#i-book"/></svg>解説</h3>
@@ -450,7 +450,7 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 <tr><td>棄却する</td><td><i>H</i><sub>0</sub> を「ありえない」として退ける</td><td></td></tr>
 </tbody></table></div>
 <p>手順は「<i>H</i><sub>0</sub> が正しいとしたら、今回のデータはどのくらい起こりにくいか」を測り、起こりにくすぎれば棄却、です。</p>
-<aside class="col"><svg class="ic"><use href="#i-alert"/></svg><div><b class="ct">つまずきポイント：「棄却しない」≠「正しいと証明された」</b><p>裁判で証拠不十分なら無罪になりますが、無実が証明されたわけではありません。検定も同じで、棄却しないのは「<i>H</i><sub>0</sub> を退けるほどのずれがなかった」だけです。実際、同じデータで候補を少しずつ変えると、棄却されない候補はたくさんあります。どちらも「正しい」とは言えませんよね。</p></div></aside>
+<aside class="col"><svg class="ic"><use href="#i-alert"/></svg><div><b class="ct">つまずきポイント：「棄却しない」≠「正しいと証明された」</b><p>裁判で証拠不十分なら無罪になりますが、無実が証明されたわけではありません。検定も同じで、棄却しないのは「<i>H</i><sub>0</sub> を退けるほどのずれがなかった」だけです。実際、問1の設定では 60 点も 62 点も棄却されません。どちらも「正しい」とは言えませんよね。</p></div></aside>
 
 <h4>2. 統計量：候補から「ぶれ何個分」離れているか</h4>
 <p>まず <i>σ</i> が分かっている場合（<i>z</i> 検定）。例：<i>n</i> = 16 人、<i>σ</i> = 8、<i>H</i><sub>0</sub>: <i>μ</i> = 50、観測した平均 <i>ȳ</i> = 53.6。</p>
@@ -468,8 +468,8 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 <svg id="figTest" viewBox="0 0 720 280" role="img" aria-label="標準正規分布とt分布の棄却域"></svg>
 <figcaption>横軸：検定統計量の値、縦軸：確率密度。実線は N(0, 1)（濃い部分が5%の棄却域、境目 ±1.96）、破線は自由度4の <i>t</i> 分布（境目 ±2.776）。裾が厚いぶん境目が外側にある。</figcaption>
 </figure>
-<aside class="col"><svg class="ic"><use href="#i-alert"/></svg><div><b class="ct">つまずきポイント：<i>t</i><sub>0.975,15</sub> の読み方と自由度</b><p><i>t<sub>q</sub></i><sub>,<i>ν</i></sub> は「自由度 <i>ν</i>（ニュー）の <i>t</i> 分布で、左側の面積が <i>q</i> になる点」。<i>t</i><sub>0.975,15</sub> = 2.131 は「自由度15の5%臨界値」です。</p><p>母平均の検定の自由度は <b><i>n</i> − 1</b>。16人なら自由度15。問題文に自由度16の値が並んでいることもあるので、選び間違えないように。</p></div></aside>
-<p>同じ 2.0 でも判断が分かれることがあります。<i>z</i> = 2.0 は 1.960 を超えて棄却、<i>t</i> = 2.0（自由度15）は 2.131 を超えず棄却しない。<i>z</i> と <i>t</i> の違いを問われたら、まずここを思い出してください。</p>
+<aside class="col"><svg class="ic"><use href="#i-alert"/></svg><div><b class="ct">つまずきポイント：<i>t</i><sub>0.975,15</sub> の読み方と自由度</b><p><i>t<sub>q</sub></i><sub>,<i>ν</i></sub> は「自由度 <i>ν</i>（ニュー）の <i>t</i> 分布で、左側の面積が <i>q</i> になる点」。<i>t</i><sub>0.975,15</sub> = 2.131 は「自由度15の5%臨界値」です。</p><p>母平均の検定の自由度は <b><i>n</i> − 1</b>。問1は16人なので自由度15。問題文に自由度16の値もわざと並んでいるので、選び間違えないように。</p></div></aside>
+<p>同じ 2.0 でも判断が分かれることがあります。<i>z</i> = 2.0 は 1.960 を超えて棄却、<i>t</i> = 2.0（自由度15）は 2.131 を超えず棄却しない。小テスト問1のイとオはこの対比です。</p>
 
 <h4>4. なぜ <i>n</i> − 1 で割るのか</h4>
 <p>データ 3, 5, 7（<i>ȳ</i> = 5）で、仮に真の期待値が <i>μ</i> = 4 だったとします。</p>
@@ -480,7 +480,7 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 <tr><td>真の <i>μ</i> = 4 から</td><td class="r">1</td><td class="r">1</td><td class="r">9</td><td class="r">11</td></tr>
 </tbody></table></div>
 <p>本当は真の <i>μ</i> からのずれを使いたいのですが、<i>μ</i> は分からないので <i>ȳ</i> で代用します。ところが <i>ȳ</i> は「このデータに一番近い点」なので、そこから測ると必ず小さめに出ます。平均すると Σ(<i>Y<sub>i</sub></i> − <i>Ȳ</i>)² の期待値は <i>nσ</i>² ではなく (<i>n</i> − 1)<i>σ</i>² になることが分かっていて、<i>n</i> − 1 で割るとちょうど <i>σ</i>² になります。</p>
-<aside class="col"><svg class="ic"><use href="#i-bulb"/></svg><div><b class="ct">簡単に言うと</b><p><i>n</i> で割ると平均して (<i>n</i> − 1)/<i>n</i> 倍だけ小さく見積もる（16人なら 15/16 倍）。「平均的に真の値に一致する」ことを<b>不偏</b>といい、<i>n</i> − 1 で割ったものが不偏分散です。もう一つの見方：ずれの合計は必ず 0 なので、<i>n</i> 個のずれのうち自由に決まるのは <i>n</i> − 1 個。この個数が自由度です。</p></div></aside>
+<aside class="col"><svg class="ic"><use href="#i-bulb"/></svg><div><b class="ct">簡単に言うと</b><p><i>n</i> で割ると平均して (<i>n</i> − 1)/<i>n</i> 倍だけ小さく見積もる（問1エでは 15/16 倍）。「平均的に真の値に一致する」ことを<b>不偏</b>といい、<i>n</i> − 1 で割ったものが不偏分散です。もう一つの見方：ずれの合計は必ず 0 なので、<i>n</i> 個のずれのうち自由に決まるのは <i>n</i> − 1 個。この個数が自由度です。</p></div></aside>
 
 <h4>5. <i>p</i> 値</h4>
 <p><i>p</i> 値は「<i>H</i><sub>0</sub> が正しいとして標本を取り直したとき、今回と同じかそれ以上に候補から離れた統計量が出る確率」です。両側検定では左右両方の裾を足します。</p>
@@ -528,7 +528,7 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 
 <h3><svg class="ic"><use href="#i-target"/></svg>練習</h3>
 <div class="pr">
-<div class="lab"><svg class="ic"><use href="#i-target"/></svg>練習6-1　（<i>z</i> と <i>t</i> の比較）</div>
+<div class="lab"><svg class="ic"><use href="#i-target"/></svg>練習6-1　（小テスト問1と同じ構造）</div>
 <div class="given">9人の得点は独立に N(<i>μ</i>, <i>σ</i>²)。<i>ȳ</i> = 104、不偏標本分散の平方根 <i>s<sub>Y</sub></i> = 6。<i>H</i><sub>0</sub>: <i>μ</i> = 100 の両側検定。<br><i>t</i><sub>0.975,8</sub> = 2.306、<i>t</i><sub>0.975,9</sub> = 2.262、Φ<sup>−1</sup>(0.975) = 1.960、Φ<sup>−1</sup>(0.995) = 2.576。</div>
 <ol>
 <li><i>σ</i> 未知として、se(<i>Ȳ</i>)、<i>t</i><sub>obs</sub>、自由度を求め、5%で判断せよ。</li>
@@ -562,7 +562,7 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 <section class="ch" id="ch7">
 <span class="num">第7回　仮説検定から信頼区間へ</span>
 <h2>傾きの検定と、棄却されない候補の範囲</h2>
-<div class="tags"><span class="tag k">残差・自由度・信頼区間</span><span class="tag">目安 50分</span></div>
+<div class="tags"><span class="tag k">小テスト 問3 全選択肢</span><span class="tag k">問4 全選択肢</span><span class="tag">目安 50分</span></div>
 <div class="syms"><span>この章の記号</span><a href="#s-reg">回帰モデル・残差 <i>ê</i></a><a href="#s-hat">ハット・se</a><a href="#s-sigma"><i>S<sub>XX</sub></i></a><a href="#s-misc">∈・[<i>a</i>, <i>b</i>]・⇔</a></div>
 
 <div class="must">
@@ -588,7 +588,7 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 <svg id="figResid" viewBox="0 0 720 300" role="img" aria-label="誤差と残差の違い"></svg>
 <figcaption>横軸：<i>X</i>、縦軸：<i>Y</i>（例題7のデータ）。破線は説明用に仮定した「真の直線」1 + 1.8<i>X</i>、実線は OLS 直線 2.5 + 1.5<i>X</i>。<i>X</i> = 4 の点（<i>Y</i> = 10）では、真の直線からのずれ（誤差）は 1.8、OLS 直線からのずれ（残差）は 1.5。</figcaption>
 </figure>
-<aside class="col"><svg class="ic"><use href="#i-question"/></svg><div><b class="ct">なぜ <i>n</i> − 2 で割るのか</b><p>OLS 直線は同じデータに一番よく合うように高さと傾きを選んだ線なので、残差は誤差より小さめに出ます（第6回で <i>ȳ</i> から測るとずれが小さく出たのと同じ理由）。今回は高さ（切片）と傾きの2つをデータに合わせたので、残差には「合計が0」「<i>X</i> のずれとの積の合計が0」の2つの条件がかかり、自由に動けるのは <i>n</i> − 2 個。</p><p>結論：残差の二乗和の期待値は (<i>n</i> − 2)<i>σ</i>²。だから <i>n</i> − 2 で割ると <i>σ</i>² の不偏な見積もりになります。<i>n</i> で割ると小さすぎます。</p></div></aside>
+<aside class="col"><svg class="ic"><use href="#i-question"/></svg><div><b class="ct">なぜ <i>n</i> − 2 で割るのか</b><p>OLS 直線は同じデータに一番よく合うように高さと傾きを選んだ線なので、残差は誤差より小さめに出ます（第6回で <i>ȳ</i> から測るとずれが小さく出たのと同じ理由）。今回は高さ（切片）と傾きの2つをデータに合わせたので、残差には「合計が0」「<i>X</i> のずれとの積の合計が0」の2つの条件がかかり、自由に動けるのは <i>n</i> − 2 個。</p><p>結論：残差の二乗和の期待値は (<i>n</i> − 2)<i>σ</i>²。だから <i>n</i> − 2 で割ると <i>σ</i>² の不偏な見積もりになります。<i>n</i> で割ると小さすぎる（問4ウ）。</p></div></aside>
 <div class="eq"><i>s<sub>U</sub></i>² = <span class="fr"><span>Σ<i>ê<sub>i</sub></i>²</span><span><i>n</i> − 2</span></span>　　se(<span class="h"><i>β</i></span><sub>1</sub>) = <span class="fr"><span><i>s<sub>U</sub></i></span><span>√<i>S<sub>XX</sub></i></span></span><span class="rd"><i>s<sub>U</sub></i>：誤差の標準偏差 <i>σ</i> の見積もり。se(<span class="h"><i>β</i></span><sub>1</sub>)：傾きの推定値のぶれの見積もり（標準誤差）。</span></div>
 
 <h4>2. 母平均の検定とまったく同じ形</h4>
@@ -610,7 +610,7 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 <svg id="figCI" viewBox="0 0 720 200" role="img" aria-label="傾きの候補ごとの検定結果と信頼区間"></svg>
 <figcaption>横軸：傾きの候補 <i>b</i><sub>0</sub>。<span class="h"><i>β</i></span><sub>1</sub> = 0.9、se = 0.3、自由度30（練習7-1の数値）。濃い範囲が5%で棄却されない候補＝95%信頼区間 [0.287, 1.513]。0 は外なので棄却、1.5 は中なので棄却しない。</figcaption>
 </figure>
-<aside class="col"><svg class="ic"><use href="#i-bulb"/></svg><div><b class="ct">簡単に言うと</b><p>「区間の中の値」＝「5%で棄却されない候補」、「区間の外の値」＝「5%で棄却される候補」。検定の問題が区間で、区間の問題が検定で解けます。この往復はよく問われます。</p></div></aside>
+<aside class="col"><svg class="ic"><use href="#i-bulb"/></svg><div><b class="ct">簡単に言うと</b><p>「区間の中の値」＝「5%で棄却されない候補」、「区間の外の値」＝「5%で棄却される候補」。検定の問題が区間で、区間の問題が検定で解けます。問3のアとウはこの往復です。</p></div></aside>
 
 <h4>4. 「95%」が意味するもの</h4>
 <p>真の傾き <i>β</i><sub>1</sub> は決まった値です。変わるのは標本と、そこから作る区間の方です。同じやり方で標本を取り直して区間を作り続けると、そのうち約95%の区間が真の値を含む。「95%」はこの<span class="str">作り方の成功率</span>（被覆率）のことです。</p>
@@ -618,7 +618,7 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 <svg id="figCover" viewBox="0 0 720 380" role="img" aria-label="20回取り直した信頼区間"></svg>
 <figcaption>横軸：傾き、縦軸：何回目の標本か。真の傾き 1.5（縦の破線）のモデルから標本を20回作り直し、毎回95%信頼区間を作った模擬例。白丸の区間は真の値を外した回。</figcaption>
 </figure>
-<aside class="col"><svg class="ic"><use href="#i-alert"/></svg><div><b class="ct">つまずきポイント：観測した後の区間に「95%の確率」は使わない</b><p>一度計算して [0.38, 2.02] と決まった区間は、真の傾きを含んでいるか、いないかのどちらかです（上の図の1本1本）。「この区間が真の値を含む確率は95%」は誤り。正しくは「95%の確率で真の値を含むように作った手順で得た区間」です。</p><p>一方で「真の傾きが1.5のとき、区間が1.5を含む確率」と「<i>H</i><sub>0</sub>: <i>β</i><sub>1</sub> = 1.5 を5%で棄却しない確率」は同じ出来事を言い換えたもので、どちらも0.95です。</p></div></aside>
+<aside class="col"><svg class="ic"><use href="#i-alert"/></svg><div><b class="ct">つまずきポイント：観測した後の区間に「95%の確率」は使わない</b><p>一度計算して [0.38, 2.02] と決まった区間は、真の傾きを含んでいるか、いないかのどちらかです（上の図の1本1本）。「この区間が真の値を含む確率は95%」は誤り（問3オ）。正しくは「95%の確率で真の値を含むように作った手順で得た区間」です。</p><p>一方で「真の傾きが1.5のとき、区間が1.5を含む確率」と「<i>H</i><sub>0</sub>: <i>β</i><sub>1</sub> = 1.5 を5%で棄却しない確率」は同じ出来事を言い換えたもので、どちらも0.95です（問3エ）。</p></div></aside>
 
 <h4>5. 区間の幅を決めるもの</h4>
 <div class="eq">区間の幅 = 2 × <i>c</i> × <span class="fr"><span><i>s<sub>U</sub></i></span><span>√<i>S<sub>XX</sub></i></span></span></div>
@@ -630,7 +630,7 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 <tr><td><i>s<sub>U</sub></i> を2倍</td><td>分子が2倍</td><td>2倍</td></tr>
 <tr><td>信頼水準 95% → 99%</td><td>se は同じ、臨界値 <i>c</i> が大きくなる</td><td>広がる</td></tr>
 </tbody></table></div>
-<aside class="col"><svg class="ic"><use href="#i-alert"/></svg><div><b class="ct">つまずきポイント：ずれ2倍は <i>S<sub>XX</sub></i> 4倍</b><p><i>S<sub>XX</sub></i> は「ずれの<b>二乗</b>の合計」なので、ずれを2倍にすると4倍。se にはその平方根が入るので、結局 se は 1/2 倍。練習5-2と練習7-2はこの計算です。</p></div></aside>
+<aside class="col"><svg class="ic"><use href="#i-alert"/></svg><div><b class="ct">つまずきポイント：ずれ2倍は <i>S<sub>XX</sub></i> 4倍</b><p><i>S<sub>XX</sub></i> は「ずれの<b>二乗</b>の合計」なので、ずれを2倍にすると4倍。se にはその平方根が入るので、結局 se は 1/2 倍。問3イと練習5-2はこの計算です。</p></div></aside>
 
 <h3><svg class="ic"><use href="#i-pen"/></svg>例題</h3>
 <div class="ex">
@@ -655,7 +655,7 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 
 <h3><svg class="ic"><use href="#i-target"/></svg>練習</h3>
 <div class="pr">
-<div class="lab"><svg class="ic"><use href="#i-target"/></svg>練習7-1　（検定と区間の往復）</div>
+<div class="lab"><svg class="ic"><use href="#i-target"/></svg>練習7-1　（小テスト問3と同じ構造）</div>
 <div class="given">32人の正規回帰 <i>Y<sub>i</sub></i> = <i>β</i><sub>0</sub> + <i>β</i><sub>1</sub><i>X<sub>i</sub></i> + <i>U<sub>i</sub></i>（<i>σ</i> 未知）。<span class="h"><i>β</i></span><sub>1</sub> = 0.9、se(<span class="h"><i>β</i></span><sub>1</sub>) = 0.3。<br><i>t</i><sub>0.975,30</sub> = 2.042、<i>t</i><sub>0.975,31</sub> = 2.040、<i>t</i><sub>0.95,30</sub> = 1.697。</div>
 <ol>
 <li>自由度を答え、<i>H</i><sub>0</sub>: <i>β</i><sub>1</sub> = 0 を5%で検定せよ。</li>
@@ -704,7 +704,7 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 <section class="ch" id="ch8">
 <span class="num">第8回　統計的推論とモデルの活用</span>
 <h2>区間を判断に使う／曲がった関係でも推論できる／モデルの複雑さ</h2>
-<div class="tags"><span class="tag">概要をつかめば十分な回</span><span class="tag">第9回「線形射影」の前提</span><span class="tag">目安 15分</span></div>
+<div class="tags"><span class="tag">小テストの出題なし（補足資料にも演習なし）</span><span class="tag">第9回「線形射影」の前提</span><span class="tag">目安 15分</span></div>
 <div class="over">
 <h4><svg class="ic"><use href="#i-eye"/></svg>この回は全体が「概要だけでよい」</h4>
 <p>3つの話の結論だけ押さえれば十分です。2つ目の「線形射影」は第9回で使う言葉なので、意味だけは確認してください。</p>
@@ -746,7 +746,7 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 <section class="ch" id="ch9">
 <span class="num">第9回　重回帰の導入</span>
 <h2>「同じ群の中で比べる」をどう式にするか</h2>
-<div class="tags"><span class="tag k">ダミー変数・補助回帰・係数の読み方</span><span class="tag">目安 55分</span></div>
+<div class="tags"><span class="tag k">小テスト 問5 全選択肢</span><span class="tag k">問6 全選択肢</span><span class="tag">目安 55分</span></div>
 <div class="syms"><span>この章の記号</span><a href="#s-e">E・Cov</a><a href="#s-reg">回帰モデル・OLS</a><a href="#ch8">条件付き期待値・線形射影</a></div>
 
 <div class="must">
@@ -794,7 +794,7 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 <h4>4. <i>β</i><sub>2</sub>：平均点の差から「時間の差のぶん」を引く</h4>
 <div class="eq"><i>β</i><sub>2</sub> = (<i>μ</i><sub><i>Y</i>1</sub> − <i>μ</i><sub><i>Y</i>0</sub>) − <i>β</i><sub>1</sub>(<i>μ</i><sub><i>X</i>1</sub> − <i>μ</i><sub><i>X</i>0</sub>)　　<i>β</i><sub>0</sub> = <i>μ</i><sub><i>Y</i>0</sub> − <i>β</i><sub>1</sub><i>μ</i><sub><i>X</i>0</sub></div>
 <p>群の平均点の差には「群が違うこと」と「平均の補習時間が違うこと」の両方の効果が混ざっています。時間の差のぶん <i>β</i><sub>1</sub> × (時間差) を引くと、時間をそろえた群の差が残ります。</p>
-<aside class="col"><svg class="ic"><use href="#i-alert"/></svg><div><b class="ct">つまずきポイント：引く量の符号</b><p><b>講義</b>：高い群の方が時間が短い（時間差が負）、<i>β</i><sub>1</sub> &gt; 0 → 引く量が負 → <i>β</i><sub>2</sub> は平均点の差より<b>大きい</b>。</p><p><b>逆の場合</b>：高い群の方が時間が長い（時間差が正）、<i>β</i><sub>1</sub> &gt; 0 → 引く量が正 → <i>β</i><sub>2</sub> は平均点の差より<b>小さい</b>。</p><p><b>特例</b>：群の中で時間と得点が無関係（E[<i>X̃Ỹ</i>] = 0）なら <i>β</i><sub>1</sub> = 0 で、<i>β</i><sub>2</sub> は平均点の差そのもの。</p></div></aside>
+<aside class="col"><svg class="ic"><use href="#i-alert"/></svg><div><b class="ct">つまずきポイント：引く量の符号</b><p><b>講義</b>：高い群の方が時間が短い（時間差が負）、<i>β</i><sub>1</sub> &gt; 0 → 引く量が負 → <i>β</i><sub>2</sub> は平均点の差より<b>大きい</b>。</p><p><b>問5</b>：高い群の方が時間が長い（時間差が正）、<i>β</i><sub>1</sub> &gt; 0 → 引く量が正 → <i>β</i><sub>2</sub> は平均点の差より<b>小さい</b>。</p><p><b>特例</b>：群の中で時間と得点が無関係（E[<i>X̃Ỹ</i>] = 0）なら <i>β</i><sub>1</sub> = 0 で、<i>β</i><sub>2</sub> は平均点の差そのもの。</p></div></aside>
 
 <h4>5. 連続な変数でも同じ：「その事前得点なら普通はこのくらい」を引く</h4>
 <p>事前得点 <i>Z</i> が 0/1 ではなく点数（連続量）のときは、群の平均の代わりに「<i>Z</i> から直線で予測した値」を引きます。</p>
@@ -806,7 +806,7 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 <tr><td class="sym"><i>X̃</i> = <i>X</i> − <i>P<sub>X</sub></i>(<i>Z</i>)</td><td>線形射影誤差。正なら「同じ事前得点の人の平均的な時間（直線近似）より長い」</td></tr>
 </tbody></table></div>
 <p>この <i>X̃</i>, <i>Ỹ</i> 同士の傾きが、元の重回帰 <i>L</i>(<i>x</i>, <i>z</i>) = <i>β</i><sub>0</sub> + <i>β</i><sub>1</sub><i>x</i> + <i>β</i><sub>2</sub><i>z</i> の <i>β</i><sub>1</sub> と一致します。だから <i>β</i><sub>1</sub> は「<i>Z</i> をそろえて <i>X</i> が1違うときの予測値の差」。<i>Z</i> が同じで時間が2違えば、予測値の差は 2<i>β</i><sub>1</sub>。</p>
-<aside class="col"><svg class="ic"><use href="#i-alert"/></svg><div><b class="ct">つまずきポイント：<i>β</i><sub>1</sub> の符号を決めるもの</b><p><i>P<sub>X</sub></i>(<i>z</i>) の傾きは「事前得点と補習時間の関係」を表すだけで、補習と得点の関係ではありません。<i>β</i><sub>1</sub> の符号は「同じ事前得点の中で、時間が長い人ほど得点も高いか」（<i>X̃</i> と <i>Ỹ</i> の関係）で決まります。</p><p>また <i>β</i><sub>1</sub> は「事前得点を考えずに比べた差」ではありません。それは単回帰の傾き Cov(<i>X</i>, <i>Y</i>)/Var(<i>X</i>) です。</p></div></aside>
+<aside class="col"><svg class="ic"><use href="#i-alert"/></svg><div><b class="ct">つまずきポイント：<i>β</i><sub>1</sub> の符号を決めるもの</b><p><i>P<sub>X</sub></i>(<i>z</i>) の傾きは「事前得点と補習時間の関係」を表すだけで、補習と得点の関係ではありません。<i>β</i><sub>1</sub> の符号は「同じ事前得点の中で、時間が長い人ほど得点も高いか」（<i>X̃</i> と <i>Ỹ</i> の関係）で決まります（問6エ）。</p><p>また <i>β</i><sub>1</sub> は「事前得点を考えずに比べた差」ではありません。それは単回帰の傾き Cov(<i>X</i>, <i>Y</i>)/Var(<i>X</i>) です（問6イ）。</p></div></aside>
 
 <h4>6. 変数を付け替えたとき、何が変わって何が変わらないか</h4>
 <div class="scroll"><table>
@@ -816,8 +816,8 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 <tr><td>全員の <i>X</i> を +1</td><td>不変</td><td>不変</td><td><i>β</i><sub>0</sub> − <i>β</i><sub>1</sub></td><td>群平均も +1 されるので <i>X̃</i> も時間差も変わらない</td></tr>
 <tr><td><i>Z</i> を <i>Z</i>/10 に</td><td>不変</td><td>10<i>β</i><sub>2</sub></td><td>不変</td><td>単位を変えただけで予測値は同じ → <i>X̃</i> 不変</td></tr>
 </tbody></table></div>
-<aside class="col"><svg class="ic"><use href="#i-calc"/></svg><div><b class="ct">具体例で確かめる：ダミーの入れ替え</b><p><i>D</i>′ = 1 − <i>D</i>（高い群を0に）を代入：<i>β</i><sub>0</sub> + <i>β</i><sub>1</sub><i>x</i> + <i>β</i><sub>2</sub>(1 − <i>d</i>′) = (<i>β</i><sub>0</sub> + <i>β</i><sub>2</sub>) + <i>β</i><sub>1</sub><i>x</i> − <i>β</i><sub>2</sub><i>d</i>′。2本の線そのものは同じで、どちらを基準に書くかが変わっただけ。傾き <i>β</i><sub>1</sub> は変わりません。</p></div></aside>
-<p><span class="str">注意</span>：<i>β</i><sub>2</sub> &gt; 0 は「平行線の上での予測値の差」です。一人ひとりの得点は予測値の周りにばらつくので、「時間が同じなら高い群の人が必ず高い」とは言えません。</p>
+<aside class="col"><svg class="ic"><use href="#i-calc"/></svg><div><b class="ct">具体例で確かめる：ダミーの入れ替え</b><p><i>D</i>′ = 1 − <i>D</i>（高い群を0に）を代入：<i>β</i><sub>0</sub> + <i>β</i><sub>1</sub><i>x</i> + <i>β</i><sub>2</sub>(1 − <i>d</i>′) = (<i>β</i><sub>0</sub> + <i>β</i><sub>2</sub>) + <i>β</i><sub>1</sub><i>x</i> − <i>β</i><sub>2</sub><i>d</i>′。2本の線そのものは同じで、どちらを基準に書くかが変わっただけ。傾き <i>β</i><sub>1</sub> は変わりません（問5ア）。</p></div></aside>
+<p><span class="str">注意</span>：<i>β</i><sub>2</sub> &gt; 0 は「平行線の上での予測値の差」です。一人ひとりの得点は予測値の周りにばらつくので、「時間が同じなら高い群の人が必ず高い」とは言えません（問5オ）。</p>
 
 <h3><svg class="ic"><use href="#i-pen"/></svg>例題</h3>
 <div class="ex">
@@ -857,7 +857,7 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 </div></details>
 </div>
 <div class="pr">
-<div class="lab"><svg class="ic"><use href="#i-target"/></svg>練習9-2　（時間差が正の場合）</div>
+<div class="lab"><svg class="ic"><use href="#i-target"/></svg>練習9-2　（小テスト問5の向き）</div>
 <div class="given">高い群の方が平均補習時間が長い：<i>μ</i><sub><i>X</i>1</sub> − <i>μ</i><sub><i>X</i>0</sub> = 2。平均点の差 <i>μ</i><sub><i>Y</i>1</sub> − <i>μ</i><sub><i>Y</i>0</sub> = 10。</div>
 <ol>
 <li><i>β</i><sub>1</sub> = 3 のとき <i>β</i><sub>2</sub> を求め、平均点の差と大小を比べよ。</li>
@@ -869,7 +869,7 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 </div></details>
 </div>
 <div class="pr">
-<div class="lab"><svg class="ic"><use href="#i-target"/></svg>練習9-3　正しいものをすべて選べ</div>
+<div class="lab"><svg class="ic"><use href="#i-target"/></svg>練習9-3　正しいものをすべて選べ（小テスト問6の型）</div>
 <div class="given"><i>Y</i> の <i>X</i>, <i>Z</i>（事前得点、連続量）への線形射影 <i>L</i>(<i>x</i>, <i>z</i>) = <i>β</i><sub>0</sub> + <i>β</i><sub>1</sub><i>x</i> + <i>β</i><sub>2</sub><i>z</i>。<i>X̃</i> = <i>X</i> − <i>P<sub>X</sub></i>(<i>Z</i>)、<i>Ỹ</i> = <i>Y</i> − <i>P<sub>Y</sub></i>(<i>Z</i>)。</div>
 <ol>
 <li>(a) 事前得点が同じ二人の補習時間が3時間違えば、予測値の差は 3<i>β</i><sub>1</sub>。</li>
@@ -949,27 +949,110 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 </tbody></table></div>
 </section>
 
-<!-- ===================== 仕上げ ===================== -->
-<section class="ch" id="finish" style="border-bottom:0">
-<span class="num">仕上げ</span>
-<h2>配布の演習問題に挑戦する</h2>
-<p>ここまで来たら、授業で配られた演習問題を解きましょう。「正しいものをすべて選べ」形式の問題は、次の順で解くと迷いにくくなります。</p>
-<div class="step"><b class="k">1</b><p><span class="str">設定を書き出す。</span><i>σ</i> は分かっているか（<i>z</i> か <i>t</i> か）、何を推定しているか（平均か傾きか）、自由度はいくつか（<i>n</i> − 1 か <i>n</i> − 2 か）。</p></div>
-<div class="step"><b class="k">2</b><p><span class="str">計算の選択肢を先に片づける。</span>標準誤差 → 統計量 → 臨界値と比較。または推定値 ± 臨界値 × 標準誤差。数字で白黒がつくものから。</p></div>
-<div class="step"><b class="k">3</b><p><span class="str">解釈の選択肢は<a href="#traps">ひっかけ一覧</a>と照合する。</span><i>p</i> 値の意味、「棄却しない」の意味、95%の意味、係数の読み方は、決まったパターンで誤りが作られます。</p></div>
-<div class="step"><b class="k">4</b><p><span class="str">間違えたら、どこで勘違いしたかを1行で書く。</span>同じ勘違いを2回しないための一番効く方法です。</p></div>
-<h3><svg class="ic"><use href="#i-book"/></svg>迷ったときの復習先</h3>
-<div class="scroll"><table>
-<thead><tr><th>問題の内容</th><th>見直す場所</th></tr></thead>
-<tbody>
-<tr><td>標本平均の分布、N( , ) の読み方、<i>n</i> を変えたときのぶれ</td><td><a href="#s-norm">第0章 0-4</a>、<a href="#ch5">第5回</a></td></tr>
-<tr><td><i>z</i> 検定・<i>t</i> 検定、<i>p</i> 値、有意水準と2種類の過誤、不偏分散</td><td><a href="#ch6">第6回</a></td></tr>
-<tr><td>傾きの検定、信頼区間、95%の意味、区間の幅</td><td><a href="#ch7">第7回</a> 解説3〜5</td></tr>
-<tr><td>誤差と残差、自由度 <i>n</i> − 2、<i>S<sub>XX</sub></i> と標準偏差</td><td><a href="#ch7">第7回</a> 解説1〜2</td></tr>
-<tr><td>ダミー変数、群平均の差との関係、ダミーの入れ替え</td><td><a href="#ch9">第9回</a> 解説2〜4・6</td></tr>
-<tr><td>連続な変数をそろえた比較、補助回帰、単位の変更</td><td><a href="#ch9">第9回</a> 解説5・6</td></tr>
-</tbody></table></div>
-<button class="donebtn" data-done="finish" aria-pressed="false"><svg class="ic"><use href="#i-check"/></svg><span>演習問題を解き終えた</span></button>
+<!-- ===================== 本番 ===================== -->
+<style>
+.qz{border:1px solid var(--ink);border-radius:8px;padding:24px;margin:32px 0}
+.qz h3{margin:0 0 16px;font-size:18px}
+.opts{list-style:none;padding:0;margin:16px 0 0}
+.opts li{border-top:1px solid var(--line)}
+.opts label{display:grid;grid-template-columns:24px 32px minmax(0,1fr);align-items:start;gap:8px;padding:12px 0;cursor:pointer;min-height:44px}
+.opts input{width:20px;height:20px;margin:4px 0 0;accent-color:var(--ink)}
+.opts .k{font-weight:600}
+.exp{display:none;grid-column:2/4;font-size:15px;color:var(--ink2);padding:0 0 8px}
+.graded .exp{display:block;grid-column:1/-1;padding-left:64px}
+.verd{font-weight:600;color:var(--ink);margin-right:8px}
+.opts li.miss{background:var(--panel)}
+.opts li.miss .verd::after{content:"　あなたの選択と違う";font-weight:400;color:var(--ink)}
+.qbar{display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin-top:16px}
+.qbar button{min-height:44px;padding:0 24px;border-radius:8px;border:1px solid var(--ink);font:600 15px "Klee One",sans-serif;cursor:pointer;background:var(--ink);color:var(--bg)}
+.qbar button.sub{background:var(--bg);color:var(--ink)}
+.res{font-weight:600}
+.score{font-size:15px;color:var(--ink2);margin-top:16px}
+@media(max-width:600px){.graded .exp{padding-left:0}.qz,.ex,.pr,.must,.over{padding:16px}}
+</style>
+<section class="ch" id="test" style="border-bottom:0">
+<div class="chh"><div><span class="num">本番</span><h2>第2回小テスト演習　6問</h2></div></div>
+<p>各問、正しいものをすべて選んで「採点」。採点後に全選択肢の解説が出ます。あなたの選択と違った選択肢は濃い面で示します。</p>
+<p class="score" id="totalScore">採点済み 0 / 6 問</p>
+
+<div class="qz" data-q="1">
+<h3>問1</h3>
+<div class="given">16人の読解得点 <i>Y</i><sub>1</sub>, …, <i>Y</i><sub>16</sub> は独立に N(<i>μ</i>, <i>σ</i>²)、<i>μ</i> と <i>σ</i> は未知。<i>H</i><sub>0</sub>: <i>μ</i> = 60、<i>H</i><sub>1</sub>: <i>μ</i> ≠ 60 の両側検定。<i>Ȳ</i> = 64、不偏標本分散の平方根 <i>s<sub>Y</sub></i> = 8。<br>Φ<sup>−1</sup>(0.975) ≈ 1.960、<i>t</i><sub>0.975,15</sub> ≈ 2.131、<i>t</i><sub>0.975,16</sub> ≈ 2.120。</div>
+<ul class="opts">
+<li><label><input type="checkbox"><span class="k">ア</span><span>有意水準5%で <i>H</i><sub>0</sub> を棄却しないので、この標本から、母平均は60点であると結論できる。</span><span class="exp"><span class="verd">誤り</span>棄却しないのは「60を除外するほどのずれがなかった」だけ。候補を62にしても <i>t</i> = (64 − 62)/2 = 1.0 で棄却されない。第二種の過誤もありうる。→ <a href="#ch6">第6回</a></span></label></li>
+<li data-ok><label><input type="checkbox"><span class="k">イ</span><span><i>t</i><sub>obs</sub> = 2.0 であり、有意水準5%の両側 <i>t</i> 検定では <i>H</i><sub>0</sub> を棄却しない。</span><span class="exp"><span class="verd">正しい</span>se = 8/√16 = 2、<i>t</i> = (64 − 60)/2 = 2.0。自由度は <i>n</i> − 1 = 15 なので臨界値 2.131（自由度16の 2.120 はひっかけ）。2.0 &lt; 2.131 で棄却しない。</span></label></li>
+<li><label><input type="checkbox"><span class="k">ウ</span><span>標本サイズが同じまま有意水準を5%から1%に下げると、第一種・第二種の過誤の確率はともに下がる。</span><span class="exp"><span class="verd">誤り</span>臨界値が外へ動き棄却域が狭まる。第一種は下がるが第二種は上がる。→ <a href="#ch6">第6回</a></span></label></li>
+<li><label><input type="checkbox"><span class="k">エ</span><span>偏差平方和を <i>n</i> = 16 で割った標本分散 <i>v<sub>Y</sub></i>² は、<i>σ</i>² の不偏推定量である。</span><span class="exp"><span class="verd">誤り</span>E[Σ(<i>Y<sub>i</sub></i> − <i>Ȳ</i>)²] = (<i>n</i> − 1)<i>σ</i>² なので E[<i>v<sub>Y</sub></i>²] = (15/16)<i>σ</i>²。不偏なのは15で割った <i>s<sub>Y</sub></i>²。</span></label></li>
+<li data-ok><label><input type="checkbox"><span class="k">オ</span><span>仮に母標準偏差が <i>σ</i> = 8 と分かっていれば、同じ標本を用いた <i>z</i> 検定では、有意水準5%で <i>H</i><sub>0</sub> を棄却する。</span><span class="exp"><span class="verd">正しい</span>sd = 8/4 = 2、<i>z</i> = 2.0 &gt; 1.960 で棄却。<i>σ</i> を推定しない分、臨界値が小さい。イと判断が分かれる。</span></label></li>
+</ul>
+<div class="qbar"><button type="button" class="grade">採点</button><button type="button" class="sub reset">やり直す</button><span class="res" aria-live="polite"></span></div>
+</div>
+
+<div class="qz" data-q="2">
+<h3>問2</h3>
+<div class="given">得点 <i>Y</i><sub>1</sub>, …, <i>Y</i><sub>25</sub> は独立に N(<i>μ</i>, 10²)（<i>σ</i> = 10 は既知）。<i>H</i><sub>0</sub>: <i>μ</i> = 45、<i>H</i><sub>1</sub>: <i>μ</i> ≠ 45 の両側 <i>z</i> 検定。<i>Ȳ</i> = 48.6、<i>p</i> 値は約 0.072。<br>Φ<sup>−1</sup>(0.95) ≈ 1.645、Φ<sup>−1</sup>(0.975) ≈ 1.960。</div>
+<ul class="opts">
+<li data-ok><label><input type="checkbox"><span class="k">ア</span><span>帰無仮説の下で、標本平均は <i>Ȳ</i> ~ N(45, 4) に従う。</span><span class="exp"><span class="verd">正しい</span>分散は <i>σ</i>²/<i>n</i> = 100/25 = 4。N( , ) の2番目は分散（標準偏差は2）。</span></label></li>
+<li><label><input type="checkbox"><span class="k">イ</span><span><i>p</i> 値 0.072 は、母平均が45点である確率を表す。</span><span class="exp"><span class="verd">誤り</span><i>p</i> 値は <i>H</i><sub>0</sub> を仮定して取り直したとき今回以上に離れた値が出る確率。母平均は固定された値。</span></label></li>
+<li><label><input type="checkbox"><span class="k">ウ</span><span>有意水準を10%から5%に変えると、同じデータから計算される <i>p</i> 値も変わる。</span><span class="exp"><span class="verd">誤り</span><i>p</i> 値はデータと仮説で決まり 0.072 のまま。変わるのは判断（5%では棄却しない）。</span></label></li>
+<li data-ok><label><input type="checkbox"><span class="k">エ</span><span>有意水準10%の両側検定では、<i>H</i><sub>0</sub> を棄却する。</span><span class="exp"><span class="verd">正しい</span>0.072 &lt; 0.10。臨界値でも <i>z</i> = (48.6 − 45)/2 = 1.8 &gt; 1.645。</span></label></li>
+<li data-ok><label><input type="checkbox"><span class="k">オ</span><span><i>σ</i> = 10 のまま標本サイズを100人にすると、帰無仮説の下での <i>Ȳ</i> の標準偏差は1になる。</span><span class="exp"><span class="verd">正しい</span>10/√100 = 1。25人のときの2から半分。</span></label></li>
+</ul>
+<div class="qbar"><button type="button" class="grade">採点</button><button type="button" class="sub reset">やり直す</button><span class="res" aria-live="polite"></span></div>
+</div>
+
+<div class="qz" data-q="3">
+<h3>問3</h3>
+<div class="given">27人の補習時間 <i>X<sub>i</sub></i> と得点 <i>Y<sub>i</sub></i>。正規回帰モデル <i>Y<sub>i</sub></i> = <i>β</i><sub>0</sub> + <i>β</i><sub>1</sub><i>X<sub>i</sub></i> + <i>U<sub>i</sub></i>、<i>X<sub>i</sub></i> は固定、<i>U<sub>i</sub></i> は独立に N(0, <i>σ</i>²)、<i>σ</i> は未知。<i><span class="h">β</span></i><sub>1</sub> = 1.2、se(<i><span class="h">β</span></i><sub>1</sub>) = <i>s<sub>U</sub></i>/√<i>S<sub>XX</sub></i> = 0.4（<i>s<sub>U</sub></i>² は残差平方和を <i>n</i> − 2 で割った値）。<br><i>t</i><sub>0.975,25</sub> ≈ 2.060、<i>t</i><sub>0.975,26</sub> ≈ 2.056。</div>
+<ul class="opts">
+<li data-ok><label><input type="checkbox"><span class="k">ア</span><span>傾きの95%信頼区間は約 [0.38, 2.02] であり、<i>H</i><sub>0</sub>: <i>β</i><sub>1</sub> = 0 は有意水準5%の両側検定で棄却される。</span><span class="exp"><span class="verd">正しい</span>自由度 <i>n</i> − 2 = 25 で 2.060。1.2 ± 2.060 × 0.4 = 1.2 ± 0.824 → [0.376, 2.024]。0 は外。<i>t</i> = 1.2/0.4 = 3.0 &gt; 2.060 とも一致。</span></label></li>
+<li data-ok><label><input type="checkbox"><span class="k">イ</span><span><i>n</i> と <i>s<sub>U</sub></i> を変えずに各 <i>X<sub>i</sub></i> − <i>X̄</i> を2倍にすると、se(<i><span class="h">β</span></i><sub>1</sub>) も95%信頼区間の幅も半分になる。</span><span class="exp"><span class="verd">正しい</span><i>S<sub>XX</sub></i> が4倍、√<i>S<sub>XX</sub></i> が2倍で se は半分。<i>n</i> が同じなので臨界値も同じ → 幅も半分。</span></label></li>
+<li><label><input type="checkbox"><span class="k">ウ</span><span><i>H</i><sub>0</sub>: <i>β</i><sub>1</sub> = 2 は、有意水準5%の両側検定で棄却される。</span><span class="exp"><span class="verd">誤り</span><i>t</i> = (1.2 − 2)/0.4 = −2.0、|−2.0| &lt; 2.060 で棄却しない。2 は区間 [0.376, 2.024] の内側。</span></label></li>
+<li data-ok><label><input type="checkbox"><span class="k">エ</span><span>真の傾きが1.5のとき、標本を取り直して作る95%信頼区間が1.5を含む確率は、<i>H</i><sub>0</sub>: <i>β</i><sub>1</sub> = 1.5 を有意水準5%で棄却しない確率に等しい。</span><span class="exp"><span class="verd">正しい</span>「1.5 ∈ 区間」⇔「|(<i><span class="h">β</span></i><sub>1</sub> − 1.5)/se| ≤ <i>c</i>」で同じ出来事。真の傾きが1.5なのでどちらも 0.95。</span></label></li>
+<li><label><input type="checkbox"><span class="k">オ</span><span>今回の標本から得た区間 [0.38, 2.02] が、真の傾き <i>β</i><sub>1</sub> を含む確率は95%である。</span><span class="exp"><span class="verd">誤り</span>95%は観測前の手続きの被覆率。観測後の区間も真の傾きも固定されていて、含むか含まないかのどちらか。→ <a href="#ch7">第7回</a></span></label></li>
+</ul>
+<div class="qbar"><button type="button" class="grade">採点</button><button type="button" class="sub reset">やり直す</button><span class="res" aria-live="polite"></span></div>
+</div>
+
+<div class="qz" data-q="4">
+<h3>問4</h3>
+<div class="given">正規回帰モデル <i>Y<sub>i</sub></i> = <i>β</i><sub>0</sub> + <i>β</i><sub>1</sub><i>X<sub>i</sub></i> + <i>U<sub>i</sub></i>（<i>i</i> = 1, …, <i>n</i>）。<i>X<sub>i</sub></i> は固定、誤差 <i>U<sub>i</sub></i> は独立に N(0, <i>σ</i>²)。OLS の残差を <i>ê<sub>i</sub></i>、傾きの推定量を <i><span class="h">β</span></i><sub>1</sub> とする。</div>
+<ul class="opts">
+<li data-ok><label><input type="checkbox"><span class="k">ア</span><span>誤差 <i>U<sub>i</sub></i> は真の回帰直線からの縦のずれで観測できないが、残差 <i>ê<sub>i</sub></i> は OLS 直線からの縦のずれで、標本から計算できる。</span><span class="exp"><span class="verd">正しい</span>真の直線は未知なので誤差は見えない。だから <i>σ</i>² の推定に残差を使う。</span></label></li>
+<li data-ok><label><input type="checkbox"><span class="k">イ</span><span>残差は Σ<i>ê<sub>i</sub></i> = 0 と Σ(<i>X<sub>i</sub></i> − <i>X̄</i>)<i>ê<sub>i</sub></i> = 0 を満たすので、<i>σ</i>² の推定に用いる自由度は <i>n</i> − 2 である。</span><span class="exp"><span class="verd">正しい</span>切片と傾きの一階条件からの2本の制約。<i>X</i> の異なる2点の残差は他の <i>n</i> − 2 個から決まる。</span></label></li>
+<li><label><input type="checkbox"><span class="k">ウ</span><span>残差の二乗平均 (1/<i>n</i>)Σ<i>ê<sub>i</sub></i>² の期待値は、<i>σ</i>² に等しい。</span><span class="exp"><span class="verd">誤り</span>OLS 直線は同じ標本に合わせて引くので残差は小さめ。E[Σ<i>ê</i>²] = (<i>n</i> − 2)<i>σ</i>² なので、<i>n</i> で割った期待値は <i>σ</i>² より小さい。</span></label></li>
+<li><label><input type="checkbox"><span class="k">エ</span><span><i>σ</i> が同じなら、<i>S<sub>XX</sub></i> が大きいほど、<i><span class="h">β</span></i><sub>1</sub> の標準偏差は大きくなる。</span><span class="exp"><span class="verd">誤り</span>sd = <i>σ</i>/√<i>S<sub>XX</sub></i> なので小さくなる。<i>X</i> が広く散らばるほど傾きは正確。</span></label></li>
+<li data-ok><label><input type="checkbox"><span class="k">オ</span><span><i>t</i> 値 (<i><span class="h">β</span></i><sub>1</sub> − <i>b</i><sub>0</sub>)/se(<i><span class="h">β</span></i><sub>1</sub>) は、推定値が候補 <i>b</i><sub>0</sub> から標準誤差の何個分離れているかを表す。</span><span class="exp"><span class="verd">正しい</span>差を標準誤差で割ってばらつきを単位に測っている。同じ差でも se が小さいほど |<i>t</i>| は大きい。</span></label></li>
+</ul>
+<div class="qbar"><button type="button" class="grade">採点</button><button type="button" class="sub reset">やり直す</button><span class="res" aria-live="polite"></span></div>
+</div>
+
+<div class="qz" data-q="5">
+<h3>問5</h3>
+<div class="given">補習後の得点 <i>Y</i>、補習時間 <i>X</i>、事前得点の群 <i>D</i>（低い群0、高い群1）。<i>Y</i> の <i>X</i>, <i>D</i> への線形射影を <i>L</i>(<i>x</i>, <i>d</i>) = <i>β</i><sub>0</sub> + <i>β</i><sub>1</sub><i>x</i> + <i>β</i><sub>2</sub><i>d</i> とする。両群の割合は正で、少なくとも一方の群の中で <i>X</i> はばらつく。<i>μ<sub>Xd</sub></i> = E[<i>X</i> | <i>D</i> = <i>d</i>]、<i>μ<sub>Yd</sub></i> = E[<i>Y</i> | <i>D</i> = <i>d</i>]。講義の例とは逆に、<span class="str">高い群の方が平均補習時間は長い（<i>μ</i><sub><i>X</i>1</sub> &gt; <i>μ</i><sub><i>X</i>0</sub>）</span>。</div>
+<ul class="opts">
+<li><label><input type="checkbox"><span class="k">ア</span><span>ダミー変数の0と1を入れ替えて、高い群を0、低い群を1と定義し直すと、<i>β</i><sub>1</sub> と <i>β</i><sub>2</sub> はどちらも符号が反対になる。</span><span class="exp"><span class="verd">誤り</span><i>D</i>′ = 1 − <i>D</i> を代入すると (<i>β</i><sub>0</sub> + <i>β</i><sub>2</sub>) + <i>β</i><sub>1</sub><i>x</i> − <i>β</i><sub>2</sub><i>d</i>′。同じ平行線で、<i>β</i><sub>1</sub> は変わらない。</span></label></li>
+<li data-ok><label><input type="checkbox"><span class="k">イ</span><span><i>β</i><sub>1</sub> &gt; 0 なら、<i>β</i><sub>2</sub> は群平均得点の差 <i>μ</i><sub><i>Y</i>1</sub> − <i>μ</i><sub><i>Y</i>0</sub> より小さい。</span><span class="exp"><span class="verd">正しい</span><i>β</i><sub>2</sub> = (<i>μ</i><sub><i>Y</i>1</sub> − <i>μ</i><sub><i>Y</i>0</sub>) − <i>β</i><sub>1</sub>(<i>μ</i><sub><i>X</i>1</sub> − <i>μ</i><sub><i>X</i>0</sub>)。引く量が正。練習9-2と同じ。</span></label></li>
+<li data-ok><label><input type="checkbox"><span class="k">ウ</span><span>所属群での期待値からのずれ <i>X̃</i> = <i>X</i> − <i>μ<sub>XD</sub></i>、<i>Ỹ</i> = <i>Y</i> − <i>μ<sub>YD</sub></i> について E[<i>X̃Ỹ</i>] = 0 なら、<i>β</i><sub>2</sub> は <i>μ</i><sub><i>Y</i>1</sub> − <i>μ</i><sub><i>Y</i>0</sub> に等しい。</span><span class="exp"><span class="verd">正しい</span><i>β</i><sub>1</sub> = E[<i>X̃Ỹ</i>]/E[<i>X̃</i>²] = 0 なので、引く量が0になる。</span></label></li>
+<li data-ok><label><input type="checkbox"><span class="k">エ</span><span>全員の補習時間が実際より1時間長く記録されていた（<i>X</i> の代わりに <i>X</i> + 1 を用いた）としても、<i>β</i><sub>1</sub> と <i>β</i><sub>2</sub> は変わらない。</span><span class="exp"><span class="verd">正しい</span>群平均も +1 されるので <i>X̃</i> も時間差も不変。変わるのは切片だけ（<i>β</i><sub>1</sub> だけ小さくなる）。</span></label></li>
+<li><label><input type="checkbox"><span class="k">オ</span><span><i>β</i><sub>2</sub> &gt; 0 なら、補習時間が同じ人どうしを比べると、高い群の人の得点は、低い群の人の得点より必ず高い。</span><span class="exp"><span class="verd">誤り</span><i>β</i><sub>2</sub> は平行線上の予測値の差。個人は予測値の周りにばらつく。条件付き期待値の差とも一致するとは限らない。</span></label></li>
+</ul>
+<div class="qbar"><button type="button" class="grade">採点</button><button type="button" class="sub reset">やり直す</button><span class="res" aria-live="polite"></span></div>
+</div>
+
+<div class="qz" data-q="6">
+<h3>問6</h3>
+<div class="given">補習後の得点 <i>Y</i>、補習時間 <i>X</i>、事前得点 <i>Z</i>（連続量）。<i>Y</i> の <i>X</i>, <i>Z</i> への線形射影を <i>L</i>(<i>x</i>, <i>z</i>) = <i>β</i><sub>0</sub> + <i>β</i><sub>1</sub><i>x</i> + <i>β</i><sub>2</sub><i>z</i> とする。補助回帰として <i>X</i>, <i>Y</i> をそれぞれ定数項と <i>Z</i> に線形射影した値を <i>P<sub>X</sub></i>(<i>Z</i>), <i>P<sub>Y</sub></i>(<i>Z</i>)、線形射影誤差を <i>X̃</i> = <i>X</i> − <i>P<sub>X</sub></i>(<i>Z</i>)、<i>Ỹ</i> = <i>Y</i> − <i>P<sub>Y</sub></i>(<i>Z</i>) とする。</div>
+<ul class="opts">
+<li data-ok><label><input type="checkbox"><span class="k">ア</span><span><i>X̃</i> の値が正の人は、同じ事前得点の人の平均的な補習時間（の直線近似）よりも、補習時間が長い。</span><span class="exp"><span class="verd">正しい</span><i>P<sub>X</sub></i>(<i>z</i>) は事前得点 <i>z</i> の人の補習時間の期待値の直線近似。<i>x</i> − <i>P<sub>X</sub></i>(<i>z</i>) &gt; 0 なら上回る。</span></label></li>
+<li><label><input type="checkbox"><span class="k">イ</span><span><i>β</i><sub>1</sub> は、事前得点の違いを考えずに、補習時間が1時間長い人と短い人の得点を比べた予測値の差である。</span><span class="exp"><span class="verd">誤り</span>それは単回帰の傾き Cov(<i>X</i>, <i>Y</i>)/Var(<i>X</i>)。<i>β</i><sub>1</sub> は事前得点をそろえた比較 <i>L</i>(<i>x</i> + 1, <i>z</i>) − <i>L</i>(<i>x</i>, <i>z</i>)。</span></label></li>
+<li data-ok><label><input type="checkbox"><span class="k">ウ</span><span>事前得点が同じ二人の補習時間が2時間違えば、二人の予測値の差は 2<i>β</i><sub>1</sub> である。</span><span class="exp"><span class="verd">正しい</span><i>z</i> 共通なら <i>L</i>(<i>x</i> + 2, <i>z</i>) − <i>L</i>(<i>x</i>, <i>z</i>) = 2<i>β</i><sub>1</sub>。</span></label></li>
+<li><label><input type="checkbox"><span class="k">エ</span><span>事前得点が高い人ほど補習時間が短く、<i>P<sub>X</sub></i>(<i>z</i>) の傾きが負であれば、<i>β</i><sub>1</sub> も負になる。</span><span class="exp"><span class="verd">誤り</span><i>P<sub>X</sub></i> の傾きは <i>Z</i> と <i>X</i> の関係を表すだけ。<i>β</i><sub>1</sub> = E[<i>X̃Ỹ</i>]/E[<i>X̃</i>²] の符号は、同じ事前得点の中で時間が長い人ほど得点が高いかで決まる。</span></label></li>
+<li data-ok><label><input type="checkbox"><span class="k">オ</span><span>事前得点を10点単位で測った <i>Z</i>/10 を <i>Z</i> の代わりに用いても、<i>β</i><sub>1</sub> は変わらない。</span><span class="exp"><span class="verd">正しい</span>定数と <i>Z</i>/10 の一次式は、係数を10倍に読み替えれば定数と <i>Z</i> の一次式と同じ。<i>X̃</i>, <i>Ỹ</i> は不変。<i>Z</i>/10 の係数は 10<i>β</i><sub>2</sub>。</span></label></li>
+</ul>
+<div class="qbar"><button type="button" class="grade">採点</button><button type="button" class="sub reset">やり直す</button><span class="res" aria-live="polite"></span></div>
+</div>
+<p class="dim">出典：計量経済学I 第2回小テスト演習（担当教員作成）。問題文は配布資料のとおりです。解説は配布の解答解説を要約し、このページの章へのリンクを足しています。</p>
 </section>
 
 </main>
@@ -1087,9 +1170,9 @@ h+=ln(75.7647,-4.44118,0.5,8.8,'stroke="var(--ink3)" stroke-width="1.6" stroke-d
 h+=T(sx(4.6),sy(77)+4,'高い群 D=1')+T(R,sy(54),'低い群 D=0','end')+T(sx(4.8),sy(64),'全体の単回帰（傾き −4.44）');return h});
 
 /* 進捗 */
-const KEY="notes-econometrics-vol1";let st={};try{st=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){st={}}
+const KEY='notes-econometrics-vol1';let st={};try{st=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){st={}}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
-const chs=['ch0','ch5','ch6','ch7','ch8','ch9','finish'];
+const chs=['ch0','ch5','ch6','ch7','ch8','ch9','test'];
 function render(){let n=0;chs.forEach(c=>{const d=!!st[c];if(d)n++;document.querySelectorAll(`.st[data-ch="${c}"]`).forEach(e=>e.classList.toggle('done',d));document.querySelectorAll(`.toc a[data-s="${c}"]`).forEach(e=>e.classList.toggle('done',d));const b=document.querySelector(`.donebtn[data-done="${c}"]`);if(b){b.setAttribute('aria-pressed',d);b.querySelector('span').textContent=(d?'完了済み：':'')+b.dataset.label}});
 document.getElementById('progTxt').textContent=`${n} / 7 完了`;document.getElementById('progBar').style.width=(n/7*100)+'%';
 const q=st.q||{},g=Object.keys(q).length,ts=document.getElementById('totalScore');if(ts)ts.textContent=`採点済み ${g} / 6 問`+(g?`　選択肢の一致 ${Object.values(q).reduce((a,b)=>a+b,0)} / ${g*5}`:'')}
