@@ -42,3 +42,10 @@ begin
 end;
 $$;
 revoke all on function report_post(bigint, text) from public, anon, authenticated;
+
+-- サイトのサーバー側プログラム（service_role）に表を読み書きする権限を付ける
+-- （新しい Supabase では SQL で作った表に自動で付かないことがある）
+grant usage on schema public to service_role;
+grant select, insert, update, delete on public.posts, public.reports to service_role;
+grant usage, select on all sequences in schema public to service_role;
+grant execute on function public.report_post(bigint, text) to service_role;
