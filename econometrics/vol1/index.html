@@ -6,24 +6,24 @@
 <title>計量経済学I vol.1 | Prep For Tests</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Source+Serif+4:ital,wght@1,400;1,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&family=Source+Serif+4:ital,wght@1,400;1,600&display=swap" rel="stylesheet">
 <style>
 /* VOICE 自習用の問題集ノート。静かで端正、読みやすさ最優先
    IDEA 書き込み式のワークブック：記号の確認→解説→例題→練習→本番の順に進む一冊
    PICTURE 冒頭の「道筋」：第0章（記号）から第9回までが小テストのどの問題につながるかを示す路線図
    COLOUR 黒の単色。強弱は濃淡（ink / ink2 / ink3 / 面の濃さ）だけ
-   TYPE Noto Sans JP（本文）＋ Source Serif 4 italic（数式の文字）
+   TYPE Klee One（本文）＋ Source Serif 4 italic（数式の文字）
    LAYOUT 広い画面は左に目次、右に本文。1000px以下は上に横スクロール目次、600px以下は1列。余白は8の倍数 */
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#111111);--ink:light-dark(#111111,#f2f2f2);--ink2:light-dark(#4a4a4a,#c2c2c2);--ink3:light-dark(#8a8a8a,#858585);--line:light-dark(#e0e0e0,#2c2c2c);--panel:light-dark(#f4f4f4,#1b1b1b);--panel2:light-dark(#e9e9e9,#262626)}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:80px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 "Klee One",system-ui,sans-serif;overflow-x:clip}
 .h{position:relative;display:inline-block}
 .h::after{content:"ˆ";position:absolute;left:55%;top:.02em;transform:translateX(-50%);font-style:normal;font-size:.9em;line-height:1}
 i{font-family:"Source Serif 4",Georgia,serif;font-style:italic;font-size:1.06em;letter-spacing:.01em}
-h1,h2,h3,h4{line-height:1.35;margin:0;font-weight:700;text-wrap:balance}
+h1,h2,h3,h4{line-height:1.35;margin:0;font-weight:600;text-wrap:balance}
 p{margin:0 0 16px}
 a{color:inherit}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
@@ -34,8 +34,10 @@ a{color:inherit}
 <style>
 .wrap{max-width:1240px;margin:0 auto;padding:0 max(24px,4vw)}
 .top{border-bottom:1px solid var(--line);padding:48px 0 40px}
-.home{display:inline-flex;align-items:center;min-height:44px;margin:-16px 0 16px;font-size:14px;color:var(--ink2);text-decoration:none}
-.home:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:0 8px;margin:-16px 0 16px;font-size:14px;color:var(--ink3)}
+.crumbs a{display:inline-flex;align-items:center;min-height:44px;color:var(--ink2);text-decoration:none}
+.crumbs a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+.crumbs [aria-current]{color:var(--ink)}
 .top h1{font-size:clamp(28px,4.2vw,40px);letter-spacing:-.01em}
 .lead{color:var(--ink2);max-width:46em;margin-top:16px;font-size:17px}
 .note{font-size:14px;color:var(--ink3);margin:16px 0 0;max-width:46em}
@@ -51,7 +53,7 @@ a{color:inherit}
 .dot svg{width:16px;height:16px;stroke-width:2.4;opacity:0}
 .st.done .dot svg{opacity:1}
 .st .n{display:block;margin-top:16px;font-size:13px;color:var(--ink3)}
-.st .t{display:block;font-weight:700;font-size:15px;line-height:1.5}
+.st .t{display:block;font-weight:600;font-size:15px;line-height:1.5}
 .st .qq{display:block;font-size:13px;color:var(--ink2);margin-top:8px;line-height:1.6}
 .st.soft .dot{border-style:dashed}
 .prog{display:flex;align-items:center;gap:16px;margin-top:32px;font-size:14px;color:var(--ink2)}
@@ -69,7 +71,7 @@ a{color:inherit}
 </style>
 <header class="top">
 <div class="wrap">
-<a class="home" href="../">← 計量経済学I の巻一覧へ</a>
+<nav class="crumbs" aria-label="現在地"><a href="../../">Prep For Tests</a><span aria-hidden="true">›</span><a href="../">計量経済学I</a><span aria-hidden="true">›</span><span aria-current="page">vol.1</span></nav>
 <h1>計量経済学I　第5〜9回の復習ノート</h1>
 <p class="lead">計量経済学Iの第5〜9回（中心極限定理・仮説検定・信頼区間・重回帰）を、高校数学からつないで復習するための資料です。ゴールは、配布された演習問題を自力で解けるようになること。最初の第0章で、この先に出てくる記号と言葉を高校数学からつなぎ直します。そのあと各回を「解説 → 例題 → 練習」の順で進め、最後に配布された演習問題に挑戦します。</p>
 <p class="note">非公式・学生作成の復習資料です。講義資料や小テストの問題文は含みません。内容の誤りに気づいたらGoogleフォームでお知らせください。</p>
@@ -94,7 +96,7 @@ a{color:inherit}
 .layout{display:grid;grid-template-columns:200px minmax(0,1fr);gap:64px;padding-top:48px;padding-bottom:96px}
 .toc{position:sticky;top:24px;align-self:start;font-size:14px}
 .toc a{display:block;padding:8px 0 8px 16px;text-decoration:none;color:var(--ink3);border-left:2px solid var(--line);line-height:1.5}
-.toc a.on{color:var(--ink);border-left-color:var(--ink);font-weight:700}
+.toc a.on{color:var(--ink);border-left-color:var(--ink);font-weight:600}
 .toc a.done::after{content:"  済";color:var(--ink3);font-weight:400}
 main{max-width:800px}
 @media(max-width:1000px){
@@ -125,32 +127,32 @@ h4{font-size:17px;margin:40px 0 8px}
 .over p:last-child,.must p:last-child{margin-bottom:0}
 .col{display:grid;grid-template-columns:24px minmax(0,1fr);gap:16px;background:var(--panel);border-radius:8px;padding:16px 24px;margin:24px 0}
 .col .ic{margin-top:4px}
-.col .ct{display:block;font-weight:700;font-size:14px;margin-bottom:8px}
+.col .ct{display:block;font-weight:600;font-size:14px;margin-bottom:8px}
 .col p{margin:0 0 8px;color:var(--ink2);font-size:15px}
 .col p:last-child{margin-bottom:0}
 .col b{color:var(--ink)}
 .eq{background:var(--panel);border-radius:8px;padding:16px 24px;margin:16px 0 24px;font-size:18px;line-height:2.2;overflow-x:auto;white-space:nowrap}
-.eq small{font-size:14px;color:var(--ink2);font-family:"Noto Sans JP",sans-serif}
-.eq .rd{display:block;font-size:14px;line-height:1.6;color:var(--ink2);font-family:"Noto Sans JP",sans-serif;white-space:normal}
+.eq small{font-size:14px;color:var(--ink2);font-family:"Klee One",sans-serif}
+.eq .rd{display:block;font-size:14px;line-height:1.6;color:var(--ink2);font-family:"Klee One",sans-serif;white-space:normal}
 .fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.35;margin:0 2px}
 .fr>span:first-child{border-bottom:1px solid currentColor;padding:0 4px 2px}
 .fr>span:last-child{padding:2px 4px 0}
-.str{font-weight:700;color:var(--ink)}
+.str{font-weight:600;color:var(--ink)}
 .dim{color:var(--ink3)}
 .scroll{overflow-x:auto;margin:16px 0 24px}
 table{border-collapse:collapse;font-size:15px;width:100%}
 th,td{text-align:left;padding:8px 16px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.6}
-th{font-weight:500;color:var(--ink2);font-size:14px;border-bottom:1px solid var(--ink)}
+th{font-weight:600;color:var(--ink2);font-size:14px;border-bottom:1px solid var(--ink)}
 td.r,th.r{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 td.sym{white-space:nowrap;font-size:17px}
-tr.sum td{border-top:1px solid var(--ink);font-weight:700}
+tr.sum td{border-top:1px solid var(--ink);font-weight:600}
 .fig{margin:24px 0 32px;overflow-x:auto}
 @media(max-width:700px){.fig svg{min-width:640px}}
 .fig svg{width:100%;height:auto;display:block}
 .fig figcaption{font-size:14px;color:var(--ink3);margin-top:8px}
-svg text{fill:var(--ink2);font:13px "Noto Sans JP",sans-serif;paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+svg text{fill:var(--ink2);font:13px "Klee One",sans-serif;paint-order:stroke;stroke:var(--bg);stroke-width:4px}
 .ex{border:1px solid var(--ink3);border-radius:8px;padding:24px;margin:24px 0}
-.ex .lab,.pr .lab{display:block;font-weight:700;margin-bottom:16px}
+.ex .lab,.pr .lab{display:block;font-weight:600;margin-bottom:16px}
 .step{display:grid;grid-template-columns:32px minmax(0,1fr);gap:0 8px;margin-bottom:16px}
 .step b.k{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;border:1px solid var(--ink);font-size:13px;margin-top:4px}
 .step p{margin:0}
@@ -158,17 +160,17 @@ svg text{fill:var(--ink2);font:13px "Noto Sans JP",sans-serif;paint-order:stroke
 .given{background:var(--panel);border-radius:8px;padding:16px;font-size:15px;margin:0 0 16px}
 .pr ol{padding-left:24px;margin:0 0 16px}
 details{margin-top:8px}
-summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid var(--ink);border-radius:8px;font-weight:500;font-size:15px}
+summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid var(--ink);border-radius:8px;font-weight:600;font-size:15px}
 summary::-webkit-details-marker{display:none}
 details[open] summary{background:var(--ink);color:var(--bg)}
 .ans{padding:24px 0 0}
 .ans p{margin-bottom:8px}
-.donebtn{margin-top:40px;display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 24px;border-radius:8px;border:1px solid var(--ink);background:var(--bg);color:var(--ink);font:500 15px "Noto Sans JP",sans-serif;cursor:pointer}
+.donebtn{margin-top:40px;display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 24px;border-radius:8px;border:1px solid var(--ink);background:var(--bg);color:var(--ink);font:600 15px "Klee One",sans-serif;cursor:pointer}
 .donebtn[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 .tf{list-style:none;padding:0;margin:0}
 .tf li{display:grid;grid-template-columns:48px minmax(0,1fr);gap:8px;padding:8px 0;border-bottom:1px solid var(--line)}
-.tf li b{font-weight:700}
+.tf li b{font-weight:600}
 @media(max-width:600px){.must,.over,.ex,.pr{padding:16px}.col{padding:16px;gap:8px;grid-template-columns:20px minmax(0,1fr)}.eq{padding:16px}}
 </style>
 

@@ -6,7 +6,7 @@
 <title>Prep For Tests</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -19,6 +19,16 @@
 </header>
 
 <main class="wrap">
+<section class="carousel" aria-label="このサイトでできること">
+<div class="carousel-head"><p class="sec">このサイトについて</p><div class="ctrl"><button type="button" id="prev" aria-label="前へ">‹</button><button type="button" id="next" aria-label="次へ">›</button></div></div>
+<div class="track" id="track" tabindex="0">
+<a class="slide" href="econometrics/vol1/"><div class="art">vol.1</div><div class="txt"><h3>計量経済学I vol.1 公開中</h3><p>第5〜9回：標本平均のぶれ、仮説検定、信頼区間、重回帰</p></div></a>
+<a class="slide" href="econometrics/vol1/#ch0"><div class="art">Σ　Φ</div><div class="txt"><h3>記号の意味から始める</h3><p>Σ・E・Φ・ハットなどを、高校数学からつなぎ直す第0章つき</p></div></a>
+<a class="slide" href="econometrics/vol1/#ch5"><div class="art">解説 → 練習</div><div class="txt"><h3>参考書と問題集を1ページに</h3><p>解説 → 例題 → 練習の順。つまずきやすい所には「ひとこと」</p></div></a>
+</div>
+<div class="dots" id="dots" aria-hidden="true"></div>
+</section>
+
 <p class="sec">科目</p>
 
 <!-- 科目を足すときは、この <a class="subject"> 〜 </a> を丸ごとコピーして書き換える -->
@@ -39,5 +49,18 @@
 <footer>
 <div class="wrap">Prep For Tests　非公式・学生作成</div>
 </footer>
+<script>
+{
+const t=document.getElementById('track'),sl=[...t.children],dots=document.getElementById('dots'),pv=document.getElementById('prev'),nx=document.getElementById('next');
+dots.innerHTML=sl.map(()=>'<span></span>').join('');
+const ds=[...dots.children];
+const cur=()=>{const x=t.scrollLeft;let k=0,b=1e9;sl.forEach((s,i)=>{const d=Math.abs(s.offsetLeft-t.offsetLeft-x);if(d<b){b=d;k=i}});return k};
+const upd=()=>{const k=cur();ds.forEach((d,i)=>d.classList.toggle('on',i===k));pv.disabled=t.scrollLeft<=2;nx.disabled=t.scrollLeft+t.clientWidth>=t.scrollWidth-2};
+const go=k=>{k=Math.max(0,Math.min(sl.length-1,k));t.scrollTo({left:sl[k].offsetLeft-t.offsetLeft,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+pv.addEventListener('click',()=>go(cur()-1));nx.addEventListener('click',()=>go(cur()+1));
+t.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(cur()+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(cur()-1)}});
+t.addEventListener('scroll',upd,{passive:true});const ro=new ResizeObserver(upd);ro.observe(t);upd();
+}
+</script>
 </body>
 </html>
