@@ -30,6 +30,7 @@ a{color:inherit}
 </style>
 <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
 <script defer src="/_vercel/insights/script.js"></script>
+<link rel="stylesheet" href="../../assets/board.css">
 </head>
 <body>
 
@@ -187,6 +188,7 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 <a href="#sheet" data-s="sheet">公式と分布表</a>
 <a href="#traps" data-s="traps">ひっかけ一覧</a>
 <a href="#test" data-s="test">本番 6問</a>
+<a href="#qa" data-s="qa">質問・相談</a>
 </nav>
 <main>
 
@@ -970,7 +972,7 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 .score{font-size:15px;color:var(--ink2);margin-top:16px}
 @media(max-width:600px){.graded .exp{padding-left:0}.qz,.ex,.pr,.must,.over{padding:16px}}
 </style>
-<section class="ch" id="test" style="border-bottom:0">
+<section class="ch" id="test">
 <div class="chh"><div><span class="num">本番</span><h2>第2回小テスト演習　6問</h2></div></div>
 <p>各問、正しいものをすべて選んで「採点」。採点後に全選択肢の解説が出ます。あなたの選択と違った選択肢は濃い面で示します。</p>
 <p class="score" id="totalScore">採点済み 0 / 6 問</p>
@@ -1053,6 +1055,13 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 <div class="qbar"><button type="button" class="grade">採点</button><button type="button" class="sub reset">やり直す</button><span class="res" aria-live="polite"></span></div>
 </div>
 <p class="dim">出典：計量経済学I 第2回小テスト演習（担当教員作成）。問題文は配布資料のとおりです。解説は配布の解答解説を要約し、このページの章へのリンクを足しています。</p>
+</section>
+
+<section class="ch" id="qa" style="border-bottom:0">
+<span class="num">掲示板</span>
+<h2>この巻の質問・相談</h2>
+<p>vol.1 の内容で分からなかった所、間違えた理由、ほかの人への回答などを自由に書いてください。ニックネームで投稿できます。科目や巻に関係ない話は<a href="/board/">全体の掲示板</a>へどうぞ。</p>
+<section class="board" data-board="econometrics-vol1"></section>
 </section>
 
 </main>
@@ -1192,5 +1201,6 @@ document.querySelectorAll('main section').forEach(s=>io.observe(s));
 render();
 }
 </script>
+<script src="../../assets/board.js"></script>
 </body>
 </html>

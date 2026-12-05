@@ -27,3 +27,17 @@ econometrics/vol1/         vol.1（第5〜9回）
 - 配布された演習問題を載せるときは、出典（授業名・回・担当教員作成）を明記する
 - 講義スライドそのものは載せない
 - 担当教員から求められたら、該当部分をすぐ削除する
+
+## 掲示板
+
+- 全体の掲示板：`board/index.html`（板の名前 `general`）
+- 各巻の掲示板：各巻ページの末尾（vol.1 は `econometrics-vol1`）
+- 画面：`assets/board.js` と `assets/board.css`
+- サーバー側：`api/posts.js`（一覧・投稿）、`api/report.js`（通報）
+- データベース：Supabase。テーブルは `supabase/setup.sql` で作る
+- Vercel の環境変数：`SUPABASE_URL`、`SUPABASE_SERVICE_ROLE_KEY`（Supabase の secret / service_role の鍵）、`IP_SALT`（適当な長い文字列）
+
+巻を足したら、`api/posts.js` の `BOARDS` に板の名前を1行足し、巻ページの末尾に
+`<section class="board" data-board="板の名前"></section>` と board.js / board.css を置く。
+
+投稿を消すとき：Supabase の Table Editor → `posts` → その行の `hidden` を `true` にする（または行を削除）。

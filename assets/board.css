@@ -1,0 +1,31 @@
+/* 掲示板（全体の掲示板ページ・各巻のページ共通）。色はページ側の --ink などを使う */
+.board{max-width:800px}
+.board .rules{border:1px dashed var(--ink3);border-radius:12px;padding:16px 24px;margin:0 0 24px;font-size:14px;color:var(--ink2)}
+.board .rules b{color:var(--ink)}
+.board .rules ul{margin:8px 0 0;padding-left:20px}
+.board form{display:grid;gap:8px;margin:0 0 32px}
+.board label{font-size:14px;color:var(--ink2)}
+.board input[type=text],.board textarea{width:100%;font-family:inherit;font-size:16px;line-height:1.7;color:var(--ink);background:var(--bg);border:1px solid var(--ink3);border-radius:12px;padding:8px 16px}
+.board input[type=text]{max-width:320px;min-height:44px}
+.board textarea{min-height:112px;resize:vertical}
+.board input:focus-visible,.board textarea:focus-visible,.board button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.board .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.board .row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}
+.board .btn{min-height:44px;padding:0 24px;border-radius:22px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);font-family:inherit;font-size:15px;font-weight:600;cursor:pointer}
+.board .btn.sub{background:var(--bg);color:var(--ink)}
+.board .btn:disabled{opacity:.5;cursor:default}
+.board .msg{font-size:14px;color:var(--ink2)}
+.board .count{font-size:14px;color:var(--ink3);margin:0 0 8px}
+.board .thread{border-top:1px solid var(--line);padding:24px 0}
+.board .post .head{display:flex;flex-wrap:wrap;gap:0 16px;align-items:baseline;font-size:14px;color:var(--ink3)}
+.board .post .nick{font-weight:600;color:var(--ink);font-size:15px}
+.board .post .body{white-space:pre-wrap;overflow-wrap:anywhere;margin:8px 0}
+.board .post .acts{display:flex;gap:16px}
+.board .link{background:none;border:0;padding:0;min-height:44px;font-family:inherit;font-size:14px;color:var(--ink2);cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+.board .link:hover{color:var(--ink)}
+.board .link.warn{color:var(--ink)}
+.board .replies{margin:8px 0 0 24px;padding-left:16px;border-left:2px solid var(--line)}
+.board .replies .post{padding:8px 0}
+.board .reply-form{margin:8px 0 0 40px}
+.board .empty{color:var(--ink3);padding:24px 0;border-top:1px solid var(--line)}
+@media(max-width:600px){.board .replies{margin-left:8px}.board .reply-form{margin-left:0}}
