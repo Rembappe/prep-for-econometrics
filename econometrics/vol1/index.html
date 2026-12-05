@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>計量経済学 第5〜9回 復習</title>
+<title>計量経済学I vol.1 | 復習ノート</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Source+Serif+4:ital,wght@1,400;1,600&display=swap" rel="stylesheet">
@@ -34,6 +34,8 @@ a{color:inherit}
 <style>
 .wrap{max-width:1240px;margin:0 auto;padding:0 max(24px,4vw)}
 .top{border-bottom:1px solid var(--line);padding:48px 0 40px}
+.home{display:inline-flex;align-items:center;min-height:44px;margin:-16px 0 16px;font-size:14px;color:var(--ink2);text-decoration:none}
+.home:hover{color:var(--ink)}
 .top h1{font-size:clamp(28px,4.2vw,40px);letter-spacing:-.01em}
 .lead{color:var(--ink2);max-width:46em;margin-top:16px;font-size:17px}
 .note{font-size:14px;color:var(--ink3);margin:16px 0 0;max-width:46em}
@@ -67,6 +69,7 @@ a{color:inherit}
 </style>
 <header class="top">
 <div class="wrap">
+<a class="home" href="../">← 計量経済学I の巻一覧へ</a>
 <h1>計量経済学I　第5〜9回の復習ノート</h1>
 <p class="lead">計量経済学Iの第5〜9回（中心極限定理・仮説検定・信頼区間・重回帰）を、高校数学からつないで復習するための資料です。ゴールは、配布された演習問題を自力で解けるようになること。最初の第0章で、この先に出てくる記号と言葉を高校数学からつなぎ直します。そのあと各回を「解説 → 例題 → 練習」の順で進め、最後に配布された演習問題に挑戦します。</p>
 <p class="note">非公式・学生作成の復習資料です。講義資料や小テストの問題文は含みません。内容の誤りに気づいたら作成者に教えてください。</p>
@@ -1080,7 +1083,7 @@ h+=ln(75.7647,-4.44118,0.5,8.8,'stroke="var(--ink3)" stroke-width="1.6" stroke-d
 h+=T(sx(4.6),sy(77)+4,'高い群 D=1')+T(R,sy(54),'低い群 D=0','end')+T(sx(4.8),sy(64),'全体の単回帰（傾き −4.44）');return h});
 
 /* 進捗 */
-const KEY="econ-review-public";let st={};try{st=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){st={}}
+const KEY="notes-econometrics-vol1";let st={};try{st=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){st={}}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
 const chs=['ch0','ch5','ch6','ch7','ch8','ch9','finish'];
 function render(){let n=0;chs.forEach(c=>{const d=!!st[c];if(d)n++;document.querySelectorAll(`.st[data-ch="${c}"]`).forEach(e=>e.classList.toggle('done',d));document.querySelectorAll(`.toc a[data-s="${c}"]`).forEach(e=>e.classList.toggle('done',d));const b=document.querySelector(`.donebtn[data-done="${c}"]`);if(b){b.setAttribute('aria-pressed',d);b.querySelector('span').textContent=(d?'完了済み：':'')+b.dataset.label}});
