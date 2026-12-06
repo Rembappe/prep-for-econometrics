@@ -45,6 +45,16 @@ a.jump{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
 .backbtn{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:20;min-height:48px;padding:0 24px;border-radius:24px;border:0;background:var(--ink);color:var(--bg);font-family:inherit;font-size:15px;font-weight:600;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.18)}
 .backbtn[hidden]{display:none}
 </style>
+<style>
+.gl{text-decoration:underline dotted var(--ink3);text-decoration-thickness:1px;text-underline-offset:4px;cursor:help;border-radius:2px}
+.gl:hover,.gl:focus-visible{text-decoration-color:var(--ink);outline:none;background:var(--panel2)}
+.gpop{position:absolute;z-index:30;padding:16px;background:var(--bg);color:var(--ink);border:1px solid var(--ink);border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.16);font-size:15px;line-height:1.7}
+.gpop[hidden]{display:none}
+.gpop p{margin:0 0 8px;color:var(--ink2)}
+.gpop .gt{color:var(--ink3);font-size:14px}
+.gpop .gt b{font-family:"Source Serif 4",Georgia,serif;font-style:italic;font-size:19px;color:var(--ink);font-weight:600}
+.gpop .go{margin:0;font-size:14px}
+</style>
 </head>
 <body>
 
@@ -94,7 +104,7 @@ a.jump{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
 <p class="note">※このサイトは、私的にテスト勉強のために作った教材を、参考として公開しているものです。実際のテストの出題範囲・傾向・難易度を保証するものではありません。このサイトで勉強した結果（テストの出来や点数など）について作成者は責任を負いかねますので、あくまで一つの学習補助としてお使いください。</p>
 <p class="note">※非公式・学生作成の資料です。最後の演習問題6問は、授業で配布された「計量経済学I 第2回小テスト演習」（担当教員作成）の問題文を、出典を明記して掲載しています。内容の誤りに気づいたらGoogleフォームでお知らせください。</p>
 <div class="meta">
-<span><svg class="ic"><use href="#i-hash"/></svg>知らない記号が出たら、各章の冒頭にある記号リンクから第0章に戻れます</span>
+<span><svg class="ic"><use href="#i-hash"/></svg>数式の記号は、点線の下線が付いたものをタップ（クリック）すると意味が出ます</span>
 <span><svg class="ic"><use href="#i-alert"/></svg>つまずきやすい所には「ひとこと」を置いています</span>
 </div>
 <nav class="route" aria-label="学習の道筋">
@@ -231,7 +241,7 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 <h3 id="s-sigma"><svg class="ic"><use href="#i-book"/></svg>0-2　Σ（シグマ）と、平均のバー</h3>
 <p>Σ は高校の数列で習った和の記号と同じです。</p>
 <div class="eq">Σ<sub><i>i</i>=1</sub><sup><i>n</i></sup> <i>X<sub>i</sub></i> = <i>X</i><sub>1</sub> + <i>X</i><sub>2</sub> + … + <i>X<sub>n</sub></i>　　<small>範囲を省略して Σ<sub><i>i</i></sub> <i>X<sub>i</sub></i> や Σ<i>X<sub>i</sub></i> とも書く</small></div>
-<p>文字の上の横棒（バー）は「標本平均」です。<i>X̄</i> は「エックスバー」と読みます。</p>
+<p>文字の上の横棒（バー）は「標本平均」です。<i>X̄</i> は「エックスバー」と読みます。大文字の <i>Ȳ</i> は「標本を取り直すたびに変わる平均」、小文字の <i>ȳ</i> は「今回のデータで実際に計算した平均の数字」です（0-1 の大文字と小文字の区別と同じ）。</p>
 <div class="eq"><i>X̄</i> = <span class="fr"><span>1</span><span><i>n</i></span></span> Σ<sub><i>i</i></sub> <i>X<sub>i</sub></i>　　<i>S<sub>XX</sub></i> = Σ<sub><i>i</i></sub> (<i>X<sub>i</sub></i> − <i>X̄</i>)²<span class="rd"><i>S<sub>XX</sub></i>（エスエックスエックス）は「平均からのずれを二乗して全部足したもの」。<i>X</i> が平均の周りにどれだけ散らばっているかの合計です。</span></div>
 <aside class="col"><svg class="ic"><use href="#i-calc"/></svg><div><b class="ct">具体例で確かめる</b><p><i>X</i> = 1, 2, 3 のとき：Σ<i>X<sub>i</sub></i> = 6、<i>X̄</i> = 2、平均からのずれ <i>X<sub>i</sub></i> − <i>X̄</i> は −1, 0, 1、<i>S<sub>XX</sub></i> = 1 + 0 + 1 = 2。</p><p><b>ずれの合計 Σ(<i>X<sub>i</sub></i> − <i>X̄</i>) はいつも 0</b> になります（−1 + 0 + 1 = 0）。平均はデータの「重心」なので、上へのずれと下へのずれがちょうど釣り合うからです。この事実は回帰の式の変形で何度も使われます。</p></div></aside>
 
@@ -462,7 +472,7 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 </div>
 
 <h3><svg class="ic"><use href="#i-book"/></svg>解説</h3>
-<h4>1. 検定でやっていること</h4>
+<h4 id="c6-1">1. 検定でやっていること</h4>
 <p>「バス会社は平均45分と言っているが、自分の記録は平均40分だった。案内は間違っているのか、たまたま速い日が続いただけか」。これを判断するのが検定です。</p>
 <div class="scroll"><table>
 <thead><tr><th>言葉・記号</th><th>意味</th><th>例</th></tr></thead>
@@ -477,12 +487,12 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 <aside class="col"><svg class="ic"><use href="#i-alert"/></svg><div><b class="ct">つまずきポイント：「棄却しない」≠「正しいと証明された」</b><p>裁判で証拠不十分なら無罪になりますが、無実が証明されたわけではありません。検定も同じで、棄却しないのは「<i>H</i><sub>0</sub> を退けるほどのずれがなかった」だけです。実際、問1の設定では 60 点も 62 点も棄却されません。どちらも「正しい」とは言えませんよね。</p></div></aside>
 
 <h4 id="c6-2">2. 統計量：候補から「ぶれ何個分」離れているか</h4>
-<p>まず <i>σ</i> が分かっている場合（<i>z</i> 検定）。例：<i>n</i> = 16 人、<i>σ</i> = 8、<i>H</i><sub>0</sub>: <i>μ</i> = 50、観測した平均 <i>ȳ</i> = 53.6。</p>
+<p>まず <i>σ</i> が分かっている場合（<i>z</i> 検定）。例：<i>n</i> = 16 人、<i>σ</i> = 8、<i>H</i><sub>0</sub>: <i>μ</i> = 50、今回のデータの平均 <i>ȳ</i> = 53.6（小文字の <i>ȳ</i> は「実際に出た平均の数字」）。</p>
 <details class="recall"><summary><span aria-hidden="true">↩</span> 思い出す：平均のぶれと 1.96（第5回・0-4）</summary><div><p><i>n</i> 個の平均のぶれ（標準偏差）は sd(<i>Ȳ</i>) = <i>σ</i>/√<i>n</i>（第5回 解説1）。</p><p>標準正規分布 N(0, 1) の値は、95% の確率で −1.96 〜 1.96 に入る（0-4）。</p><p class="go"><a class="jump" href="#c5-1">第5回 解説1へ移動する →</a></p></div></details>
 <div class="step"><b class="k">1</b><p><i>H</i><sub>0</sub> が正しければ <i>Ȳ</i> ~ N(50, 8²/16)、つまりぶれは sd(<i>Ȳ</i>) = 8/√16 = 2。</p></div>
-<div class="step"><b class="k">2</b><p>今回の平均は候補から 3.6 離れている。ぶれ2を単位にすると <i>z</i><sub>obs</sub> = (53.6 − 50)/2 = <span class="str">1.8</span> 個分。</p></div>
+<div class="step"><b class="k">2</b><p>今回の平均は候補から 3.6 離れている。ぶれ2を単位にして測る。この「今回のデータで計算した <i>z</i> の値」を <i>z</i><sub>obs</sub> と書く（obs は observed＝「観測された」の略）。<i>z</i><sub>obs</sub> = (53.6 − 50)/2 = <span class="str">1.8</span> 個分。</p></div>
 <div class="step"><b class="k">3</b><p><i>H</i><sub>0</sub> のもとで <i>z</i> は N(0, 1) に従う。5% の両側検定なら、95% が入る範囲 −1.96 〜 1.96 の外に出たら棄却。1.8 は中なので<span class="str">棄却しない</span>。</p></div>
-<div class="eq"><i>z</i><sub>obs</sub> = <span class="fr"><span><i>ȳ</i> − <i>μ</i><sub>0</sub></span><span><i>σ</i>/√<i>n</i></span></span>　　|<i>z</i><sub>obs</sub>| &gt; 臨界値 なら棄却<span class="rd">臨界値：棄却するかどうかの境目の値。棄却域：臨界値より外側の範囲。</span></div>
+<div class="eq"><i>z</i><sub>obs</sub> = <span class="fr"><span><i>ȳ</i> − <i>μ</i><sub>0</sub></span><span><i>σ</i>/√<i>n</i></span></span>　　|<i>z</i><sub>obs</sub>| &gt; 臨界値 なら棄却<span class="rd"><i>z</i><sub>obs</sub>：今回のデータで計算した <i>z</i> の値。<i>ȳ</i>：今回のデータで実際に出た平均。<i>μ</i><sub>0</sub>：帰無仮説の候補の値（例では 50）。<i>σ</i>/√<i>n</i>：平均のぶれ（第5回 解説1）。分子が「候補からどれだけ離れたか」、分母が「ぶれ1個分の大きさ」なので、全体で「ぶれ何個分離れたか」になる。<br>臨界値：棄却するかどうかの境目の値（5%なら 1.96）。棄却域：臨界値より外側の範囲。</span></div>
 <aside class="col"><svg class="ic"><use href="#i-question"/></svg><div><b class="ct">なぜ 0.975 分位点を使うのか</b><p>両側検定では「大きすぎ」と「小さすぎ」の両方で棄却するので、有意水準 5% を左右に 2.5% ずつ分けます。右の境目は「左側の面積が 97.5%」の点、つまり 0.975 分位点 = 1.96 です。10% なら 5% ずつで 0.95 分位点 = 1.645、1% なら 0.995 分位点 = 2.576。</p></div></aside>
 
 <h4 id="c6-3">3. <i>σ</i> が分からないとき：<i>t</i> 検定</h4>
@@ -508,7 +518,7 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 <p>本当は真の <i>μ</i> からのずれを使いたいのですが、<i>μ</i> は分からないので <i>ȳ</i> で代用します。ところが <i>ȳ</i> は「このデータに一番近い点」なので、そこから測ると必ず小さめに出ます。平均すると Σ(<i>Y<sub>i</sub></i> − <i>Ȳ</i>)² の期待値は <i>nσ</i>² ではなく (<i>n</i> − 1)<i>σ</i>² になることが分かっていて、<i>n</i> − 1 で割るとちょうど <i>σ</i>² になります。</p>
 <aside class="col"><svg class="ic"><use href="#i-bulb"/></svg><div><b class="ct">簡単に言うと</b><p><i>n</i> で割ると平均して (<i>n</i> − 1)/<i>n</i> 倍だけ小さく見積もる（問1エでは 15/16 倍）。「平均的に真の値に一致する」ことを<b>不偏</b>といい、<i>n</i> − 1 で割ったものが不偏分散です。もう一つの見方：ずれの合計は必ず 0 なので、<i>n</i> 個のずれのうち自由に決まるのは <i>n</i> − 1 個。この個数が自由度です。</p></div></aside>
 
-<h4>5. <i>p</i> 値</h4>
+<h4 id="c6-5">5. <i>p</i> 値</h4>
 <p><i>p</i> 値は「<i>H</i><sub>0</sub> が正しいとして標本を取り直したとき、今回と同じかそれ以上に候補から離れた統計量が出る確率」です。両側検定では左右両方の裾を足します。</p>
 <figure class="fig">
 <svg id="figP" viewBox="0 0 720 220" role="img" aria-label="z=1.8 のときのp値"></svg>
@@ -619,7 +629,7 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 <aside class="col"><svg class="ic"><use href="#i-question"/></svg><div><b class="ct">なぜ <i>n</i> − 2 で割るのか</b><p>OLS 直線は同じデータに一番よく合うように高さと傾きを選んだ線なので、残差は誤差より小さめに出ます（<a class="jump" href="#c6-4">第6回 解説4</a>で <i>ȳ</i> から測るとずれが小さく出たのと同じ理由）。今回は高さ（切片）と傾きの2つをデータに合わせたので、残差には「合計が0」「<i>X</i> のずれとの積の合計が0」の2つの条件がかかり、自由に動けるのは <i>n</i> − 2 個。</p><p>結論：残差の二乗和の期待値は (<i>n</i> − 2)<i>σ</i>²。だから <i>n</i> − 2 で割ると <i>σ</i>² の不偏な見積もりになります。<i>n</i> で割ると小さすぎる（問4ウ）。</p></div></aside>
 <div class="eq"><i>s<sub>U</sub></i>² = <span class="fr"><span>Σ<i>ê<sub>i</sub></i>²</span><span><i>n</i> − 2</span></span>　　se(<span class="h"><i>β</i></span><sub>1</sub>) = <span class="fr"><span><i>s<sub>U</sub></i></span><span>√<i>S<sub>XX</sub></i></span></span><span class="rd"><i>s<sub>U</sub></i>：誤差の標準偏差 <i>σ</i> の見積もり。se(<span class="h"><i>β</i></span><sub>1</sub>)：傾きの推定値のぶれの見積もり（標準誤差）。</span></div>
 
-<h4>2. 母平均の検定とまったく同じ形</h4>
+<h4 id="c7-2">2. 母平均の検定とまったく同じ形</h4>
 <details class="recall"><summary><span aria-hidden="true">↩</span> 思い出す：<i>t</i> 検定の手順（第6回 解説3）</summary><div><p>① 統計量 ＝（推定値 − 候補の値）÷ 標準誤差。② 自由度に合った <i>t</i> 分布の臨界値（5%なら <i>t</i><sub>0.975, 自由度</sub>）と比べる。③ |統計量| が臨界値を超えたら棄却。</p><p class="go"><a class="jump" href="#c6-3">第6回 解説3へ移動する →</a></p></div></details>
 <div class="scroll"><table>
 <thead><tr><th></th><th>母平均（第6回）</th><th>傾き（第7回）</th></tr></thead>
@@ -802,7 +812,7 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 <figcaption>横軸：補習時間 <i>X</i>（時間）、縦軸：補習後の得点 <i>Y</i>（点）。例題9の6人。白丸が低い群、黒丸が高い群。実線は重回帰の平行線（傾き 1.7）、破線は全員まとめた単回帰（傾き −4.44）。</figcaption>
 </figure>
 
-<h4>2. 記号の確認</h4>
+<h4 id="c9-2">2. 記号の確認</h4>
 <div class="scroll"><table>
 <thead><tr><th>記号</th><th>読み方・意味</th></tr></thead>
 <tbody>
@@ -826,7 +836,7 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 <p>群の平均点の差には「群が違うこと」と「平均の補習時間が違うこと」の両方の効果が混ざっています。時間の差のぶん <i>β</i><sub>1</sub> × (時間差) を引くと、時間をそろえた群の差が残ります。</p>
 <aside class="col"><svg class="ic"><use href="#i-alert"/></svg><div><b class="ct">つまずきポイント：引く量の符号</b><p><b>講義</b>：高い群の方が時間が短い（時間差が負）、<i>β</i><sub>1</sub> &gt; 0 → 引く量が負 → <i>β</i><sub>2</sub> は平均点の差より<b>大きい</b>。</p><p><b>問5</b>：高い群の方が時間が長い（時間差が正）、<i>β</i><sub>1</sub> &gt; 0 → 引く量が正 → <i>β</i><sub>2</sub> は平均点の差より<b>小さい</b>。</p><p><b>特例</b>：群の中で時間と得点が無関係（E[<i>X̃Ỹ</i>] = 0）なら <i>β</i><sub>1</sub> = 0 で、<i>β</i><sub>2</sub> は平均点の差そのもの。</p></div></aside>
 
-<h4>5. 連続な変数でも同じ：「その事前得点なら普通はこのくらい」を引く</h4>
+<h4 id="c9-5">5. 連続な変数でも同じ：「その事前得点なら普通はこのくらい」を引く</h4>
 <p>事前得点 <i>Z</i> が 0/1 ではなく点数（連続量）のときは、群の平均の代わりに「<i>Z</i> から直線で予測した値」を引きます。</p>
 <div class="scroll"><table>
 <thead><tr><th>記号</th><th>意味</th></tr></thead>
@@ -1230,6 +1240,7 @@ render();
 }
 </script>
 <script src="../../assets/board.js"></script>
+<script src="../../assets/glossary.js"></script>
 <script>
 {
 const b=document.createElement('button');b.className='backbtn';b.type='button';b.textContent='↩ 元の場所に戻る';b.hidden=true;document.body.append(b);
