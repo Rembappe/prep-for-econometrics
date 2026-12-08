@@ -40,6 +40,8 @@ const G = {
   's_U':    ['s_U', 'エス・ユー', '誤差の標準偏差 σ の見積もり。残差の二乗和を n − 2 で割って平方根をとったもの。', 'c7-1'],
   'b_0':    ['b₀', 'ビーゼロ', '傾きの候補の値（帰無仮説 H₀: β₁ = b₀ の b₀）。', 'c7-2'],
   'c':      ['c', 'シー', '臨界値。5% の両側検定なら t₀.₉₇₅,n−2。', 'c7-3'],
+  'F_ν':    ['F_ν(t)', 'エフ・ニュー', 't 分布の累積分布関数。自由度 ν の t 分布で t より左の面積。正規分布の Φ の t 分布版（例：F₉₈(2.00) = 0.975866）。', 'c6-3'],
+  'k':      ['k', 'ケー', 'この問題だけの記号。棄却するかどうかの境界（|Ȳ − 45| > k なら棄却）。', 'c6-6'],
   // 第8回
   'm':      ['m(x)', 'エム', '条件付き期待値。X = x の人たちだけで見た Y の平均。曲線でもよい。', 'c8-2'],
   'L':      ['L', 'エル', '線形射影。Y を直線（一次式）で予測するとき、二乗誤差の期待値が一番小さくなる式。', 'c8-2'],
@@ -57,7 +59,7 @@ const G = {
   'PX':     ['P_X(Z)', 'ピー・エックス', 'X を定数と Z で直線予測した値（補助回帰）。「その事前得点ならだいたいこのくらい」。', 'c9-5'],
   'PY':     ['P_Y(Z)', 'ピー・ワイ', 'Y を定数と Z で直線予測した値（補助回帰）。', 'c9-5'],
 };
-const ALIAS = { 'Y_1':'Y_i','Y_2':'Y_i','Y_5':'Y_i','Y_16':'Y_i','Y_25':'Y_i','Y_36':'Y_i','Y_n':'Y_i','X_1':'X_i','X_n':'X_i','U_1':'U_i','U_3':'U_i','sY':'s_Y','sU':'s_U','Yi':'Y_i','Xi':'X_i','yi':'y_i','Ui':'U_i','êi':'ê_i','Ŷi':'Ŷ_i','Ei':'E_i','Yn':'Y_i' };
+const ALIAS = { 'F_98':'F_ν','F_18':'F_ν','F_3':'F_ν','Fν':'F_ν','Y_1':'Y_i','Y_2':'Y_i','Y_5':'Y_i','Y_16':'Y_i','Y_25':'Y_i','Y_36':'Y_i','Y_n':'Y_i','X_1':'X_i','X_n':'X_i','U_1':'U_i','U_3':'U_i','sY':'s_Y','sU':'s_U','Yi':'Y_i','Xi':'X_i','yi':'y_i','Ui':'U_i','êi':'ê_i','Ŷi':'Ŷ_i','Ei':'E_i','Yn':'Y_i' };
 
 function keyOf(el) {
   const hat = el.parentElement && el.parentElement.classList.contains('h');
@@ -100,7 +102,7 @@ function open(host, k) {
 }
 
 document.querySelectorAll('main i').forEach(el => {
-  if (el.closest('.gpop, summary, h2, h3, h4, .toc, label, button')) return;
+  if (el.closest('.gpop, summary, h2, h3, h4, .toc, label, button, .nogl')) return;
   const r = keyOf(el); if (!r) return;
   if (r.host.classList.contains('gl')) return;
   r.host.classList.add('gl'); r.host.dataset.g = r.k; r.host.tabIndex = 0;
