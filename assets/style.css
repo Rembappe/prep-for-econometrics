@@ -85,3 +85,12 @@ footer{border-top:1px solid var(--line);padding:24px 0 48px;font-size:14px;color
 .dots span.on{width:24px;background:var(--ink)}
 button:focus-visible,a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 @media(max-width:600px){.slide{flex-basis:86%}}
+
+/* 更新情報 */
+.news{margin:0 0 48px}
+.news ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.news li{display:grid;grid-template-columns:104px minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--line);font-size:15px;line-height:1.8}
+.news time{color:var(--ink3);font-size:14px;font-variant-numeric:tabular-nums}
+.news a{color:var(--ink)}
+.news-note{font-size:13px;color:var(--ink3);margin-top:8px}
+@media(max-width:600px){.news li{grid-template-columns:1fr;gap:0}}
