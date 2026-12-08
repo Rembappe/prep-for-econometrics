@@ -102,7 +102,7 @@ a.jump{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
 <h1>計量経済学I　第5〜9回の復習と第2回小テスト対策</h1>
 <p class="lead">ゴールは、第2回小テスト演習の6問（各5択・正しいものをすべて選ぶ）を自力で解けるようになること。最初の第0章で、この先に出てくる記号と言葉を高校数学からつなぎ直します。そのあと各回を「解説 → 例題 → 練習」の順で進め、最後に本番形式の6問を解きます。</p>
 <p class="note">※このサイトは、私的にテスト勉強のために作った教材を、参考として公開しているものです。実際のテストの出題範囲・傾向・難易度を保証するものではありません。このサイトで勉強した結果（テストの出来や点数など）について作成者は責任を負いかねますので、あくまで一つの学習補助としてお使いください。</p>
-<p class="note">※非公式・学生作成の資料です。「補足資料の演習」の8問は第6回・第7回の補足資料（担当教員作成）、最後の6問は「計量経済学I 第2回小テスト演習」（担当教員作成）の問題文を、出典を明記して掲載しています。内容の誤りに気づいたらGoogleフォームでお知らせください。</p>
+<p class="note">※非公式・学生作成の資料です。「補足資料の演習」の12問は第6回・第7回・第9回の補足資料（担当教員作成）、最後の6問は「計量経済学I 第2回小テスト演習」（担当教員作成）の問題文を、出典を明記して掲載しています。内容の誤りに気づいたらGoogleフォームでお知らせください。</p>
 <div class="meta">
 <span><svg class="ic"><use href="#i-hash"/></svg>数式の記号は、点線の下線が付いたものをタップ（クリック）すると意味が出ます</span>
 <span><svg class="ic"><use href="#i-alert"/></svg>つまずきやすい所には「ひとこと」を置いています</span>
@@ -212,7 +212,7 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 <a href="#ch9" data-s="ch9">第9回 重回帰</a>
 <a href="#sheet" data-s="sheet">公式と分布表</a>
 <a href="#traps" data-s="traps">ひっかけ一覧</a>
-<a href="#drill" data-s="drill">補足の演習 8問</a>
+<a href="#drill" data-s="drill">補足の演習 12問</a>
 <a href="#test" data-s="test">本番 6問</a>
 <a href="#qa" data-s="qa">質問・相談</a>
 </nav>
@@ -827,12 +827,12 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 <p><i>d</i> に 0 と 1 を入れると、低い群は <i>β</i><sub>0</sub> + <i>β</i><sub>1</sub><i>x</i>、高い群は (<i>β</i><sub>0</sub> + <i>β</i><sub>2</sub>) + <i>β</i><sub>1</sub><i>x</i>。<span class="str">傾き <i>β</i><sub>1</sub> が共通で、切片だけ <i>β</i><sub>2</sub> ずれた2本の平行線</span>です。</p>
 <aside class="col"><svg class="ic"><use href="#i-bulb"/></svg><div><b class="ct">簡単に言うと：係数の読み方</b><p><i>β</i><sub>1</sub>：<b>群をそろえて</b>、時間が1時間違うと予測がいくつ違うか（同じ直線の上を1つ右へ）。</p><p><i>β</i><sub>2</sub>：<b>時間をそろえて</b>、群が違うと予測がいくつ違うか（同じ <i>x</i> で2本の線の間の縦の距離）。</p></div></aside>
 
-<h4>3. <i>β</i><sub>1</sub>：自分の群の平均を引いてから傾きを測る</h4>
+<h4 id="c9-3">3. <i>β</i><sub>1</sub>：自分の群の平均を引いてから傾きを測る</h4>
 <p>各人の時間と得点から、自分の群の平均を引きます。すると群ごとにずれていた中心が原点にそろい、群どうしの違いが消えて「群の中の長短・高低」だけが残ります。そのずれ同士の傾きが <i>β</i><sub>1</sub> です。</p>
 <div class="eq"><i>β</i><sub>1</sub> = <span class="fr"><span>E[<i>X̃Ỹ</i>]</span><span>E[<i>X̃</i>²]</span></span><span class="rd">形は<a class="jump" href="#s-reg">第0章 0-6</a>の単回帰の傾き Σ(<i>X<sub>i</sub></i> − <i>X̄</i>)(<i>Y<sub>i</sub></i> − <i>Ȳ</i>)/Σ(<i>X<sub>i</sub></i> − <i>X̄</i>)² と同じ。違いは「全体の平均」ではなく「自分の群の平均」からのずれを使うことだけ。</span></div>
 <aside class="col"><svg class="ic"><use href="#i-bulb"/></svg><div><b class="ct">たとえ</b><p>学校ごとに難しさが違うテストの点を比べるとき、点数そのものではなく「自分の学校の平均より何点上か」で比べますよね。群の平均を引くのはそれと同じです。</p></div></aside>
 
-<h4>4. <i>β</i><sub>2</sub>：平均点の差から「時間の差のぶん」を引く</h4>
+<h4 id="c9-4">4. <i>β</i><sub>2</sub>：平均点の差から「時間の差のぶん」を引く</h4>
 <div class="eq"><i>β</i><sub>2</sub> = (<i>μ</i><sub><i>Y</i>1</sub> − <i>μ</i><sub><i>Y</i>0</sub>) − <i>β</i><sub>1</sub>(<i>μ</i><sub><i>X</i>1</sub> − <i>μ</i><sub><i>X</i>0</sub>)　　<i>β</i><sub>0</sub> = <i>μ</i><sub><i>Y</i>0</sub> − <i>β</i><sub>1</sub><i>μ</i><sub><i>X</i>0</sub></div>
 <p>群の平均点の差には「群が違うこと」と「平均の補習時間が違うこと」の両方の効果が混ざっています。時間の差のぶん <i>β</i><sub>1</sub> × (時間差) を引くと、時間をそろえた群の差が残ります。</p>
 <aside class="col"><svg class="ic"><use href="#i-alert"/></svg><div><b class="ct">つまずきポイント：引く量の符号</b><p><b>講義</b>：高い群の方が時間が短い（時間差が負）、<i>β</i><sub>1</sub> &gt; 0 → 引く量が負 → <i>β</i><sub>2</sub> は平均点の差より<b>大きい</b>。</p><p><b>問5</b>：高い群の方が時間が長い（時間差が正）、<i>β</i><sub>1</sub> &gt; 0 → 引く量が正 → <i>β</i><sub>2</sub> は平均点の差より<b>小さい</b>。</p><p><b>特例</b>：群の中で時間と得点が無関係（E[<i>X̃Ỹ</i>] = 0）なら <i>β</i><sub>1</sub> = 0 で、<i>β</i><sub>2</sub> は平均点の差そのもの。</p></div></aside>
@@ -849,7 +849,7 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 <p>この <i>X̃</i>, <i>Ỹ</i> 同士の傾きが、元の重回帰 <i>L</i>(<i>x</i>, <i>z</i>) = <i>β</i><sub>0</sub> + <i>β</i><sub>1</sub><i>x</i> + <i>β</i><sub>2</sub><i>z</i> の <i>β</i><sub>1</sub> と一致します。だから <i>β</i><sub>1</sub> は「<i>Z</i> をそろえて <i>X</i> が1違うときの予測値の差」。<i>Z</i> が同じで時間が2違えば、予測値の差は 2<i>β</i><sub>1</sub>。</p>
 <aside class="col"><svg class="ic"><use href="#i-alert"/></svg><div><b class="ct">つまずきポイント：<i>β</i><sub>1</sub> の符号を決めるもの</b><p><i>P<sub>X</sub></i>(<i>z</i>) の傾きは「事前得点と補習時間の関係」を表すだけで、補習と得点の関係ではありません。<i>β</i><sub>1</sub> の符号は「同じ事前得点の中で、時間が長い人ほど得点も高いか」（<i>X̃</i> と <i>Ỹ</i> の関係）で決まります（問6エ）。</p><p>また <i>β</i><sub>1</sub> は「事前得点を考えずに比べた差」ではありません。それは単回帰の傾き Cov(<i>X</i>, <i>Y</i>)/Var(<i>X</i>) です（問6イ）。</p></div></aside>
 
-<h4>6. 変数を付け替えたとき、何が変わって何が変わらないか</h4>
+<h4 id="c9-6">6. 変数を付け替えたとき、何が変わって何が変わらないか</h4>
 <div class="scroll"><table>
 <thead><tr><th>付け替え</th><th><i>X</i> の係数</th><th>もう一方の係数</th><th>切片</th><th>理由</th></tr></thead>
 <tbody>
@@ -1013,6 +1013,7 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 .drillnav{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0}
 .drillnav a{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border:1px solid var(--line);border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px}
 .drillnav a:hover{border-color:var(--ink)}
+.drillh{margin-top:64px;padding-top:24px;border-top:1px solid var(--line)}
 .pr .sq{margin:0 0 8px;padding-left:40px;text-indent:-40px}
 .pr .sq b{display:inline-block;width:40px;text-indent:0;font-weight:600}
 .pr .sq *{text-indent:0}
@@ -1026,13 +1027,13 @@ details.hint[open] summary{background:var(--panel);color:var(--ink);border-color
 </style>
 <!-- ===================== 補足資料の演習 ===================== -->
 <section class="ch" id="drill">
-<div class="chh"><div><span class="num">演習</span><h2>補足資料の演習問題を解く（第6回・第7回）</h2></div></div>
-<p>第6回・第7回の補足資料の最後にある演習問題を、問題文そのままで載せています。小テストの選択肢は、ここで手を動かして出した数字で判断できるものばかりです。</p>
+<div class="chh"><div><span class="num">演習</span><h2>補足資料の演習問題を解く（第6回・第7回・第9回）</h2></div></div>
+<p>第6回・第7回・第9回の補足資料の最後にある演習問題を、問題文そのままで載せています。小テストの選択肢は、ここで手を動かして出した数字で判断できるものばかりです。</p>
 <div class="goal"><b>進め方</b>　まず紙に自分で解く。止まったら「思い出す」で前提を確認し、それでも進まなければ「ヒント」、最後に「答えと解き方」で答え合わせ。表の値は各問題の灰色の枠にまとめたので、分布表を探しに行かなくて大丈夫です。</div>
 <p class="dim">問題文の決まり（補足資料の冒頭より）：特に断らない限り検定はすべて両側検定。統計量は小数第3位、確率は小数第4位まで求める。sd は「本当のばらつき（<i>σ</i> が分かっているとき）」、se は「データから見積もったばらつき」。</p>
 
 <nav class="drillnav" aria-label="演習の問題一覧">
-<a href="#d6-1">6-1 二種類の過誤</a><a href="#d6-2">6-2 <i>z</i> 検定</a><a href="#d6-3">6-3 <i>t</i> 検定</a><a href="#d6-4">6-4 解釈</a><a href="#d7-1">7-1 5区画の回帰</a><a href="#d7-2">7-2 候補ごとの <i>p</i> 値</a><a href="#d7-3">7-3 被覆率</a><a href="#d7-4">7-4 区間の幅</a>
+<a href="#d6-1">6-1 二種類の過誤</a><a href="#d6-2">6-2 <i>z</i> 検定</a><a href="#d6-3">6-3 <i>t</i> 検定</a><a href="#d6-4">6-4 解釈</a><a href="#d7-1">7-1 5区画の回帰</a><a href="#d7-2">7-2 候補ごとの <i>p</i> 値</a><a href="#d7-3">7-3 被覆率</a><a href="#d7-4">7-4 区間の幅</a><a href="#d9-1">9-1 平行線</a><a href="#d9-2">9-2 連続な <i>Z</i></a><a href="#d9-3">9-3 測り方</a><a href="#d9-4">9-4 正誤</a>
 </nav>
 
 <!-- ---------- 6-1 ---------- -->
@@ -1397,8 +1398,191 @@ details.hint[open] summary{background:var(--panel);color:var(--ink);border-color
 </div></details>
 </div>
 
-<aside class="col"><svg class="ic"><use href="#i-question"/></svg><div><b class="ct">第9回の補足資料について</b><p>第9回は講義スライドのみで、補足資料の演習問題はまだ手元にありません。配布されたら同じ形で追加します。第9回の練習は<a class="jump" href="#ch9">第9回の章</a>の練習問題と、本番の問5・問6で確認できます。</p></div></aside>
-<p class="dim">出典：計量経済学I 第6回・第7回 補足資料「演習問題と解答」（担当教員作成）。問題文は配布資料のとおりです。解答は配布の解答解説をもとに、途中の式と説明を補っています。</p>
+
+<h3 class="drillh" id="d9">第9回の演習（4問）</h3>
+<p>第9回は記号が多いので、先に<a class="jump" href="#c9-2">第9回 2「記号の確認」</a>を開いておくと楽です。記号をタップすると意味も出ます（この4問では <i>Z</i> は「事前得点」の意味）。</p>
+
+<!-- ---------- 9-1 ---------- -->
+<div class="pr" id="d9-1" data-ctx="z9">
+<span class="lab">第9回 問1　二群の条件付き期待値と平行線の線形射影</span>
+<div class="given">二つの群の割合を <i>p</i><sub>0</sub> = <i>p</i><sub>1</sub> = 1/2 とする。補習時間 <i>X</i> は，群 0 では 4・6・8 時間，群 1 では 2・4・6 時間を，それぞれ確率 1/3 でとる。得点は <i>Y</i> = <i>m</i>(<i>X</i>, <i>D</i>) + <i>U</i> で決まり，E[<i>U</i> | <i>X</i>, <i>D</i>] = 0 とする。条件付き期待値 <i>m</i>(<i>x</i>, <i>d</i>) は次のとおりである。</div>
+<div class="scroll"><table>
+<thead><tr><th>群 <i>d</i></th><th class="r" colspan="3">0</th><th class="r" colspan="3">1</th></tr></thead>
+<tbody>
+<tr><td>補習時間 <i>x</i></td><td class="r">4</td><td class="r">6</td><td class="r">8</td><td class="r">2</td><td class="r">4</td><td class="r">6</td></tr>
+<tr><td><i>m</i>(<i>x</i>, <i>d</i>)</td><td class="r">40</td><td class="r">46</td><td class="r">52</td><td class="r">72</td><td class="r">82</td><td class="r">92</td></tr>
+</tbody></table></div>
+<figure class="fig"><svg viewBox="0 0 700 300" role="img" aria-label="各群の条件付き期待値の6点"><line x1="60" y1="250" x2="660" y2="250" stroke="var(--ink3)"/><line x1="60" y1="30" x2="60" y2="250" stroke="var(--ink3)"/><text x="60" y="270" text-anchor="middle" font-size="13" fill="var(--ink2)">0</text><text x="180" y="270" text-anchor="middle" font-size="13" fill="var(--ink2)">2</text><text x="300" y="270" text-anchor="middle" font-size="13" fill="var(--ink2)">4</text><text x="420" y="270" text-anchor="middle" font-size="13" fill="var(--ink2)">6</text><text x="540" y="270" text-anchor="middle" font-size="13" fill="var(--ink2)">8</text><text x="660" y="270" text-anchor="middle" font-size="13" fill="var(--ink2)">10</text><text x="50" y="254.0" text-anchor="end" font-size="13" fill="var(--ink2)">20</text><text x="50" y="199.0" text-anchor="end" font-size="13" fill="var(--ink2)">40</text><text x="50" y="144.0" text-anchor="end" font-size="13" fill="var(--ink2)">60</text><text x="50" y="89.0" text-anchor="end" font-size="13" fill="var(--ink2)">80</text><text x="50" y="34.0" text-anchor="end" font-size="13" fill="var(--ink2)">100</text><text x="360" y="292" text-anchor="middle" font-size="13" fill="var(--ink2)">補習時間 x（時間）</text><polyline points="300,195.0 420,178.5 540,162.0" fill="none" stroke="var(--ink3)" stroke-dasharray="5 4"/><polyline points="180,107.0 300,79.5 420,52.0" fill="none" stroke="var(--ink)" stroke-dasharray="5 4"/><circle cx="300" cy="195.0" r="5" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.5"/><text x="308" y="187.0" font-size="12" fill="var(--ink2)">40</text><circle cx="420" cy="178.5" r="5" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.5"/><text x="428" y="170.5" font-size="12" fill="var(--ink2)">46</text><circle cx="540" cy="162.0" r="5" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.5"/><text x="548" y="154.0" font-size="12" fill="var(--ink2)">52</text><circle cx="180" cy="107.0" r="5" fill="var(--ink)" stroke="var(--ink)" stroke-width="1.5"/><text x="188" y="99.0" font-size="12" fill="var(--ink2)">72</text><circle cx="300" cy="79.5" r="5" fill="var(--ink)" stroke="var(--ink)" stroke-width="1.5"/><text x="308" y="71.5" font-size="12" fill="var(--ink2)">82</text><circle cx="420" cy="52.0" r="5" fill="var(--ink)" stroke="var(--ink)" stroke-width="1.5"/><text x="428" y="44.0" font-size="12" fill="var(--ink2)">92</text><text x="564.0" y="166.0" font-size="13" fill="var(--ink)">群0</text><text x="444.0" y="56.0" font-size="13" fill="var(--ink)">群1</text></svg><figcaption>表の値を図示したもの。破線は各群の条件付き期待値（白丸が群0、黒丸が群1）。</figcaption></figure>
+<div class="given"><i>Y</i> を定数項・<i>X</i>・<i>D</i> へ線形射影した予測式を <i>L</i>(<i>x</i>, <i>d</i>) = <i>β</i><sub>0</sub> + <i>β</i><sub>1</sub><i>x</i> + <i>β</i><sub>2</sub><i>d</i> と書く。平行線を選ぶ際には，得点 <i>Y</i> への二乗予測誤差と，条件付き期待値 <i>m</i>(<i>X</i>, <i>D</i>) への二乗誤差を最小にする係数が同じになることを用いてよい。</div>
+<p class="sq"><b>（1）</b>群ごとの期待値 <i>μ</i><sub><i>X</i>0</sub>, <i>μ</i><sub><i>X</i>1</sub>, <i>μ</i><sub><i>Y</i>0</sub>, <i>μ</i><sub><i>Y</i>1</sub> を求めよ。<i>μ<sub>Yd</sub></i> = E[<i>m</i>(<i>X</i>, <i>d</i>) | <i>D</i> = <i>d</i>] を用いてよい。</p>
+<p class="sq"><b>（2）</b>傾きを <i>b</i> に固定すると，各群の切片は，直線が点 (<i>μ<sub>Xd</sub></i>, <i>μ<sub>Yd</sub></i>) を通るように選ばれる（補足 1）。条件付き期待値とこの直線との差 <i>m</i>(<i>x</i>, <i>d</i>) − {<i>μ<sub>Yd</sub></i> + <i>b</i>(<i>x</i> − <i>μ<sub>Xd</sub></i>)} を，<i>b</i> = 3, 4, 5 のそれぞれについて表の六つの (<i>x</i>, <i>d</i>) で求めよ。差の二乗の期待値が最も小さいのはどの <i>b</i> か。</p>
+<p class="sq"><b>（3）</b>（1）で求めた群ごとの期待値と，（2）で選んだ傾き <i>β</i><sub>1</sub> を使い，予測直線を図示する。群 0 の切片は <i>β</i><sub>0</sub>，群 1 の切片は <i>β</i><sub>0</sub> + <i>β</i><sub>2</sub> である。二本の直線がそれぞれの群の期待値の点 (<i>μ</i><sub><i>X</i>0</sub>, <i>μ</i><sub><i>Y</i>0</sub>)，(<i>μ</i><sub><i>X</i>1</sub>, <i>μ</i><sub><i>Y</i>1</sub>) を通る条件は <i>μ</i><sub><i>Y</i>0</sub> = <i>β</i><sub>0</sub> + <i>β</i><sub>1</sub><i>μ</i><sub><i>X</i>0</sub>，<i>μ</i><sub><i>Y</i>1</sub> = (<i>β</i><sub>0</sub> + <i>β</i><sub>2</sub>) + <i>β</i><sub>1</sub><i>μ</i><sub><i>X</i>1</sub> である。上の二式に値を代入し，<i>β</i><sub>0</sub>，<i>β</i><sub>0</sub> + <i>β</i><sub>2</sub>，<i>β</i><sub>2</sub> の順に求めよ。求めた値を使い，横軸を補習時間 <i>x</i>，縦軸を得点として，群 0 の直線 <i>y</i> = <i>β</i><sub>0</sub> + <i>β</i><sub>1</sub><i>x</i> と群 1 の直線 <i>y</i> = (<i>β</i><sub>0</sub> + <i>β</i><sub>2</sub>) + <i>β</i><sub>1</sub><i>x</i> を同じ図に描け。各群の切片と期待値の点も示せ。</p>
+<details class="recall"><summary><span aria-hidden="true">↩</span> 思い出す：条件付き期待値・群の平均・平行線</summary><div>
+<p><b><i>m</i>(<i>x</i>, <i>d</i>)</b> = E[<i>Y</i> | <i>X</i> = <i>x</i>, <i>D</i> = <i>d</i>]：群 <i>d</i> で補習時間が <i>x</i> の人たちだけの平均得点。<i>U</i> はそこからの個人のずれで、平均すると 0。</p>
+<p><b><i>μ<sub>Xd</sub></i>, <i>μ<sub>Yd</sub></i></b>：群 <i>d</i> の中での補習時間・得点の平均。</p>
+<p><b>重回帰の形</b>：<i>L</i>(<i>x</i>, <i>d</i>) = <i>β</i><sub>0</sub> + <i>β</i><sub>1</sub><i>x</i> + <i>β</i><sub>2</sub><i>d</i> は、<i>d</i> = 0 なら切片 <i>β</i><sub>0</sub>、<i>d</i> = 1 なら切片 <i>β</i><sub>0</sub> + <i>β</i><sub>2</sub> の、<span class="str">傾きが共通の二本の平行線</span>。傾きを決めたら、各直線は自分の群の平均の点を通るように置く。</p>
+<p class="go"><a class="jump" href="#c9-2">第9回 2（記号）へ →</a>　<a class="jump" href="#c9-3">第9回 3（<i>β</i><sub>1</sub>：群の平均を引いてから傾き）へ →</a></p></div></details>
+<details class="hint"><summary>ヒント</summary><div class="ans">
+<p>（1）各群の3つの値は確率1/3ずつなので、ふつうの平均でいい。</p>
+<p>（2）差は {<i>m</i> − <i>μ<sub>Yd</sub></i>} − <i>b</i>(<i>x</i> − <i>μ<sub>Xd</sub></i>) と書き直せる。先に「群の平均からのずれ」<i>x</i> − <i>μ<sub>Xd</sub></i> と <i>m</i> − <i>μ<sub>Yd</sub></i> を6点ぶん表にすると、あとは <i>b</i> を掛けて引くだけ。6点は確率 1/6 ずつ（群が1/2 × 各値1/3）。</p>
+<p>（3）46 = <i>β</i><sub>0</sub> + 4 × 6 のように数字を入れるだけ。</p>
+</div></details>
+<details><summary>答えと解き方</summary><div class="ans">
+<p><b>（1）</b></p>
+<div class="eq"><i>μ</i><sub><i>X</i>0</sub> = (4 + 6 + 8)/3 = <b>6</b>　<i>μ</i><sub><i>X</i>1</sub> = (2 + 4 + 6)/3 = <b>4</b>　<i>μ</i><sub><i>Y</i>0</sub> = (40 + 46 + 52)/3 = <b>46</b>　<i>μ</i><sub><i>Y</i>1</sub> = (72 + 82 + 92)/3 = <b>82</b></div>
+<p><b>（2）</b>差 = {<i>m</i>(<i>x</i>, <i>d</i>) − <i>μ<sub>Yd</sub></i>} − <i>b</i>(<i>x</i> − <i>μ<sub>Xd</sub></i>)。</p>
+<div class="scroll"><table>
+<thead><tr><th>(<i>x</i>, <i>d</i>)</th><th class="r">(4, 0)</th><th class="r">(6, 0)</th><th class="r">(8, 0)</th><th class="r">(2, 1)</th><th class="r">(4, 1)</th><th class="r">(6, 1)</th></tr></thead>
+<tbody>
+<tr><td><i>x</i> − <i>μ<sub>Xd</sub></i></td><td class="r">−2</td><td class="r">0</td><td class="r">2</td><td class="r">−2</td><td class="r">0</td><td class="r">2</td></tr>
+<tr><td><i>m</i> − <i>μ<sub>Yd</sub></i></td><td class="r">−6</td><td class="r">0</td><td class="r">6</td><td class="r">−10</td><td class="r">0</td><td class="r">10</td></tr>
+<tr><td>差（<i>b</i> = 3）</td><td class="r">0</td><td class="r">0</td><td class="r">0</td><td class="r">−4</td><td class="r">0</td><td class="r">4</td></tr>
+<tr><td>差（<i>b</i> = 4）</td><td class="r">2</td><td class="r">0</td><td class="r">−2</td><td class="r">−2</td><td class="r">0</td><td class="r">2</td></tr>
+<tr><td>差（<i>b</i> = 5）</td><td class="r">4</td><td class="r">0</td><td class="r">−4</td><td class="r">0</td><td class="r">0</td><td class="r">0</td></tr>
+</tbody></table></div>
+<p class="dim">例：(4, 0) で <i>b</i> = 4 なら −6 − 4 × (−2) = 2。</p>
+<p>各点の確率は 1/6 なので、差の二乗の期待値は</p>
+<div class="eq"><i>b</i> = 3：(16 + 16)/6 = 16/3　　<i>b</i> = 4：(4 + 4 + 4 + 4)/6 = 8/3　　<i>b</i> = 5：(16 + 16)/6 = 16/3</div>
+<p><b><i>b</i> = 4</b> が最も小さい。群0だけなら傾き3（46からのずれが 2 時間で 6 点）、群1だけなら傾き5がぴったりだが、共通の傾きは両方の誤差の合計が最小になる間の値 4 になる。</p>
+<aside class="col"><svg class="ic"><use href="#i-bulb"/></svg><div><b class="ct">簡単に言うと</b><p>「群の平均を引いてから傾きを測る」をそのまま数字でやった問題です。<i>x</i> − <i>μ<sub>Xd</sub></i> と <i>m</i> − <i>μ<sub>Yd</sub></i> の行は、両群とも原点を中心に並び直した点で、そこに一本の直線を当てています。</p></div></aside>
+<p><b>（3）</b>傾き <i>β</i><sub>1</sub> = 4 で、</p>
+<div class="eq">群0：46 = <i>β</i><sub>0</sub> + 4 × 6 → <i>β</i><sub>0</sub> = <b>22</b><br>群1：82 = (<i>β</i><sub>0</sub> + <i>β</i><sub>2</sub>) + 4 × 4 → <i>β</i><sub>0</sub> + <i>β</i><sub>2</sub> = <b>66</b><br><i>β</i><sub>2</sub> = 66 − 22 = <b>44</b>　　<i>L</i>(<i>x</i>, <i>d</i>) = 22 + 4<i>x</i> + 44<i>d</i></div>
+<figure class="fig"><svg viewBox="0 0 700 300" role="img" aria-label="傾き4の二本の平行線"><line x1="60" y1="250" x2="660" y2="250" stroke="var(--ink3)"/><line x1="60" y1="30" x2="60" y2="250" stroke="var(--ink3)"/><text x="60" y="270" text-anchor="middle" font-size="13" fill="var(--ink2)">0</text><text x="180" y="270" text-anchor="middle" font-size="13" fill="var(--ink2)">2</text><text x="300" y="270" text-anchor="middle" font-size="13" fill="var(--ink2)">4</text><text x="420" y="270" text-anchor="middle" font-size="13" fill="var(--ink2)">6</text><text x="540" y="270" text-anchor="middle" font-size="13" fill="var(--ink2)">8</text><text x="660" y="270" text-anchor="middle" font-size="13" fill="var(--ink2)">10</text><text x="50" y="254.0" text-anchor="end" font-size="13" fill="var(--ink2)">20</text><text x="50" y="199.0" text-anchor="end" font-size="13" fill="var(--ink2)">40</text><text x="50" y="144.0" text-anchor="end" font-size="13" fill="var(--ink2)">60</text><text x="50" y="89.0" text-anchor="end" font-size="13" fill="var(--ink2)">80</text><text x="50" y="34.0" text-anchor="end" font-size="13" fill="var(--ink2)">100</text><text x="360" y="292" text-anchor="middle" font-size="13" fill="var(--ink2)">補習時間 x（時間）</text><line x1="60" y1="244.5" x2="570.0" y2="151.0" stroke="var(--ink3)" stroke-width="2"/><line x1="60" y1="123.5" x2="570.0" y2="30.0" stroke="var(--ink)" stroke-width="2"/><circle cx="300" cy="195.0" r="5" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.5"/><text x="308" y="187.0" font-size="12" fill="var(--ink2)">40</text><circle cx="420" cy="178.5" r="5" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.5"/><text x="428" y="170.5" font-size="12" fill="var(--ink2)">46</text><circle cx="540" cy="162.0" r="5" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.5"/><text x="548" y="154.0" font-size="12" fill="var(--ink2)">52</text><circle cx="180" cy="107.0" r="5" fill="var(--ink)" stroke="var(--ink)" stroke-width="1.5"/><text x="188" y="99.0" font-size="12" fill="var(--ink2)">72</text><circle cx="300" cy="79.5" r="5" fill="var(--ink)" stroke="var(--ink)" stroke-width="1.5"/><text x="308" y="71.5" font-size="12" fill="var(--ink2)">82</text><circle cx="420" cy="52.0" r="5" fill="var(--ink)" stroke="var(--ink)" stroke-width="1.5"/><text x="428" y="44.0" font-size="12" fill="var(--ink2)">92</text><rect x="413" y="171.5" width="14" height="14" transform="rotate(45 420 178.5)" fill="var(--panel2)" stroke="var(--ink)" stroke-width="1.5"/><rect x="293" y="72.5" width="14" height="14" transform="rotate(45 300 79.5)" fill="var(--panel2)" stroke="var(--ink)" stroke-width="1.5"/><text x="432" y="196.5" font-size="13" fill="var(--ink)">(6, 46)</text><text x="230" y="69.5" font-size="13" fill="var(--ink)">(4, 82)</text><text x="72.0" y="219.8" font-size="13" fill="var(--ink)">β₀ = 22</text><text x="72.0" y="145.5" font-size="13" fill="var(--ink)">β₀ + β₂ = 66</text><text x="576.0" y="155.0" font-size="13" fill="var(--ink2)">群0：y = 22 + 4x</text><text x="354.0" y="27.2" font-size="13" fill="var(--ink2)">群1：y = 66 + 4x</text></svg><figcaption>薄い線が群0（y = 22 + 4x）、濃い線が群1（y = 66 + 4x）。ひし形は各群の平均の点 (6, 46) と (4, 82)。二本の切片の差 66 − 22 = 44 が <i>β</i><sub>2</sub>。</figcaption></figure>
+<p class="dim">確かめ：<i>β</i><sub>2</sub> = (<i>μ</i><sub><i>Y</i>1</sub> − <i>μ</i><sub><i>Y</i>0</sub>) − <i>β</i><sub>1</sub>(<i>μ</i><sub><i>X</i>1</sub> − <i>μ</i><sub><i>X</i>0</sub>) = 36 − 4 × (−2) = 44。平均点の差36より大きいのは、群1の方が平均補習時間が短いから。</p>
+</div></details>
+</div>
+
+<!-- ---------- 9-2 ---------- -->
+<div class="pr" id="d9-2" data-ctx="z9">
+<span class="lab">第9回 問2　事前得点を連続変数として含む重回帰</span>
+<div class="given">事前得点を群に分けず，連続変数 <i>Z</i>（点）として扱う。補習時間 <i>X</i> と得点 <i>Y</i> を，それぞれ定数項と <i>Z</i> へ線形射影すると，<br><i>P<sub>X</sub></i>(<i>z</i>) = 10 − 0.05<i>z</i>，<i>P<sub>Y</sub></i>(<i>z</i>) = 20 + 0.6<i>z</i><br>であった。線形射影誤差を <i>X̃</i> = <i>X</i> − <i>P<sub>X</sub></i>(<i>Z</i>)，<i>Ỹ</i> = <i>Y</i> − <i>P<sub>Y</sub></i>(<i>Z</i>) とすると，E[<i>X̃</i>²] = 4，E[<i>X̃Ỹ</i>] = 10 である。<i>Y</i> を定数項・<i>X</i>・<i>Z</i> へ線形射影した予測式を <i>L</i>(<i>x</i>, <i>z</i>) = <i>β</i><sub>0</sub> + <i>β</i><sub>1</sub><i>x</i> + <i>β</i><sub>2</sub><i>z</i> と書く。生徒一人の値は小文字で書く。(<i>X</i>, <i>Z</i>, <i>Y</i>) が値 (<i>x</i>, <i>z</i>, <i>y</i>) をとる生徒について，線形射影誤差がとる値は <i>x̃</i> = <i>x</i> − <i>P<sub>X</sub></i>(<i>z</i>)，<i>ỹ</i> = <i>y</i> − <i>P<sub>Y</sub></i>(<i>z</i>) である。生徒 S は事前得点 60 点・補習時間 8 時間・得点 60 点，生徒 T は事前得点 80 点・補習時間 8 時間である。<br><span class="dim">（補足資料の図は省略。<i>P<sub>X</sub></i> は右下がり、<i>P<sub>Y</sub></i> は右上がりの直線。）</span></div>
+<p class="sq"><b>（1）</b>生徒 S，すなわち (<i>x</i>, <i>z</i>, <i>y</i>) = (8, 60, 60) の生徒について，<i>P<sub>X</sub></i>(60)，<i>P<sub>Y</sub></i>(60) と，線形射影誤差がとる値 <i>x̃</i>，<i>ỹ</i> を求めよ。また，<i>x̃</i> と <i>ỹ</i> が何を表すかを述べよ。</p>
+<p class="sq"><b>（2）</b><i>β</i><sub>1</sub> を求めよ。さらに <i>P<sub>Y</sub></i>(<i>z</i>) − <i>β</i><sub>1</sub><i>P<sub>X</sub></i>(<i>z</i>) を <i>z</i> の一次式で表し，<i>β</i><sub>0</sub> と <i>β</i><sub>2</sub> を求めよ。</p>
+<p class="sq"><b>（3）</b>生徒 T と生徒 S について，予測値の差 <i>L</i>(8, 80) − <i>L</i>(8, 60) を求め，<i>P<sub>Y</sub></i>(80) − <i>P<sub>Y</sub></i>(60) と比べよ。二つの差が異なる理由を，<i>P<sub>X</sub></i> の傾きが負であることと関連づけて説明せよ。</p>
+<p class="sq"><b>（4）</b>補習時間の設定を変更し，すべての生徒で <i>X</i> = 10 − 0.05<i>Z</i> とする。<i>Y</i> を定数項と <i>Z</i> へ線形射影した値は，引き続き <i>P<sub>Y</sub></i>(<i>z</i>) = 20 + 0.6<i>z</i> とする。E[<i>X̃</i>²] はいくつになるか。このとき <i>β</i><sub>1</sub> が一つに定まらない理由を述べよ。</p>
+<details class="recall"><summary><span aria-hidden="true">↩</span> 思い出す：<i>P<sub>X</sub></i>, <i>X̃</i> と、重回帰の係数の求め方</summary><div>
+<p><b><i>P<sub>X</sub></i>(<i>z</i>)</b>：「事前得点が <i>z</i> の人なら、補習時間はだいたいこのくらい」を直線で表したもの（補助回帰）。<b><i>X̃</i></b> = <i>X</i> − <i>P<sub>X</sub></i>(<i>Z</i>)：その「だいたい」より何時間長いか。<i>P<sub>Y</sub></i>, <i>Ỹ</i> も得点について同じ。</p>
+<p><b>係数の求め方</b>（講義と補足3）：</p>
+<div class="eq"><i>β</i><sub>1</sub> = E[<i>X̃Ỹ</i>]/E[<i>X̃</i>²]　　<i>L</i>(<i>x</i>, <i>z</i>) = <i>P<sub>Y</sub></i>(<i>z</i>) + <i>β</i><sub>1</sub>{<i>x</i> − <i>P<sub>X</sub></i>(<i>z</i>)}</div>
+<p>2つ目の式は「事前得点から予想した得点」に「補習時間が予想より長いぶん × <i>β</i><sub>1</sub>」を足す、と読む。</p>
+<p class="go"><a class="jump" href="#c9-5">第9回 5（連続な変数でも同じ）へ移動する →</a></p></div></details>
+<details class="hint"><summary>ヒント</summary><div class="ans">
+<p>（1）<i>z</i> = 60 を代入。<i>x̃</i> = 8 − <i>P<sub>X</sub></i>(60)。</p>
+<p>（2）<i>β</i><sub>1</sub> = 10/4。次に (20 + 0.6<i>z</i>) − <i>β</i><sub>1</sub>(10 − 0.05<i>z</i>) を展開して、定数と <i>z</i> の係数を読む。マイナス×マイナスに注意。</p>
+<p>（3）<i>L</i>(8, <i>z</i>) = <i>P<sub>Y</sub></i>(<i>z</i>) + 2.5 × {8 − <i>P<sub>X</sub></i>(<i>z</i>)} を <i>z</i> = 60, 80 で計算。同じ8時間でも「予想より何時間長いか」が S と T で違う。</p>
+<p>（4）全員 <i>X</i> = <i>P<sub>X</sub></i>(<i>Z</i>) なら <i>X̃</i> はいくつ？ <i>β</i><sub>1</sub> の式の分母は？</p>
+</div></details>
+<details><summary>答えと解き方</summary><div class="ans">
+<p><b>（1）</b></p>
+<div class="eq"><i>P<sub>X</sub></i>(60) = 10 − 0.05 × 60 = <b>7</b>　<i>P<sub>Y</sub></i>(60) = 20 + 0.6 × 60 = <b>56</b>　<i>x̃</i> = 8 − 7 = <b>1</b>　<i>ỹ</i> = 60 − 56 = <b>4</b></div>
+<p><i>P<sub>X</sub></i>(60), <i>P<sub>Y</sub></i>(60) は事前得点だけから予想した補習時間と得点。S はその予想より補習時間が1時間長く、得点が4点高い。このずれが <i>x̃</i>, <i>ỹ</i>。</p>
+<p><b>（2）</b></p>
+<div class="eq"><i>β</i><sub>1</sub> = E[<i>X̃Ỹ</i>]/E[<i>X̃</i>²] = 10/4 = <b>2.5</b></div>
+<p><i>L</i>(<i>x</i>, <i>z</i>) = <i>P<sub>Y</sub></i>(<i>z</i>) + <i>β</i><sub>1</sub>{<i>x</i> − <i>P<sub>X</sub></i>(<i>z</i>)} = <i>β</i><sub>1</sub><i>x</i> + {<i>P<sub>Y</sub></i>(<i>z</i>) − <i>β</i><sub>1</sub><i>P<sub>X</sub></i>(<i>z</i>)} なので、<i>β</i><sub>0</sub> + <i>β</i><sub>2</sub><i>z</i> = <i>P<sub>Y</sub></i>(<i>z</i>) − <i>β</i><sub>1</sub><i>P<sub>X</sub></i>(<i>z</i>)。</p>
+<div class="eq">(20 + 0.6<i>z</i>) − 2.5(10 − 0.05<i>z</i>) = (20 − 25) + (0.6 + 0.125)<i>z</i> = −5 + 0.725<i>z</i><br><i>β</i><sub>0</sub> = <b>−5</b>、<i>β</i><sub>2</sub> = <b>0.725</b>、<i>L</i>(<i>x</i>, <i>z</i>) = −5 + 2.5<i>x</i> + 0.725<i>z</i></div>
+<p class="dim">確かめ：S の予測は 56 + 2.5 × 1 = 58.5 = −5 + 2.5 × 8 + 0.725 × 60。</p>
+<p><b>（3）</b><i>P<sub>X</sub></i>(80) = 6、<i>P<sub>Y</sub></i>(80) = 68。</p>
+<div class="eq"><i>L</i>(8, 80) = 68 + 2.5 × (8 − 6) = 73　　<i>L</i>(8, 60) = 58.5<br><i>L</i>(8, 80) − <i>L</i>(8, 60) = <b>14.5</b>　　<i>P<sub>Y</sub></i>(80) − <i>P<sub>Y</sub></i>(60) = 68 − 56 = <b>12</b></div>
+<p>理由：<i>P<sub>X</sub></i> の傾きが負（事前得点が高い人ほど、普通は補習時間が短い）。だから同じ8時間でも、S は予想（7時間）より1時間長いだけだが、T は予想（6時間）より2時間長い。足す量は S が 2.5 × 1 = 2.5 点、T が 2.5 × 2 = 5 点で、差が 2.5 点広がり 12 → 14.5 になる。</p>
+<div class="eq">分解：14.5 = {<i>P<sub>Y</sub></i>(80) − <i>P<sub>Y</sub></i>(60)} − 2.5 × {<i>P<sub>X</sub></i>(80) − <i>P<sub>X</sub></i>(60)} = 12 − 2.5 × (−1)</div>
+<p class="dim">14.5 は 0.725 × 20 とも一致する（<i>β</i><sub>2</sub> は補習時間をそろえたときの事前得点1点あたりの差）。</p>
+<p><b>（4）</b>全員 <i>X</i> = <i>P<sub>X</sub></i>(<i>Z</i>) なので <i>X̃</i> = 0、E[<i>X̃</i>²] = <b>0</b>。<i>β</i><sub>1</sub> の式は分母が0で決まらない。意味で言うと、補習時間が事前得点で完全に決まっていて「事前得点が同じで補習時間だけ違う人」がいないので、補習時間だけの効果を比べようがない。式で見ると、どんな <i>b</i> でも <i>L<sub>b</sub></i>(<i>x</i>, <i>z</i>) = <i>P<sub>Y</sub></i>(<i>z</i>) + <i>b</i>{<i>x</i> − <i>P<sub>X</sub></i>(<i>z</i>)} の { } が全員0になり、予測値はすべて <i>P<sub>Y</sub></i>(<i>Z</i>) で同じ。どの <i>b</i> でも同じくらい良いので一つに定まらない。</p>
+</div></details>
+</div>
+
+<!-- ---------- 9-3 ---------- -->
+<div class="pr" id="d9-3" data-ctx="z9">
+<span class="lab">第9回 問3　線形射影誤差と変数の測り方</span>
+<div class="given"><b>（1）補習時間の線形射影</b><br>ある学校の生徒について，事前テストの得点を <i>Z</i>（点），補習時間を <i>X</i>（時間）とする。得点 <i>Z</i> は 50・60・70 点を確率 1/3 ずつとる。同じ得点の生徒の補習時間は，下表の二つの値を確率 1/2 ずつとる。<br>
+<span class="inl">事前得点 <i>Z</i>：50 → 補習時間 5 または 7　／　60 → 2 または 4　／　70 → 1 または 3</span><br>
+表の六つの組合せは，それぞれ確率 1/6 で生じる。<i>X</i> を定数項と <i>Z</i> へ線形射影した値を <i>P<sub>X</sub></i>(<i>Z</i>) = <i>γ</i><sub>0</sub> + <i>γ</i><sub>1</sub><i>Z</i>，その予測誤差を <i>X̃</i> = <i>X</i> − <i>P<sub>X</sub></i>(<i>Z</i>) とする。</div>
+<p class="sq"><b>（a）</b><i>P<sub>X</sub></i>(<i>Z</i>) と <i>X̃</i> を求めよ。</p>
+<p class="sq"><b>（b）</b>E[<i>X̃</i> | <i>Z</i> = <i>z</i>] を，<i>z</i> = 50, 60, 70 のそれぞれで求めよ。</p>
+<p class="sq"><b>（c）</b>E[<i>X̃</i>] と E[<i>ZX̃</i>] を求めよ。また，（b）の結果から，<i>X̃</i> と <i>Z</i> が独立かどうかを答えよ。</p>
+<div class="tv"><b>補足資料にある（1）のヒント</b>まず，各得点での二つの補習時間を平均し，E[<i>X</i> | <i>Z</i> = <i>z</i>] を求める。三つの値を平均すれば E[<i>X</i>] が，<i>z</i> E[<i>X</i> | <i>Z</i> = <i>z</i>] の三つの値を平均すれば E[<i>XZ</i>] が得られる。<br>Cov(<i>X</i>, <i>Z</i>) = E[<i>XZ</i>] − E[<i>X</i>]E[<i>Z</i>]，Var(<i>Z</i>) = E[<i>Z</i>²] − E[<i>Z</i>]²，<i>γ</i><sub>1</sub> = Cov(<i>X</i>, <i>Z</i>)/Var(<i>Z</i>)，<i>γ</i><sub>0</sub> = E[<i>X</i>] − <i>γ</i><sub>1</sub>E[<i>Z</i>]。</div>
+<div class="given"><b>（2）得点の予測式と測り方</b><br>（1）と同じ生徒について，補習後のテスト得点を <i>Y</i>（点）とする。<i>Y</i> を定数項・<i>X</i>・<i>Z</i> へ線形射影した予測式が，<i>L</i>(<i>x</i>, <i>z</i>) = 10 + 2<i>x</i> + 0.8<i>z</i> であったとする。次の（a）・（b）は，それぞれ元の変数から別々に変更するものとする。変更後の変数を使った予測式を求め，各人の得点の予測値と補習時間の線形射影誤差が変わるかを説明せよ。</div>
+<p class="sq"><b>（a）</b>事前得点を 10 点単位で表し，<i>W</i> = <i>Z</i>/10 を <i>Z</i> の代わりに用いる。例えば，60 点は <i>W</i> = 6 と表される。このとき，<i>X</i> は定数項と <i>W</i> へ線形射影する。</p>
+<p class="sq"><b>（b）</b>全員の補習時間が実際より 1 時間長く記録されており，記録された時間 <i>T</i> = <i>X</i> + 1 を <i>X</i> の代わりに用いる。このとき，<i>T</i> は定数項と <i>Z</i> へ線形射影する。</p>
+<p class="sq">事前得点 60 点・補習時間 4 時間の生徒についても，変更前後の得点の予測値を計算して比較せよ。</p>
+<details class="recall"><summary><span aria-hidden="true">↩</span> 思い出す：単回帰の係数と「直交」</summary><div>
+<p><b>線形射影（単回帰）の係数</b>：傾き = Cov / Var、切片 = 平均 − 傾き × 平均。第2〜4回の OLS と同じ形（Σ を期待値 E に替えただけ）。</p>
+<p><b>直交</b>：積の期待値が0になること。補助回帰の一階条件から、いつでも E[<i>X̃</i>] = 0、E[<i>ZX̃</i>] = 0。でも「<i>Z</i> のどの値でも平均0」（E[<i>X̃</i> | <i>Z</i>] = 0）までは保証されない。</p>
+<p><b>繰り返し期待値の法則</b>：E[<i>X</i>] = 「各 <i>z</i> での平均 E[<i>X</i> | <i>Z</i> = <i>z</i>]」を、<i>z</i> の確率で平均したもの。</p>
+<p class="go"><a class="jump" href="#s-reg">第0章 0-6（OLS）へ →</a>　<a class="jump" href="#c9-5">第9回 5 へ →</a>　<a class="jump" href="#c9-6">第9回 6（変数の付け替え）へ →</a></p></div></details>
+<details class="hint"><summary>ヒント</summary><div class="ans">
+<p>（1a）E[<i>X</i> | <i>Z</i>] は 50 → 6、60 → 3、70 → 2。<i>Z</i> の分散は (−10)², 0², 10² の平均。</p>
+<p>（1b）E[<i>X</i> | <i>Z</i> = <i>z</i>] − <i>P<sub>X</sub></i>(<i>z</i>)。分数のまま計算すると楽。</p>
+<p>（1c）(b) の3つの値を確率1/3で平均。<i>Z</i> を掛けたものも同じ。独立なら E[<i>X̃</i> | <i>Z</i> = <i>z</i>] は <i>z</i> によらず一定のはず。</p>
+<p>（2a）元の式に <i>z</i> = 10<i>w</i> を代入。（2b）<i>x</i> = <i>t</i> − 1 を代入。</p>
+</div></details>
+<details><summary>答えと解き方</summary><div class="ans">
+<p><b>（1a）</b>E[<i>X</i> | <i>Z</i> = 50] = 6、E[<i>X</i> | <i>Z</i> = 60] = 3、E[<i>X</i> | <i>Z</i> = 70] = 2。</p>
+<div class="eq">E[<i>Z</i>] = 60　E[<i>X</i>] = (6 + 3 + 2)/3 = 11/3　Var(<i>Z</i>) = (100 + 0 + 100)/3 = 200/3<br>E[<i>XZ</i>] = (50 × 6 + 60 × 3 + 70 × 2)/3 = 620/3　Cov(<i>X</i>, <i>Z</i>) = 620/3 − (11/3) × 60 = −40/3<br><i>γ</i><sub>1</sub> = (−40/3)/(200/3) = <b>−1/5</b>　<i>γ</i><sub>0</sub> = 11/3 − (−1/5) × 60 = <b>47/3</b><br><i>P<sub>X</sub></i>(<i>Z</i>) = 47/3 − <i>Z</i>/5、　<i>X̃</i> = <i>X</i> − (47/3 − <i>Z</i>/5)</div>
+<p><b>（1b）</b></p>
+<div class="scroll"><table>
+<thead><tr><th>事前得点 <i>z</i></th><th class="r">50</th><th class="r">60</th><th class="r">70</th></tr></thead>
+<tbody>
+<tr><td><i>P<sub>X</sub></i>(<i>z</i>)</td><td class="r">17/3</td><td class="r">11/3</td><td class="r">5/3</td></tr>
+<tr><td>E[<i>X̃</i> | <i>Z</i> = <i>z</i>]</td><td class="r">6 − 17/3 = <b>1/3</b></td><td class="r">3 − 11/3 = <b>−2/3</b></td><td class="r">2 − 5/3 = <b>1/3</b></td></tr>
+</tbody></table></div>
+<p><b>（1c）</b></p>
+<div class="eq">E[<i>X̃</i>] = (1/3 − 2/3 + 1/3)/3 = <b>0</b>　　E[<i>ZX̃</i>] = (50 × 1/3 + 60 × (−2/3) + 70 × 1/3)/3 = (50 − 120 + 70)/9 = <b>0</b></div>
+<p><i>X̃</i> と <i>Z</i> は直交している。しかし E[<i>X̃</i> | <i>Z</i> = <i>z</i>] が <i>z</i> によって 1/3, −2/3, 1/3 と変わるので、<span class="str">独立ではない</span>。補習時間と事前得点の関係は「直線」ではなく「真ん中がへこんだ形」で、直線で引いた残りに曲がった部分が残っている。</p>
+<p><b>（2a）</b><i>z</i> = 10<i>w</i> を代入：</p>
+<div class="eq"><i>L</i> = 10 + 2<i>x</i> + 0.8 × 10<i>w</i> = <b>10 + 2<i>x</i> + 8<i>w</i></b></div>
+<p>事前得点の係数が「1点あたり0.8」から「10点あたり8」に変わるだけで、切片10と補習時間の係数2はそのまま。8<i>w</i> = 0.8<i>z</i> なので各人の予測値は同じ。<i>X</i> の線形予測も 47/3 − 2<i>W</i>（= 47/3 − <i>Z</i>/5）と書き直すだけなので、<i>X̃</i> も変わらない。</p>
+<p><b>（2b）</b><i>x</i> = <i>t</i> − 1 を代入：</p>
+<div class="eq"><i>L</i> = 10 + 2(<i>t</i> − 1) + 0.8<i>z</i> = <b>8 + 2<i>t</i> + 0.8<i>z</i></b></div>
+<p>切片が10 → 8に変わり、係数2と0.8はそのまま。2<i>t</i> + 8 = 2<i>x</i> + 10 なので予測値は同じ。<i>T</i> の線形予測は <i>P<sub>X</sub></i>(<i>Z</i>) + 1 = 50/3 − <i>Z</i>/5 で、<i>T</i> − (<i>P<sub>X</sub></i> + 1) = <i>X</i> − <i>P<sub>X</sub></i> = <i>X̃</i>。線形射影誤差も変わらない。</p>
+<div class="scroll"><table>
+<thead><tr><th>表し方</th><th>説明変数の値</th><th>得点の予測値</th><th>時間の線形射影誤差</th></tr></thead>
+<tbody>
+<tr><td>変更前</td><td>(<i>x</i>, <i>z</i>) = (4, 60)</td><td>10 + 8 + 48 = 66</td><td>4 − 11/3 = 1/3</td></tr>
+<tr><td>（a）</td><td>(<i>x</i>, <i>w</i>) = (4, 6)</td><td>10 + 8 + 48 = 66</td><td>4 − 11/3 = 1/3</td></tr>
+<tr><td>（b）</td><td>(<i>t</i>, <i>z</i>) = (5, 60)</td><td>8 + 10 + 48 = 66</td><td>5 − 14/3 = 1/3</td></tr>
+</tbody></table></div>
+<aside class="col"><svg class="ic"><use href="#i-bulb"/></svg><div><b class="ct">簡単に言うと</b><p>単位を変える（×10）と、その変数の係数だけが割り戻される。全員に同じ数を足す（+1）と、切片だけがずれる。どちらも人の並び方は変わらないので、予測値も「同じ事前得点の中で何時間長いか」も変わりません。小テスト問5エ・問6オはこれ。</p></div></aside>
+</div></details>
+</div>
+
+<!-- ---------- 9-4 ---------- -->
+<div class="pr" id="d9-4" data-ctx="z9">
+<span class="lab">第9回 問4　重回帰と線形射影の正誤問題</span>
+<div class="given">次の各記述について，正しければ○，誤っていれば × を付け，判断の理由を簡潔に述べよ。誤っている場合は，正しい記述に直すか，反例を一つ示せ。いずれも母集団の線形射影について考える。<br>（1）〜（4）では，<i>D</i> = 0, 1 の二群の割合はともに正で，各群で Var(<i>X</i> | <i>D</i> = <i>d</i>) &gt; 0 とする。<i>Y</i> を定数項・<i>X</i>・<i>D</i> へ線形射影した予測式を <i>L</i>(<i>x</i>, <i>d</i>) = <i>β</i><sub>0</sub> + <i>β</i><sub>1</sub><i>x</i> + <i>β</i><sub>2</sub><i>d</i> と書く。</div>
+<p class="sq"><b>（1）</b>両群の割合が等しければ，共通の傾き <i>β</i><sub>1</sub> は，群ごとに <i>Y</i> を定数項と <i>X</i> へ線形射影した二つの傾きの単純平均になる。</p>
+<p class="sq"><b>（2）</b>両群の条件付き期待値が，同じ傾きをもつ直線であるとする。各群の条件付き期待値と <i>X</i> の分布を保ち，両群の割合が正である範囲で群の割合だけを変えても，共通の傾き <i>β</i><sub>1</sub> は変わらない。</p>
+<p class="sq"><b>（3）</b>両群の <i>X</i> の期待値が等しければ，<i>β</i><sub>2</sub> = E[<i>Y</i> | <i>D</i> = 1] − E[<i>Y</i> | <i>D</i> = 0] となる。</p>
+<p class="sq"><b>（4）</b>二つの群を区別する <i>D</i> を説明変数に含めているので，<i>L</i>(<i>X</i>, <i>D</i>) は常に条件付き期待値 E[<i>Y</i> | <i>X</i>, <i>D</i>] に一致する。</p>
+<div class="given">（5）〜（8）では，<i>Y</i> を定数項・<i>X</i>・<i>Z</i> へ線形射影した予測式を <i>L</i>(<i>x</i>, <i>z</i>) = <i>β</i><sub>0</sub> + <i>β</i><sub>1</sub><i>x</i> + <i>β</i><sub>2</sub><i>z</i> と書く。<i>X</i>, <i>Y</i> をそれぞれ定数項と <i>Z</i> へ線形射影した値を <i>P<sub>X</sub></i>(<i>Z</i>), <i>P<sub>Y</sub></i>(<i>Z</i>) とし，<i>X̃</i> = <i>X</i> − <i>P<sub>X</sub></i>(<i>Z</i>)，<i>Ỹ</i> = <i>Y</i> − <i>P<sub>Y</sub></i>(<i>Z</i>) とする。（5）〜（7）では，定数 1 と <i>X</i>, <i>Z</i> の間に完全な一次関係はないものとする。</div>
+<p class="sq"><b>（5）</b>線形射影誤差 <i>X̃</i> の条件付き期待値 E[<i>X̃</i> | <i>Z</i>] は，常に 0 になる。</p>
+<p class="sq"><b>（6）</b><i>Y</i> を定数項と <i>X̃</i> だけへ線形射影したときの傾きは，重回帰の <i>X</i> の係数 <i>β</i><sub>1</sub> に一致する。</p>
+<p class="sq"><b>（7）</b>補習時間 <i>X</i> を時間から分へ測り直し，<i>X</i>′ = 60<i>X</i> に置き換えると，<i>X</i>′ の係数は <i>β</i><sub>1</sub>/60 となり，各人の得点の予測値は変わらない。</p>
+<p class="sq"><b>（8）</b>Var(<i>X</i>) &gt; 0 かつ Var(<i>Z</i>) &gt; 0 ならば，<i>Y</i> を定数項・<i>X</i>・<i>Z</i> へ線形射影したときの <i>X</i> の係数は一意に定まる。</p>
+<details class="recall"><summary><span aria-hidden="true">↩</span> 思い出す：共通の傾きは「群別の傾きの加重平均」</summary><div>
+<p>補足資料の補足2より、群 <i>d</i> だけで求めた傾きを <i>b<sub>d</sub></i>、群の割合を <i>p<sub>d</sub></i> とすると</p>
+<div class="eq"><i>β</i><sub>1</sub> = <i>w</i><sub>0</sub><i>b</i><sub>0</sub> + <i>w</i><sub>1</sub><i>b</i><sub>1</sub>、　<i>w<sub>d</sub></i> = <span class="fr"><span><i>p<sub>d</sub></i> Var(<i>X</i> | <i>D</i> = <i>d</i>)</span><span><i>p</i><sub>0</sub> Var(<i>X</i> | <i>D</i> = 0) + <i>p</i><sub>1</sub> Var(<i>X</i> | <i>D</i> = 1)</span></span></div>
+<p>重み <i>w</i><sub>0</sub>, <i>w</i><sub>1</sub> は足して1。<span class="str">人数が多い群、群の中で補習時間が広く散らばっている群</span>ほど重い（散らばりが大きいほど、傾きのずれが大きな誤差になって効くから）。</p>
+<p class="go"><a class="jump" href="#c9-3">第9回 3（<i>β</i><sub>1</sub>）へ →</a>　<a class="jump" href="#c9-4">第9回 4（<i>β</i><sub>2</sub>）へ →</a>　<a class="jump" href="#c8-2">第8回 2（条件付き期待値と線形射影）へ →</a></p></div></details>
+<details class="hint"><summary>ヒント</summary><div class="ans">
+<p>（1）上の重みの式で、<i>p</i><sub>0</sub> = <i>p</i><sub>1</sub> のとき重みは等しくなる？</p>
+<p>（2）両群とも同じ傾き <i>b</i> なら、加重平均の重みが何であっても答えは？</p>
+<p>（3）<i>β</i><sub>2</sub> = (<i>μ</i><sub><i>Y</i>1</sub> − <i>μ</i><sub><i>Y</i>0</sub>) − <i>β</i><sub>1</sub>(<i>μ</i><sub><i>X</i>1</sub> − <i>μ</i><sub><i>X</i>0</sub>)。</p>
+<p>（4）問1の条件付き期待値は群ごとに傾き3と5だった。平行線で表せる？</p>
+<p>（5）問3(1b) の結果。（6）<i>P<sub>Y</sub></i> は <i>X̃</i> と直交する。（7）<i>X</i> = <i>X</i>′/60 を代入。（8）問2(4) の設定は Var(<i>X</i>) &gt; 0？</p>
+</div></details>
+<details><summary>答えと解き方</summary><div class="ans">
+<p><b>（1）×</b>　重みは群の割合だけでなく群内の補習時間の分散にも比例するので、割合が等しくても分散が違えば単純平均にならない。反例：各群1/2、群0は (<i>X</i>, <i>Y</i>) = (3, 58), (5, 62)（分散1、傾き2）、群1は (2, 46), (6, 74)（分散4、傾き7）。<i>β</i><sub>1</sub> = (1 × 2 + 4 × 7)/(1 + 4) = 6 で、単純平均 4.5 と違う。正しくは「割合と群内の分散がともに等しければ単純平均」。</p>
+<p><b>（2）○</b>　条件付き期待値が群0で <i>a</i><sub>0</sub> + <i>bx</i>、群1で <i>a</i><sub>1</sub> + <i>bx</i> なら、まとめて <i>a</i><sub>0</sub> + <i>bx</i> + (<i>a</i><sub>1</sub> − <i>a</i><sub>0</sub>)<i>d</i> と書ける。これ自体が平行線の形なので、線形射影はこれに一致し、割合を変えても <i>β</i><sub>1</sub> = <i>b</i>。（加重平均で見ても、両方 <i>b</i> なら重みによらず <i>b</i>。）</p>
+<p><b>（3）○</b>　<i>μ</i><sub><i>X</i>1</sub> = <i>μ</i><sub><i>X</i>0</sub> なら引く項が0で、<i>β</i><sub>2</sub> = <i>μ</i><sub><i>Y</i>1</sub> − <i>μ</i><sub><i>Y</i>0</sub>。二本の直線が通る平均の点が同じ <i>x</i> に縦に並ぶので、その縦の差がそのまま直線の間隔になる。</p>
+<p><b>（4）×</b>　<i>L</i> は傾きが共通の二本の平行線にしかなれない。問1の条件付き期待値は群0で傾き3、群1で傾き5なので、平行線では両方を同時に表せない（<i>L</i> は傾き4）。</p>
+<p><b>（5）×</b>　一階条件から言えるのは E[<i>X̃</i>] = 0 と E[<i>ZX̃</i>] = 0 だけ。問3(1) では E[<i>X̃</i> | <i>Z</i> = <i>z</i>] が 1/3, −2/3, 1/3 で0ではない。</p>
+<p><b>（6）○</b>　<i>Y</i> = <i>P<sub>Y</sub></i> + <i>Ỹ</i> で、<i>P<sub>Y</sub></i> は定数と <i>Z</i> の一次式なので E[<i>P<sub>Y</sub>X̃</i>] = 0。E[<i>X̃</i>] = 0 も使うと、傾き = Cov(<i>Y</i>, <i>X̃</i>)/Var(<i>X̃</i>) = E[<i>YX̃</i>]/E[<i>X̃</i>²] = E[<i>ỸX̃</i>]/E[<i>X̃</i>²] = <i>β</i><sub>1</sub>。<i>Y</i> 側からは <i>Z</i> の部分を引かなくてもよい。</p>
+<p><b>（7）○</b>　<i>X</i> = <i>X</i>′/60 を代入すると <i>β</i><sub>0</sub> + (<i>β</i><sub>1</sub>/60)<i>X</i>′ + <i>β</i><sub>2</sub><i>Z</i>。係数を <i>β</i><sub>1</sub>/60 に読み替えれば同じ予測値（問3(2a) と同じ理屈）。</p>
+<p><b>（8）×</b>　反例：Var(<i>Z</i>) &gt; 0 で <i>X</i> = 10 − 0.05<i>Z</i> なら Var(<i>X</i>) = 0.05² Var(<i>Z</i>) &gt; 0 だが、<i>X̃</i> = 0 で問2(4) と同じく係数は一つに定まらない。<i>a</i> + <i>bX</i> + <i>cZ</i> = (<i>a</i> + 10<i>b</i>) + (<i>c</i> − 0.05<i>b</i>)<i>Z</i> なので、<i>b</i> を変えても <i>a</i>, <i>c</i> を調整すれば同じ予測値になる。必要なのは「<i>X</i> が定数と <i>Z</i> の一次式で完全には表せない」こと。</p>
+</div></details>
+</div>
+
+<p class="dim">出典：計量経済学I 第6回・第7回・第9回 補足資料「演習問題と解答」（担当教員作成）。問題文は配布資料のとおりです。解答は配布の解答解説をもとに、途中の式と説明を補っています。</p>
 </section>
 
 
