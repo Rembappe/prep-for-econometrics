@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- 巻ページのひな形。{{ }} の所を書き換え、使わない部品は消す。部品の使い方は docs/教材づくり指示書.md -->
+<title>{{科目名}} vol.{{N}} | Prep For Tests</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&family=Source+Serif+4:ital,wght@1,400;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/volume.css">
+<link rel="stylesheet" href="../../assets/board.css">
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body data-notes="{{科目フォルダ}}-vol{{N}}">
+
+<header class="top">
+<div class="wrap">
+<nav class="crumbs" aria-label="現在地"><a href="../../">Prep For Tests</a><span aria-hidden="true">›</span><a href="../">{{科目名}}</a><span aria-hidden="true">›</span><span aria-current="page">vol.{{N}}</span></nav>
+<h1>{{科目名}}　{{範囲}}の復習と{{テスト名}}対策</h1>
+<p class="lead">ゴールは、{{ゴールにする問題}}を自力で解けるようになること。最初の第0章で、この先に出てくる記号と言葉を高校の知識からつなぎ直します。そのあと各回を「解説 → 例題 → 練習」の順で進め、最後に本番形式の問題を解きます。</p>
+<p class="note">※このサイトは、私的にテスト勉強のために作った教材を、参考として公開しているものです。実際のテストの出題範囲・傾向・難易度を保証するものではありません。このサイトで勉強した結果（テストの出来や点数など）について作成者は責任を負いかねますので、あくまで一つの学習補助としてお使いください。</p>
+<p class="note">※非公式・学生作成の資料です。{{掲載した配布問題の出典}}の問題文を、出典を明記して掲載しています。内容の誤りに気づいたらGoogleフォームでお知らせください。</p>
+<div class="meta">
+<span><svg class="ic"><use href="#i-hash"/></svg>点線の下線が付いた記号や用語は、タップ（クリック）すると意味が出ます</span>
+<span><svg class="ic"><use href="#i-alert"/></svg>つまずきやすい所には「ひとこと」を置いています</span>
+</div>
+<!-- 学習の道筋：章ごとに1つ。data-ch は各章 section の id と同じにする。完了チェックの数はここの数で決まる -->
+<nav class="route" aria-label="学習の道筋">
+<div class="st" data-ch="ch0"><a href="#ch0"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">第0章</span><span class="t">記号と前提</span><span class="qq">高校の復習</span></a></div>
+<div class="st" data-ch="ch1"><a href="#ch1"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">第{{回}}回</span><span class="t">{{テーマ}}</span><span class="qq">{{本番の何問目につながるか}}</span></a></div>
+<!-- 出題されない回は class="st soft" にして qq に「出題なし。概要のみ」 -->
+<div class="st" data-ch="test"><a href="#test"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">本番</span><span class="t">{{本番の問題名}}</span><span class="qq">全問自力で</span></a></div>
+</nav>
+<div class="prog"><span id="progTxt">0 / 0 完了</span><span class="bar"><span id="progBar"></span></span></div>
+</div>
+</header>
+
+<div class="wrap layout">
+<nav class="toc" aria-label="目次">
+<a href="#ch0" data-s="ch0">第0章 記号と前提</a>
+<a href="#ch1" data-s="ch1">第{{回}}回 {{短いテーマ}}</a>
+<a href="#sheet" data-s="sheet">まとめ</a>
+<a href="#traps" data-s="traps">ひっかけ一覧</a>
+<a href="#drill" data-s="drill">補足の演習</a>
+<a href="#test" data-s="test">本番</a>
+<a href="#qa" data-s="qa">質問・相談</a>
+</nav>
+<main>
+
+<!-- ===================== 第0章：前提と記号 ===================== -->
+<section class="ch" id="ch0">
+<span class="num">第0章　{{何の復習か}}</span>
+<h2>まず記号と言葉をそろえる</h2>
+<div class="tags"><span class="tag k">ここが分かれば後の話が読める</span><span class="tag">目安 {{分}}分</span></div>
+<p>{{この章の役割を2〜3文}}</p>
+
+<h3 id="s-xxx"><svg class="ic"><use href="#i-book"/></svg>0-1　{{見出し}}</h3>
+<!-- 記号・用語の表。初めて出る記号はここか本文で必ず定義する -->
+<div class="scroll"><table>
+<thead><tr><th>記号・言葉</th><th>読み方・意味</th><th>例</th></tr></thead>
+<tbody>
+<tr><td class="sym"><i>x</i></td><td>{{読み方と意味}}</td><td>{{具体的な数字の例}}</td></tr>
+</tbody></table></div>
+<button class="donebtn" data-done="ch0" aria-pressed="false"><svg class="ic"><use href="#i-check"/></svg><span>第0章を完了にする</span></button>
+</section>
+
+<!-- ===================== 各回の章（回ごとにこの section を複製） ===================== -->
+<section class="ch" id="ch1">
+<span class="num">第{{回}}回　{{テーマ}}</span>
+<h2>{{この回の問いを1文で（例：「同じ群の中で比べる」をどう式にするか）}}</h2>
+<div class="tags"><span class="tag k">本番 {{問}} に直結</span><span class="tag">目安 {{分}}分</span></div>
+
+<!-- 前提の確認：前の章の内容を使う所には必ず置く。短く言い直し＋移動リンク -->
+<details class="recall"><summary><span aria-hidden="true">↩</span> 思い出す：{{前提の名前}}</summary><div>
+<p>{{前提を2〜3文で言い直す。式があれば式も}}</p>
+<p class="go"><a class="jump" href="#s-xxx">第0章 0-1（{{見出し}}）へ移動する →</a></p></div></details>
+
+<!-- この章で使う記号への近道 -->
+<div class="syms"><span>この章の記号</span><a href="#s-xxx">{{記号の名前}}</a></div>
+<!-- 章の最初に「手でできるようにすること」と「概要だけでよいこと」を分けて宣言する -->
+<div class="must">
+<h4><svg class="ic"><use href="#i-pen"/></svg>手で計算できるようにする</h4>
+<ol><li>{{本番で使う手順・公式}}</li></ol>
+</div>
+<div class="over">
+<h4><svg class="ic"><use href="#i-eye"/></svg>概要だけでよい</h4>
+<p>{{証明・厳密な部分・出題されない細部。「結論を使えれば十分です」と書く}}</p>
+</div>
+<div class="goal"><b>この節でやること</b>　{{この回で何ができるようになるかを1〜2文}}</div>
+
+<h3><svg class="ic"><use href="#i-book"/></svg>解説</h3>
+<h4 id="c1-1">1. {{小見出し}}</h4>
+<p>{{本文。結論を先に、理由をあとに}}</p>
+
+<!-- 式：.eq。式の下の .rd で各記号の意味を言葉で読み下す -->
+<div class="eq"><i>z</i> = <span class="fr"><span>{{分子}}</span><span>{{分母}}</span></span><span class="rd">{{記号ごとの意味と、式全体を日本語でどう読むか}}</span></div>
+
+<!-- 図：手描き風の模式図でよい。図の中で記号に名前を付ける。演習と同じ数字を使う -->
+<figure class="fig" id="fv-xxx">
+<svg viewBox="0 0 720 300" role="img" aria-label="{{図の内容}}"><!-- tools/svgkit.py で作った SVG を貼る --></svg>
+<figcaption>{{何を描いた図か。どこを見ればよいか}}</figcaption>
+</figure>
+
+<!-- 式と図の対応表：式に部分がいくつかあるときに置く -->
+<div class="scroll"><table>
+<thead><tr><th>図</th><th>式のどこ</th><th>この例</th></tr></thead>
+<tbody><tr><td>{{図の部分}}</td><td>{{式の部分}}</td><td class="r">{{数字}}</td></tr></tbody></table></div>
+
+<!-- ひとこと（コラム）：必要な所だけ。種類は i-alert つまずきポイント / i-bulb 簡単に言うと・たとえ / i-calc 具体例で確かめる / i-eye 図で見る -->
+<aside class="col"><svg class="ic"><use href="#i-alert"/></svg><div><b class="ct">つまずきポイント：{{何に}}</b><p>{{内容}}</p></div></aside>
+<aside class="col"><svg class="ic"><use href="#i-bulb"/></svg><div><b class="ct">簡単に言うと</b><p>{{内容}}</p></div></aside>
+
+<h3><svg class="ic"><use href="#i-pen"/></svg>例題</h3>
+<div class="pr">
+<span class="lab">例題{{番号}}</span>
+<div class="given">{{問題文}}</div>
+<details><summary>解き方</summary><div class="ans">
+<p>{{途中式を省かずに}}</p>
+</div></details>
+</div>
+
+<h3><svg class="ic"><use href="#i-target"/></svg>練習</h3>
+<div class="pr">
+<span class="lab">練習{{番号}}</span>
+<div class="given">{{問題文}}</div>
+<details><summary>答え</summary><div class="ans"><p>{{答えと短い理由}}</p></div></details>
+</div>
+
+<button class="donebtn" data-done="ch1" aria-pressed="false"><svg class="ic"><use href="#i-check"/></svg><span>第{{回}}回を完了にする</span></button>
+</section>
+
+<!-- ===================== まとめ ===================== -->
+<section class="ch" id="sheet">
+<span class="num">まとめ</span>
+<h2>{{公式・用語の一枚まとめ}}</h2>
+<div class="scroll"><table>
+<thead><tr><th>何を求める</th><th>式・要点</th><th>どこで使う</th></tr></thead>
+<tbody><tr><td>{{}}</td><td>{{}}</td><td>{{}}</td></tr></tbody></table></div>
+</section>
+
+<!-- ===================== ひっかけ一覧 ===================== -->
+<section class="ch" id="traps">
+<span class="num">ひっかけ</span>
+<h2>よく出る誤りの選択肢</h2>
+<div class="scroll"><table>
+<thead><tr><th>誤りの言い方</th><th>どこが違う</th><th>正しくは</th></tr></thead>
+<tbody><tr><td>{{}}</td><td>{{}}</td><td>{{}}</td></tr></tbody></table></div>
+</section>
+
+<!-- ===================== 補足資料の演習（配布の演習問題がある場合） ===================== -->
+<section class="ch" id="drill">
+<div class="chh"><div><span class="num">演習</span><h2>補足資料の演習問題を解く</h2></div></div>
+<div class="goal"><b>進め方</b>　まず紙に自分で解く。止まったら「思い出す」で前提を確認し、それでも進まなければ「ヒント」、最後に「答えと解き方」で答え合わせ。</div>
+<nav class="drillnav" aria-label="演習の問題一覧"><a href="#d1-1">{{回}}-1 {{短い名前}}</a></nav>
+<div class="pr" id="d1-1">
+<span class="lab">第{{回}}回 問1　{{問題名}}</span>
+<div class="given">{{問題文は配布資料のまま}}</div>
+<p class="sq"><b>（1）</b>{{小問}}</p>
+<div class="tv"><b>この問題で使う表の値</b>{{必要な表の値・公式をここにまとめる}}</div>
+<details class="recall"><summary><span aria-hidden="true">↩</span> 思い出す：{{前提}}</summary><div><p>{{}}</p><p class="go"><a class="jump" href="#fv-xxx">{{図}}を見る →</a>　<a class="jump" href="#c1-1">{{節}}へ移動する →</a></p></div></details>
+<details class="hint"><summary>ヒント</summary><div class="ans"><p>（1）{{答えは言わずに、最初の一歩}}</p></div></details>
+<details><summary>答えと解き方</summary><div class="ans"><p><b>（1）</b>{{}}</p><div class="eq">{{}}</div></div></details>
+</div>
+<p class="dim">出典：{{科目名}} {{資料名}}（担当教員作成）。問題文は配布資料のとおりです。解答は配布の解答解説をもとに、途中の式と説明を補っています。</p>
+</section>
+
+<!-- ===================== 本番（選択式の採点つき） ===================== -->
+<section class="ch" id="test">
+<div class="chh"><div><span class="num">本番</span><h2>{{本番の問題名}}</h2></div></div>
+<p>各問、正しいものをすべて選んで「採点」。採点後に全選択肢の解説が出ます。</p>
+<p class="score" id="totalScore">採点済み 0 問</p>
+<div class="qz" data-q="1">
+<h3>問1</h3>
+<div class="given">{{問題文}}</div>
+<ul class="opts">
+<!-- 正しい選択肢の li に data-ok を付ける -->
+<li data-ok><label><input type="checkbox"><span class="k">ア</span><span>{{選択肢}}</span><span class="exp"><span class="verd">正しい</span>{{理由。関係する章へのリンク}}</span></label></li>
+<li><label><input type="checkbox"><span class="k">イ</span><span>{{選択肢}}</span><span class="exp"><span class="verd">誤り</span>{{どこが違うか → <a href="#ch1">第{{回}}回</a>}}</span></label></li>
+</ul>
+<div class="qbar"><button type="button" class="grade">採点</button><button type="button" class="sub reset">やり直す</button><span class="res" aria-live="polite"></span></div>
+</div>
+</section>
+
+<!-- ===================== 掲示板 ===================== -->
+<section class="ch" id="qa" style="border-bottom:0">
+<span class="num">掲示板</span>
+<h2>この巻の質問・相談</h2>
+<p>この巻の内容で分からなかった所、間違えた理由、ほかの人への回答などを自由に書いてください。ニックネームで投稿できます。科目や巻に関係ない話は<a href="/board/">全体の掲示板</a>へどうぞ。</p>
+<!-- data-board の値は api/posts.js の BOARDS にも足す -->
+<section class="board" data-board="{{科目フォルダ}}-vol{{N}}"></section>
+</section>
+
+</main>
+</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5A2.5 2.5 0 0 1 4 20.5z"/></symbol>
+<symbol id="i-pen" viewBox="0 0 24 24"><path d="M14 4l6 6L9 21H3v-6z"/><path d="M12 6l6 6"/></symbol>
+<symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3l10 18H2z"/><path d="M12 10v5"/><path d="M12 18v.5"/></symbol>
+<symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></symbol>
+<symbol id="i-calc" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8"/><path d="M8 12h.5M12 12h.5M16 12h.5M8 16h.5M12 16h.5M16 16h.5"/></symbol>
+<symbol id="i-question" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6v.6"/><path d="M12 17v.5"/></symbol>
+<symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></symbol>
+<symbol id="i-hash" viewBox="0 0 24 24"><path d="M5 9h15M4 15h15M10 3L8 21M16 3l-2 18"/></symbol>
+</svg>
+
+<script src="../../assets/volume.js"></script>
+<script src="../../assets/board.js"></script>
+<!-- 記号・用語の辞書：この巻の辞書を先に読み込む（glossary-data.js は templates/glossary-data.js をコピーして作る） -->
+<script src="glossary-data.js"></script>
+<script src="../../assets/glossary.js"></script>
+</body>
+</html>

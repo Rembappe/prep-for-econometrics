@@ -1,7 +1,10 @@
-// 記号の辞書：教材中の数式の記号をタップすると、読み方・意味・詳しい説明へのリンクを出す
-// 新しい記号を使うときは、下の G に1行足す。キーの作り方は keyOf() を参照
+// 記号・用語の辞書：本文の記号（<i>…</i>）や用語（data-term="キー"）をタップすると、読み方・意味・詳しい説明へのリンクを出す
+// 項目の形：キー: [表示, 読み方, 意味, 詳しい説明の見出しid, 図のid（省略可）]
+// 計量経済学 vol.1 は下の G を使う。ほかの巻は、このファイルより前に読み込む辞書ファイルで
+//   window.PFT_GLOSSARY = {...}; window.PFT_ALIAS = {...}; window.PFT_CTX = [[キー, CSSセレクタ, 置き換え先キー], ...];
+// を定義すると、そちらが使われる（docs/教材づくり指示書.md を参照）
 {
-const G = {
+const BUILTIN = {
   // 第0章
   'n':      ['n', 'エヌ', '標本サイズ。集めたデータの個数（人数）。', 's-pop'],
   'Y_i':    ['Yᵢ', 'ワイ・アイ', 'i 番目の人の Y。大文字は「まだ観測していない、取り直すたびに変わる値」。i は何番目かを表す番号。', 's-pop'],
@@ -29,8 +32,8 @@ const G = {
   'H_0':    ['H₀', 'エイチゼロ', '帰無仮説。「本当の値はこれだ」といったん仮定する候補。', 'c6-1'],
   'H_1':    ['H₁', 'エイチワン', '対立仮説。H₀ が違う場合（両側検定なら大きい・小さいの両方）。', 'c6-1'],
   'μ_0':    ['μ₀', 'ミューゼロ', '帰無仮説で仮定する候補の値。', 'c6-1'],
-  'α':      ['α', 'アルファ', '有意水準。「これより起こりにくければ偶然とは言えない」とする基準（例：5%）。', 'c6-1'],
-  'z_obs':  ['z_obs', 'ゼット・オブス', '今回のデータで計算した z の値。obs は observed（観測された）の略。', 'c6-2'],
+  'α':      ['α', 'アルファ', '有意水準。「これより起こりにくければ偶然とは言えない」とする基準（例：5%）。', 'c6-1', 'fv-errors'],
+  'z_obs':  ['z_obs', 'ゼット・オブス', '今回のデータで計算した z の値。obs は observed（観測された）の略。', 'c6-2', 'fv-ruler'],
   't_obs':  ['t_obs', 'ティー・オブス', '今回のデータで計算した t の値。obs は observed（観測された）の略。', 'c6-3'],
   's_Y':    ['s_Y', 'エス・ワイ', '標本標準偏差。データの平均からのずれの二乗和を n − 1 で割って平方根をとったもの。σ の見積もり。', 'c6-3'],
   't_q':    ['t_q,ν', 'ティー', 't 分布の分位点。自由度 ν の t 分布で、左側の面積が q になる点（例：t₀.₉₇₅,₁₅ = 2.131）。', 'c6-3'],
@@ -47,22 +50,26 @@ const G = {
   'L':      ['L', 'エル', '線形射影。Y を直線（一次式）で予測するとき、二乗誤差の期待値が一番小さくなる式。', 'c8-2'],
   // 第9回
   'D':      ['D', 'ディー', 'ダミー変数。低い群なら 0、高い群なら 1。', 'c9-2'],
-  'β_2':    ['β₂', 'ベータツー', '重回帰の、もう一方の説明変数の係数。ダミーなら「同じ時間で群が違うときの予測値の差」。', 'c9-2'],
+  'β_2':    ['β₂', 'ベータツー', '重回帰の、もう一方の説明変数の係数。ダミーなら「同じ時間で群が違うときの予測値の差」。', 'c9-2', 'fv-beta2'],
   'μ_Y1':   ['μ_Y1', 'ミュー・ワイワン', 'D = 1 の群の Y の平均。', 'c9-2'],
   'μ_Y0':   ['μ_Y0', 'ミュー・ワイゼロ', 'D = 0 の群の Y の平均。', 'c9-2'],
   'μ_X1':   ['μ_X1', 'ミュー・エックスワン', 'D = 1 の群の X の平均。', 'c9-2'],
   'μ_X0':   ['μ_X0', 'ミュー・エックスゼロ', 'D = 0 の群の X の平均。', 'c9-2'],
   'μXD':    ['μ_XD', 'ミュー・エックスディー', 'その人が所属する群の X の平均（低い群の人なら μ_X0）。', 'c9-2'],
   'μYD':    ['μ_YD', 'ミュー・ワイディー', 'その人が所属する群の Y の平均。', 'c9-2'],
-  'X̃':      ['X̃', 'エックスチルダ', '自分の群の平均（または Z からの予測）からのずれ。正なら「同じ条件の人より長い」。', 'c9-2'],
-  'Ỹ':      ['Ỹ', 'ワイチルダ', '自分の群の平均（または Z からの予測）からの得点のずれ。', 'c9-2'],
+  'X̃':      ['X̃', 'エックスチルダ', '自分の群の平均（または Z からの予測）からのずれ。正なら「同じ条件の人より長い」。', 'c9-2', 'fv-px'],
+  'Ỹ':      ['Ỹ', 'ワイチルダ', '自分の群の平均（または Z からの予測）からの得点のずれ。', 'c9-2', 'fv-px'],
   'Z9':     ['Z', 'ゼット', '第9回の Z は事前得点（連続な変数）。X 以外の説明変数。', 'c9-5'],
   'γ_0':    ['γ₀', 'ガンマゼロ', '補助回帰 P_X(Z) = γ₀ + γ₁Z の切片。', 'c9-5'],
   'γ_1':    ['γ₁', 'ガンマワン', '補助回帰 P_X(Z) = γ₀ + γ₁Z の傾き。Z が1増えると補習時間の予測がいくつ変わるか。', 'c9-5'],
   'PX':     ['P_X(Z)', 'ピー・エックス', 'X を定数と Z で直線予測した値（補助回帰）。「その事前得点ならだいたいこのくらい」。', 'c9-5'],
   'PY':     ['P_Y(Z)', 'ピー・ワイ', 'Y を定数と Z で直線予測した値（補助回帰）。', 'c9-5'],
 };
-const ALIAS = { 'F_98':'F_ν','F_18':'F_ν','F_3':'F_ν','Fν':'F_ν','Y_1':'Y_i','Y_2':'Y_i','Y_5':'Y_i','Y_16':'Y_i','Y_25':'Y_i','Y_36':'Y_i','Y_n':'Y_i','X_1':'X_i','X_n':'X_i','U_1':'U_i','U_3':'U_i','sY':'s_Y','sU':'s_U','Yi':'Y_i','Xi':'X_i','yi':'y_i','Ui':'U_i','êi':'ê_i','Ŷi':'Ŷ_i','Ei':'E_i','Yn':'Y_i' };
+const BUILTIN_ALIAS = { 'F_98':'F_ν','F_18':'F_ν','F_3':'F_ν','Fν':'F_ν','Y_1':'Y_i','Y_2':'Y_i','Y_5':'Y_i','Y_16':'Y_i','Y_25':'Y_i','Y_36':'Y_i','Y_n':'Y_i','X_1':'X_i','X_n':'X_i','U_1':'U_i','U_3':'U_i','sY':'s_Y','sU':'s_U','Yi':'Y_i','Xi':'X_i','yi':'y_i','Ui':'U_i','êi':'ê_i','Ŷi':'Ŷ_i','Ei':'E_i','Yn':'Y_i' };
+const BUILTIN_CTX = [['Z', '#ch9, [data-ctx="z9"], .qz[data-q="6"]', 'Z9']];
+const G = window.PFT_GLOSSARY || BUILTIN;
+const ALIAS = window.PFT_GLOSSARY ? (window.PFT_ALIAS || {}) : BUILTIN_ALIAS;
+const CTX = window.PFT_GLOSSARY ? (window.PFT_CTX || []) : BUILTIN_CTX;
 
 function keyOf(el) {
   const hat = el.parentElement && el.parentElement.classList.contains('h');
@@ -75,7 +82,7 @@ function keyOf(el) {
   if (t === 't' && /^0\.\d/.test(sub)) k = 't_q';
   if (k === 'p' && host.nextSibling && /^\s*\(/.test(host.nextSibling.textContent || '')) return null; // 高校の表の p(z) は別物
   if (ALIAS[k]) k = ALIAS[k];
-  if (k === 'Z' && host.closest('#ch9, [data-ctx="z9"], .qz[data-q="6"]')) k = 'Z9';
+  for (const [from, sel, to] of CTX) if (k === from && host.closest(sel)) k = to;
   return G[k] ? { k, host } : null;
 }
 
@@ -85,7 +92,7 @@ document.body.append(pop);
 let cur = null;
 const close = () => { pop.hidden = true; cur = null; };
 function open(host, k) {
-  const [sym, read, mean, ref] = G[k];
+  const [sym, read, mean, ref, fig] = G[k];
   pop.replaceChildren();
   const h = document.createElement('p'); h.className = 'gt';
   const s = document.createElement('b'); s.textContent = sym; h.append(s, document.createTextNode('　' + read));
@@ -93,6 +100,11 @@ function open(host, k) {
   pop.append(h, m);
   if (ref && document.getElementById(ref)) {
     const a = document.createElement('a'); a.href = '#' + ref; a.className = 'jump'; a.textContent = '詳しい説明へ移動する →';
+    a.addEventListener('click', close);
+    const p = document.createElement('p'); p.className = 'go'; p.append(a); pop.append(p);
+  }
+  if (fig && document.getElementById(fig)) {
+    const a = document.createElement('a'); a.href = '#' + fig; a.className = 'jump'; a.textContent = '図で見る →';
     a.addEventListener('click', close);
     const p = document.createElement('p'); p.className = 'go'; p.append(a); pop.append(p);
   }
@@ -121,6 +133,11 @@ document.addEventListener('keydown', e => {
   if (e.key === 'Escape') close();
   const g = e.target.closest && e.target.closest('.gl');
   if (g && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); open(g, g.dataset.g); }
+});
+document.querySelectorAll('main [data-term]').forEach(el => {
+  const k = el.dataset.term; if (!G[k]) return;
+  el.classList.add('gl'); el.dataset.g = k; el.tabIndex = 0;
+  el.setAttribute('role', 'button'); el.setAttribute('aria-label', G[k][0] + 'の意味を表示');
 });
 addEventListener('resize', close);
 }

@@ -11,6 +11,12 @@ econometrics/index.html    計量経済学I の巻の一覧
 econometrics/vol1/         vol.1（第5〜9回）
 ```
 
+## 新しい教材を作るとき
+
+`docs/教材づくり指示書.md` に手順とルールをまとめてある（Claude Code は `CLAUDE.md` 経由で自動で読む）。
+ひな形：`templates/volume.html`・`templates/glossary-data.js`。共通の見た目と動き：`assets/volume.css`・`assets/volume.js`。
+図の部品：`tools/svgkit.py`。表示の確認：`tools/check.py`。
+
 ## 巻を足すとき
 
 1. `econometrics/vol2/index.html` を作る（巻のページは1ファイルで完結）
