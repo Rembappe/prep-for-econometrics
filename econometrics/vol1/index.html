@@ -1040,7 +1040,9 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 .pr .sq{margin:0 0 8px;padding-left:40px;text-indent:-40px}
 .pr .sq b{display:inline-block;width:40px;text-indent:0;font-weight:600}
 .pr .sq *{text-indent:0}
-#drill .eq{white-space:normal;line-height:2}
+#drill .eq{line-height:2}
+.ans .why{margin:16px 0;padding:8px 0 8px 16px;border-left:2px solid var(--line);color:var(--ink2)}
+.ans .why b{color:var(--ink)}
 .tv{border-left:2px solid var(--ink);background:var(--panel2);padding:8px 16px;margin:16px 0;font-size:14px;line-height:1.9}
 .tv b{display:block;font-size:13px;margin-bottom:0}
 .inl{display:inline-block;margin:8px 0}
@@ -1263,35 +1265,62 @@ details.hint[open] summary{background:var(--panel);color:var(--ink);border-color
 <p>（5）区間に 0 が入っているかどうかが（4）と対応する。</p>
 </div></details>
 <details><summary>答えと解き方</summary><div class="ans">
-<p><b>（1）</b><i>X̄</i> = 15/5 = <b>3</b>、<i>Ȳ</i> = 50/5 = <b>10</b>。</p>
+<p class="why"><b>この問題の全体像</b>　5区画のデータに直線を引き（1）（2）、その直線の傾きがどれくらい信用できるか（ぶれの大きさ＝標準誤差）を見積もり（3）、それを使って「傾きは0か？」を検定し（4）、「傾きはどの範囲か」を区間で答える（5）。第7回の流れを、小さな数字で一周する問題です。</p>
+
+<p><b>（1）平均・偏差平方和・OLS の傾きと切片</b></p>
+<p class="why"><b>何をする？</b>　OLS（最小二乗法）の傾きは「<i>X</i> の平均からのずれ」と「<i>Y</i> の平均からのずれ」がどれだけ同じ向きにそろっているかで決まる（<span class="h"><i>β</i></span><sub>1</sub> = Σ(<i>X<sub>i</sub></i> − <i>X̄</i>)(<i>Y<sub>i</sub></i> − <i>Ȳ</i>) ÷ <i>S<sub>XX</sub></i>）。だから先に平均を出し、ずれの表を作る。</p>
+<div class="eq"><i>X̄</i> = (1 + 2 + 3 + 4 + 5)/5 = <b>3</b><br><i>Ȳ</i> = (8.0 + 6.5 + 10.0 + 13.5 + 12.0)/5 = 50/5 = <b>10</b></div>
 <div class="scroll"><table>
-<thead><tr><th></th><th class="r">1</th><th class="r">2</th><th class="r">3</th><th class="r">4</th><th class="r">5</th><th class="r">合計</th></tr></thead>
+<thead><tr><th>区画</th><th class="r">1</th><th class="r">2</th><th class="r">3</th><th class="r">4</th><th class="r">5</th><th class="r">合計</th></tr></thead>
 <tbody>
-<tr><td><i>X<sub>i</sub></i> − <i>X̄</i></td><td class="r">−2</td><td class="r">−1</td><td class="r">0</td><td class="r">1</td><td class="r">2</td><td class="r">0</td></tr>
-<tr><td><i>Y<sub>i</sub></i> − <i>Ȳ</i></td><td class="r">−2</td><td class="r">−3.5</td><td class="r">0</td><td class="r">3.5</td><td class="r">2</td><td class="r">0</td></tr>
+<tr><td><i>X<sub>i</sub></i> − <i>X̄</i>（肥料のずれ）</td><td class="r">−2</td><td class="r">−1</td><td class="r">0</td><td class="r">1</td><td class="r">2</td><td class="r">0</td></tr>
+<tr><td><i>Y<sub>i</sub></i> − <i>Ȳ</i>（収穫のずれ）</td><td class="r">−2</td><td class="r">−3.5</td><td class="r">0</td><td class="r">3.5</td><td class="r">2</td><td class="r">0</td></tr>
 <tr><td>(<i>X<sub>i</sub></i> − <i>X̄</i>)²</td><td class="r">4</td><td class="r">1</td><td class="r">0</td><td class="r">1</td><td class="r">4</td><td class="r"><b>10</b></td></tr>
-<tr><td>積</td><td class="r">4</td><td class="r">3.5</td><td class="r">0</td><td class="r">3.5</td><td class="r">4</td><td class="r"><b>15</b></td></tr>
+<tr><td>(<i>X<sub>i</sub></i> − <i>X̄</i>)(<i>Y<sub>i</sub></i> − <i>Ȳ</i>)</td><td class="r">4</td><td class="r">3.5</td><td class="r">0</td><td class="r">3.5</td><td class="r">4</td><td class="r"><b>15</b></td></tr>
 </tbody></table></div>
-<div class="eq"><i>S<sub>XX</sub></i> = <b>10</b>、　<span class="h"><i>β</i></span><sub>1</sub> = 15/10 = <b>1.5</b>、　<span class="h"><i>β</i></span><sub>0</sub> = 10 − 1.5 × 3 = <b>5.5</b></div>
-<p><b>（2）</b><i>Ŷ<sub>i</sub></i> = 5.5 + 1.5<i>X<sub>i</sub></i>。</p>
+<p class="dim">ずれの合計がどちらも 0 になっているのは、平均からのずれは必ず足すと 0 になるから。計算ミスの確認に使える。</p>
+<div class="eq"><i>S<sub>XX</sub></i> = <b>10</b>　　<span class="h"><i>β</i></span><sub>1</sub> = 15 ÷ 10 = <b>1.5</b><br><span class="h"><i>β</i></span><sub>0</sub> = <i>Ȳ</i> − <span class="h"><i>β</i></span><sub>1</sub><i>X̄</i> = 10 − 1.5 × 3 = <b>5.5</b></div>
+<p class="why"><b>なぜ切片は <i>Ȳ</i> − <span class="h"><i>β</i></span><sub>1</sub><i>X̄</i>？</b>　OLS の直線は必ず平均の点 (<i>X̄</i>, <i>Ȳ</i>) = (3, 10) を通る。傾き 1.5 で点 (3, 10) を通る直線を <i>x</i> = 0 まで戻すと、高さは 1.5 × 3 = 4.5 下がって 10 − 4.5 = 5.5。</p>
+<p>意味：肥料を 1kg 増やした区画は、収穫が平均して 1.5kg 多い（このデータでは）。</p>
+
+<p><b>（2）予測値と残差、二つの条件</b></p>
+<p class="why"><b>何をする？</b>　予測値 <i>Ŷ<sub>i</sub></i> は「直線の上の高さ」、残差 <i>ê<sub>i</sub></i> = <i>Y<sub>i</sub></i> − <i>Ŷ<sub>i</sub></i> は「実際の点が直線から上下にどれだけ外れたか」。直線 <i>Ŷ<sub>i</sub></i> = 5.5 + 1.5<i>X<sub>i</sub></i> に <i>X</i> = 1〜5 を入れるだけ。</p>
 <div class="scroll"><table>
-<thead><tr><th></th><th class="r">1</th><th class="r">2</th><th class="r">3</th><th class="r">4</th><th class="r">5</th><th class="r">合計</th></tr></thead>
+<thead><tr><th>区画</th><th class="r">1</th><th class="r">2</th><th class="r">3</th><th class="r">4</th><th class="r">5</th><th class="r">合計</th></tr></thead>
 <tbody>
-<tr><td>予測値 <i>Ŷ<sub>i</sub></i></td><td class="r">7.0</td><td class="r">8.5</td><td class="r">10.0</td><td class="r">11.5</td><td class="r">13.0</td><td></td></tr>
-<tr><td>残差 <i>ê<sub>i</sub></i></td><td class="r">1</td><td class="r">−2</td><td class="r">0</td><td class="r">2</td><td class="r">−1</td><td class="r">0</td></tr>
-<tr><td>(<i>X<sub>i</sub></i> − <i>X̄</i>)<i>ê<sub>i</sub></i></td><td class="r">−2</td><td class="r">2</td><td class="r">0</td><td class="r">2</td><td class="r">−2</td><td class="r">0</td></tr>
+<tr><td>予測値 <i>Ŷ<sub>i</sub></i> = 5.5 + 1.5<i>X<sub>i</sub></i></td><td class="r">7.0</td><td class="r">8.5</td><td class="r">10.0</td><td class="r">11.5</td><td class="r">13.0</td><td></td></tr>
+<tr><td>実際 <i>Y<sub>i</sub></i></td><td class="r">8.0</td><td class="r">6.5</td><td class="r">10.0</td><td class="r">13.5</td><td class="r">12.0</td><td></td></tr>
+<tr><td>残差 <i>ê<sub>i</sub></i> = <i>Y<sub>i</sub></i> − <i>Ŷ<sub>i</sub></i></td><td class="r">1</td><td class="r">−2</td><td class="r">0</td><td class="r">2</td><td class="r">−1</td><td class="r"><b>0</b></td></tr>
+<tr><td>(<i>X<sub>i</sub></i> − <i>X̄</i>) × <i>ê<sub>i</sub></i></td><td class="r">−2</td><td class="r">2</td><td class="r">0</td><td class="r">2</td><td class="r">−2</td><td class="r"><b>0</b></td></tr>
 <tr><td><i>ê<sub>i</sub></i>²</td><td class="r">1</td><td class="r">4</td><td class="r">0</td><td class="r">4</td><td class="r">1</td><td class="r"><b>10</b></td></tr>
 </tbody></table></div>
-<p>Σ<i>ê<sub>i</sub></i> = 0、Σ(<i>X<sub>i</sub></i> − <i>X̄</i>)<i>ê<sub>i</sub></i> = 0 で二つの条件を満たす。残差平方和は <b>10</b>。</p>
-<p><b>（3）</b>二乗平均 = 10/5 = <b>2</b>、<i>s<sub>U</sub></i>² = 10/(5 − 2) = 10/3 ≈ <b>3.333</b>。</p>
-<p>理由：OLS 直線はこの5点に高さ（Σ<i>ê<sub>i</sub></i> = 0）と傾き（Σ(<i>X<sub>i</sub></i> − <i>X̄</i>)<i>ê<sub>i</sub></i> = 0）を合わせて引いた直線なので、残差の平方和は、真の直線から測った誤差の平方和より小さくなる。平均すると E[Σ<i>ê<sub>i</sub></i>²] = (<i>n</i> − 2)<i>σ</i>² なので、<i>n</i> で割ると期待値は (3/5)<i>σ</i>²（4割も小さく見積もる）。<i>n</i> − 2 で割れば期待値がちょうど <i>σ</i>² になる。</p>
-<div class="eq"><i>s<sub>U</sub></i> = √(10/3) ≈ 1.826、　se(<span class="h"><i>β</i></span><sub>1</sub>) = <i>s<sub>U</sub></i>/√<i>S<sub>XX</sub></i> = √(10/3)/√10 = 1/√3 ≈ <b>0.577</b></div>
-<p><b>（4）</b></p>
-<div class="eq"><i>t</i><sub>obs</sub>(0) = (1.5 − 0)/0.577 = 1.5√3 ≈ <b>2.598</b>　　自由度 5 − 2 = <b>3</b>、臨界値 <i>t</i><sub>0.975,3</sub> ≈ <b>3.182</b></div>
-<p>2.598 &lt; 3.182 なので5%で<span class="str">棄却しない</span>。もし 1.960 と比べると 2.598 &gt; 1.960 で「棄却する」に結論が変わってしまう。観測が5個しかないと <i>s<sub>U</sub></i> が標本ごとに大きくぶれるので、自由度3の <i>t</i> 分布は裾がとても厚く、境目を遠く（3.182）に置く必要がある。</p>
-<p><b>（5）</b></p>
-<div class="eq">1.5 ± 3.182 × 0.577 ≈ 1.5 ± 1.837　⟹　<b>[−0.337, 3.337]</b></div>
-<p>区間が 0 を含む ⇔（4）で 0 を棄却しなかった、と一致。肥料1kg当たりの収穫量の変化は「約0.3kg減る」から「約3.3kg増える」までが候補に残る。推定値は1.5kg増だが、5区画だけでは<span class="str">増えるかどうかすら言い切れない</span>。</p>
+<p>Σ<i>ê<sub>i</sub></i> = 0、Σ(<i>X<sub>i</sub></i> − <i>X̄</i>)<i>ê<sub>i</sub></i> = 0 で、二つの条件を満たす。残差平方和は <b>10</b>。</p>
+<p class="why"><b>なぜこの二つは必ず 0 になる？</b>　OLS は残差平方和が最小になるように切片と傾きを選んだ結果だから。<br>
+・Σ<i>ê<sub>i</sub></i> = 0：もし残差の合計がプラス（点が全体に直線より上）なら、直線をもう少し上げれば外れが減るはず。最小の位置では「上に外れた分と下に外れた分がちょうど打ち消し合う」＝高さがぴったり合っている。<br>
+・Σ(<i>X<sub>i</sub></i> − <i>X̄</i>)<i>ê<sub>i</sub></i> = 0：もし右側（<i>X</i> が大きい側）の点ほど上に外れているなら、直線をもう少し急にすれば外れが減るはず。最小の位置では「右側の外れと左側の外れに傾きの偏りがない」＝傾きがぴったり合っている。</p>
+
+<p><b>（3）誤差分散の推定と標準誤差</b></p>
+<div class="eq">残差の二乗平均 = 10 ÷ 5 = <b>2</b><br><i>s<sub>U</sub></i>² = 10 ÷ (5 − 2) = 10/3 ≈ <b>3.333</b></div>
+<p class="why"><b>なぜ 5 で割らずに 5 − 2 = 3 で割る？</b>　知りたいのは「真の直線からのずれ（誤差 <i>U<sub>i</sub></i>）」の大きさ <i>σ</i>²。でも真の直線は分からないので、代わりにデータに合わせて引いた OLS 直線からのずれ（残差）を使う。OLS 直線は（2）の二つの条件で「このデータにぴったり合うように」高さと傾きを調整してあるので、残差は真の誤差より小さめに出る。<br>
+どれくらい小さくなるか：高さを1つ、傾きを1つ合わせたので、平均すると誤差2個分（<i>σ</i>² × 2）だけ平方和が減る（E[Σ<i>ê<sub>i</sub></i>²] = (<i>n</i> − 2)<i>σ</i>²）。だから 5 個で割ると平均して <i>σ</i>² の 3/5 にしかならず、4割も小さく見積もってしまう。<i>n</i> − 2 で割ると、平均してちょうど <i>σ</i>² になる。<br>
+これは第6回で <i>σ</i>² を見積もるときに <i>n</i> − 1 で割ったのと同じ理屈。あのときは平均（高さ）を1つ合わせたので −1、今回は高さと傾きの2つなので −2。</p>
+<div class="eq"><i>s<sub>U</sub></i> = √(10/3) ≈ 1.826<br>se(<span class="h"><i>β</i></span><sub>1</sub>) = <i>s<sub>U</sub></i> ÷ √<i>S<sub>XX</sub></i> = √(10/3) ÷ √10 = √(1/3) = 1/√3 ≈ <b>0.577</b></div>
+<p class="why"><b>se(<span class="h"><i>β</i></span><sub>1</sub>) は何？</b>　「同じ肥料の割り当てで、もう一度別の年に実験したら、傾きの推定値は 1.5 の前後でどれくらいぶれるか」の見積もり。分子 <i>s<sub>U</sub></i> は点の上下の散らばり（大きいほど傾きもぶれる）、分母 √<i>S<sub>XX</sub></i> は <i>X</i> の広がり（広いほど傾きが安定する）。<a class="jump" href="#fv-spread">X の広がりと傾きの図を見る →</a></p>
+<p class="dim">二乗平均 2 を使ってしまうと √2/√10 ≈ 0.447 となり、ぶれを小さく見積もりすぎる。</p>
+
+<p><b>（4）傾き 0 の検定</b></p>
+<p class="why"><b>何を確かめる？</b>　<i>H</i><sub>0</sub>: <i>β</i><sub>1</sub> = 0 は「肥料の量と収穫は関係がない（直線が水平）」という仮説。推定値 1.5 が、0 から「ぶれ何個分」離れているかを測る。</p>
+<div class="eq"><i>t</i><sub>obs</sub> = (推定値 − 候補) ÷ ぶれ1個分 = (1.5 − 0) ÷ 0.577 ≈ <b>2.598</b></div>
+<p>比べる相手は自由度 <i>n</i> − 2 = <b>3</b> の <i>t</i> 分布の臨界値 <i>t</i><sub>0.975,3</sub> ≈ <b>3.182</b>。</p>
+<p class="why"><b>なぜ自由度 3？</b>　<i>σ</i> の代わりに <i>s<sub>U</sub></i> を使ったので、分母も標本ごとにぶれる。そのぶれ具合は「<i>s<sub>U</sub></i> を何個分の情報で見積もったか」＝ <i>n</i> − 2 = 3 で決まる。3 はとても少ないので、<i>t</i> 分布の裾は厚く、境目は 1.96 よりずっと遠い 3.182 になる。</p>
+<p>|2.598| &lt; 3.182 なので、5%で<span class="str">棄却しない</span>。</p>
+<p>もし 1.960 と比べると 2.598 &gt; 1.960 で「棄却する」になってしまう。データが5個しかないのに <i>s<sub>U</sub></i> のぶれを無視して境目を近くに置いたことになり、本当は <i>β</i><sub>1</sub> = 0 でも誤って棄却する確率が5%より大きくなる（問3(3)で約14.5%と計算する）。</p>
+
+<p><b>（5）95% 信頼区間</b></p>
+<p class="why"><b>信頼区間とは？</b>　候補 <i>b</i><sub>0</sub> をいろいろ動かして（4）と同じ検定をしたとき、<span class="str">棄却されずに残る候補を全部集めた範囲</span>。「|1.5 − <i>b</i><sub>0</sub>| ÷ 0.577 ≤ 3.182」を <i>b</i><sub>0</sub> について解けばよく、結局「推定値 ± 臨界値 × ぶれ1個分」になる。</p>
+<div class="eq">1.5 − 3.182 × 0.577 ≤ <i>b</i><sub>0</sub> ≤ 1.5 + 3.182 × 0.577<br>1.5 ± 1.837　⟹　<b>[−0.337, 3.337]</b></div>
+<p>区間が 0 を含む ⇔ 候補 0 は棄却されない ⇔（4）の結論、と一致する。</p>
+<p>言えること：肥料 1kg あたりの収穫の変化として、「約0.3kg減る」から「約3.3kg増える」までがデータと矛盾しない。推定値は 1.5kg 増だが、5区画だけでは<span class="str">増えるかどうかすら言い切れない</span>。</p>
 </div></details>
 </div>
 
@@ -1319,23 +1348,41 @@ details.hint[open] summary{background:var(--panel);color:var(--ink);border-color
 <p>（4）臨界値を 1.661 と 2.627 に替えるだけ。0.45 の <i>t</i> 値を出して 1.661, 1.984 と比べる。</p>
 </div></details>
 <details><summary>答えと解き方</summary><div class="ans">
-<p><b>（1）</b><i>t</i><sub>obs</sub>(<i>b</i><sub>0</sub>) = (0.80 − <i>b</i><sub>0</sub>)/0.20、<i>p</i>(<i>b</i><sub>0</sub>) = 2[1 − <i>F</i><sub>98</sub>(|<i>t</i><sub>obs</sub>|)]。</p>
+<p class="why"><b>この問題の全体像</b>　推定値 <span class="h"><i>β</i></span><sub>1</sub> = 0.80 と se = 0.20 は固定。候補 <i>b</i><sub>0</sub> だけを動かして「この候補は棄却されるか」を一つずつ調べ（1）、残った候補の集まりが信頼区間になることを確かめる（3）（4）。「信頼区間＝検定で棄却されない候補の集まり」を手で体験する問題です。</p>
+
+<p><b>（1）候補ごとの検定</b></p>
+<p class="why"><b>手順</b>　① <i>t</i><sub>obs</sub>(<i>b</i><sub>0</sub>) = (0.80 − <i>b</i><sub>0</sub>) ÷ 0.20：推定値が候補から「ぶれ何個分」離れているか。② <i>p</i> = 2 × [1 − <i>F</i><sub>98</sub>(|<i>t</i><sub>obs</sub>|)]：<i>F</i><sub>98</sub>(<i>t</i>) は自由度98の <i>t</i> 分布で <i>t</i> より左の面積なので、1 − <i>F</i><sub>98</sub> は右の裾の面積。両側なので2倍。③ <i>p</i> &lt; 0.05 なら棄却。自由度は <i>n</i> − 2 = 98。</p>
+<p>例：<i>b</i><sub>0</sub> = 0.5 なら <i>t</i><sub>obs</sub> = 0.30 ÷ 0.20 = 1.5、表から <i>F</i><sub>98</sub>(1.50) = 0.931585、<i>p</i> = 2 × (1 − 0.931585) = 2 × 0.068415 ≈ 0.1368。</p>
 <div class="scroll"><table>
 <thead><tr><th>候補 <i>b</i><sub>0</sub></th><th class="r">0.4</th><th class="r">0.5</th><th class="r">0.6</th><th class="r">0.8</th><th class="r">1.0</th><th class="r">1.1</th><th class="r">1.2</th></tr></thead>
 <tbody>
+<tr><td>0.80 − <i>b</i><sub>0</sub></td><td class="r">0.4</td><td class="r">0.3</td><td class="r">0.2</td><td class="r">0</td><td class="r">−0.2</td><td class="r">−0.3</td><td class="r">−0.4</td></tr>
 <tr><td><i>t</i><sub>obs</sub></td><td class="r">2.0</td><td class="r">1.5</td><td class="r">1.0</td><td class="r">0</td><td class="r">−1.0</td><td class="r">−1.5</td><td class="r">−2.0</td></tr>
+<tr><td><i>F</i><sub>98</sub>(|<i>t</i><sub>obs</sub>|)</td><td class="r">0.975866</td><td class="r">0.931585</td><td class="r">0.840113</td><td class="r">0.5</td><td class="r">0.840113</td><td class="r">0.931585</td><td class="r">0.975866</td></tr>
 <tr><td><i>p</i></td><td class="r">0.0483</td><td class="r">0.1368</td><td class="r">0.3198</td><td class="r">1</td><td class="r">0.3198</td><td class="r">0.1368</td><td class="r">0.0483</td></tr>
 <tr><td>5%</td><td>棄却する</td><td>棄却しない</td><td>棄却しない</td><td>棄却しない</td><td>棄却しない</td><td>棄却しない</td><td>棄却する</td></tr>
 </tbody></table></div>
-<p class="dim">計算：2(1 − 0.975866) = 0.0483、2(1 − 0.931585) = 0.1368、2(1 − 0.840113) = 0.3198、2(1 − 0.5) = 1。</p>
-<p><b>（2）</b>標本を固定しているので推定値 0.80 と se 0.20 は候補によらない。0.80 − <i>d</i> と 0.80 + <i>d</i> の <i>t</i> 値は <i>d</i>/0.20 と −<i>d</i>/0.20 で、絶対値が等しい。<i>p</i> は |<i>t</i>| だけで決まるので等しくなる。グラフにすると、<i>p</i> は推定値で最大の1をとり、左右対称に下がる山になる。</p>
-<p><b>（3）</b></p>
-<div class="eq">|0.80 − <i>b</i><sub>0</sub>|/0.20 ≤ 1.984 ⇔ 0.80 − 1.984 × 0.20 ≤ <i>b</i><sub>0</sub> ≤ 0.80 + 1.984 × 0.20 ⇔ <b>0.4032 ≤ <i>b</i><sub>0</sub> ≤ 1.1968</b></div>
-<p>95%信頼区間は約 [0.403, 1.197]。0.4 も 1.2 も区間の外で、（1）で <i>p</i> ≈ 0.048 &lt; 0.05 で棄却したことと一致。0.5〜1.1 は中にあり、どれも棄却されなかった。</p>
-<p><b>（4）</b></p>
+<p class="dim"><i>b</i><sub>0</sub> = 0.8 では <i>t</i><sub>obs</sub> = 0。<i>F</i><sub>98</sub>(0) = 0.5（0 より左はちょうど半分）なので <i>p</i> = 2 × 0.5 = 1。</p>
+
+<p><b>（2）距離が同じ候補の <i>p</i> 値が等しい理由</b></p>
+<p>標本を固定しているので、推定値 0.80 と se 0.20 はどの候補でも同じ。推定値から左右に同じ距離 <i>d</i> だけ離れた候補 0.80 − <i>d</i> と 0.80 + <i>d</i> では、<i>t</i><sub>obs</sub> は +<i>d</i>/0.20 と −<i>d</i>/0.20 で、符号が違うだけで絶対値は同じ。<i>p</i> は |<i>t</i><sub>obs</sub>| だけで決まる（両側なので向きは関係ない）から、<i>p</i> 値も等しい。</p>
+<p>横軸に候補、縦軸に <i>p</i> をとると、推定値 0.80 で最大値 1、そこから左右対称に下がる山の形になる。</p>
+
+<p><b>（3）棄却されない範囲を解く ＝ 95%信頼区間</b></p>
+<p class="why"><b>何をする？</b>　「棄却しない」は「|<i>t</i><sub>obs</sub>| ≤ 臨界値 1.984」。これを <i>b</i><sub>0</sub> の不等式に直す。</p>
+<div class="eq">|0.80 − <i>b</i><sub>0</sub>| ÷ 0.20 ≤ 1.984<br>⟺ |0.80 − <i>b</i><sub>0</sub>| ≤ 1.984 × 0.20 = 0.3968（両辺に 0.20 を掛けた）<br>⟺ 0.80 − 0.3968 ≤ <i>b</i><sub>0</sub> ≤ 0.80 + 0.3968（<i>b</i><sub>0</sub> は 0.80 から 0.3968 以内）<br>⟺ <b>0.4032 ≤ <i>b</i><sub>0</sub> ≤ 1.1968</b></div>
+<p>95%信頼区間は約 [0.403, 1.197]。0.4 と 1.2 はわずかに外 → （1）でちょうど棄却された2つ。0.5〜1.1 は中 → どれも棄却されなかった。（1）の表と区間がぴったり対応している。</p>
+
+<p><b>（4）信頼水準を変える</b></p>
+<p class="why"><b>何が変わる？</b>　推定値と se は同じ。変わるのは臨界値だけ。90%なら有意水準10%の臨界値 1.661、99%なら1%の臨界値 2.627 を使う。</p>
 <div class="eq">90%：0.80 ± 1.661 × 0.20 = 0.80 ± 0.3322 → <b>[0.468, 1.132]</b><br>99%：0.80 ± 2.627 × 0.20 = 0.80 ± 0.5254 → <b>[0.275, 1.325]</b></div>
-<p>候補 0.45：<i>t</i> = 0.35/0.20 = 1.75。1.661 &lt; 1.75 ≤ 1.984 なので、<span class="str">10%では棄却、5%では棄却しない</span>。区間で言えば 0.45 は90%区間の外、95%区間の中。有意水準を小さくすると臨界値が大きくなり棄却される候補が減るので、90%区間 ⊂ 95%区間 ⊂ 99%区間（信頼水準が高いほど広い）。</p>
-<p><b>（5）</b>誤り①：真の傾きは決まった値で、「1.1 である確率」は考えない。<i>p</i>(1.1) ≈ 0.137 は「1.1 が真の傾きだと仮定して取り直したとき、推定値が 1.1 から se の1.5個分以上離れる確率」。誤り②：<i>p</i>(0.8) = 1 は推定値と候補が一致しただけ。0.5 や 1.1 なども棄却されておらず、0.8 だと特定はできない。</p>
+<p>候補 0.45：<i>t</i><sub>obs</sub> = (0.80 − 0.45) ÷ 0.20 = 1.75。</p>
+<div class="eq">10%：1.75 &gt; 1.661 → 棄却する（0.45 は90%区間の外）<br>5%：1.75 ≤ 1.984 → 棄却しない（0.45 は95%区間の中）</div>
+<p>有意水準を厳しくする（10% → 5% → 1%）ほど臨界値が大きくなり、棄却される候補が減って、残る候補（区間）が広がる。だから 90%区間 ⊂ 95%区間 ⊂ 99%区間 と入れ子になる。「より確信を持って言うには、より広い範囲を言うしかない」ということ。</p>
+
+<p><b>（5）書き直し</b></p>
+<p><b>誤り①</b>「真の傾きが 1.1 である確率は 13.7%」：真の傾きはどこかに決まっている1つの値で、データを取り直しても変わらない。確率で変わるのはデータ（と推定値）の方。<i>p</i>(1.1) ≈ 0.137 は「1.1 が真の傾きだと<b>仮定したら</b>、推定値が 1.1 から se の 1.5 個分以上離れる確率」で、仮定の正しさの確率ではない。</p>
+<p><b>誤り②</b>「<i>p</i> = 1 だから真の傾きは 0.8 と確かめられた」：<i>p</i> = 1 は推定値と候補がたまたま一致しただけ。0.5 も 1.1 も棄却されていないので、0.8 だけが残ったわけではない。</p>
 <p>書き直し：「候補1.1が真の傾きだと仮定すると、推定値が候補から標準誤差の1.5個分以上離れる確率は約13.7%で、5%では1.1を棄却しない。候補0.8も棄却されないが、95%信頼区間 [0.403, 1.197] のほかの候補も同様に棄却されないため、この標本から真の傾きを0.8と特定することはできない。」</p>
 </div></details>
 </div>
@@ -1364,21 +1411,43 @@ details.hint[open] summary{background:var(--panel);color:var(--ink);border-color
 <p>（4）変形すると −2.878 ≤ <i>T</i> ≤ 1.734 になる（上下が入れ替わるのに注意）。</p>
 </div></details>
 <details><summary>答えと解き方</summary><div class="ans">
-<p><b>（1）</b>se は正なので、割っても不等号の向きは変わらない。</p>
-<div class="eq"><span class="h"><i>β</i></span><sub>1</sub> − <i>c</i> se ≤ <i>β</i><sub>1</sub> ≤ <span class="h"><i>β</i></span><sub>1</sub> + <i>c</i> se<br>⇔ −<i>c</i> se ≤ <span class="h"><i>β</i></span><sub>1</sub> − <i>β</i><sub>1</sub> ≤ <i>c</i> se　⇔　−<i>c</i> ≤ (<span class="h"><i>β</i></span><sub>1</sub> − <i>β</i><sub>1</sub>)/se ≤ <i>c</i>　⇔　|<i>T</i>| ≤ <i>c</i></div>
-<p class="dim">真ん中の行：各辺から <span class="h"><i>β</i></span><sub>1</sub> を引くと −<i>c</i> se ≤ <i>β</i><sub>1</sub> − <span class="h"><i>β</i></span><sub>1</sub> ≤ <i>c</i> se。全体に −1 を掛けると向きが逆になり、両端が入れ替わって同じ形に戻る。</p>
-<div class="eq">被覆率 = Pr(−<i>c</i> ≤ <i>T</i> ≤ <i>c</i>) = <i>F</i><sub>18</sub>(<i>c</i>) − <i>F</i><sub>18</sub>(−<i>c</i>) = <i>F</i><sub>18</sub>(<i>c</i>) − {1 − <i>F</i><sub>18</sub>(<i>c</i>)} = <b>2<i>F</i><sub>18</sub>(<i>c</i>) − 1</b></div>
-<p>正規回帰モデルなら、<i>β</i><sub>1</sub>、<i>σ</i>、<i>X</i> の値がどうであっても <i>T</i> は自由度18の <i>t</i> 分布に従う。被覆率は <i>T</i> の分布と <i>c</i> だけで決まるので、それらによらない。だから、未知の <i>β</i><sub>1</sub> や <i>σ</i> を知らなくても、データを見る前に「成功率95%の作り方」を決められる。</p>
-<p><b>（2）</b></p>
-<div class="eq"><i>c</i> = 1.734：2 × 0.949994 − 1 ≈ <b>0.90</b>　　<i>c</i> = 2.101：2 × 0.975004 − 1 ≈ <b>0.95</b>　　<i>c</i> = 2.878：2 × 0.994995 − 1 ≈ <b>0.99</b></div>
-<p><b>（3）</b>被覆率 = 2<i>F</i><sub>3</sub>(1.960) − 1 ≈ 2 × 0.927574 − 1 ≈ <b>0.8551</b>（約85.5%）。自由度3の <i>t</i> 分布は裾が厚く、|<i>T</i>| &gt; 1.960 となる確率が約14.5%もある。標準正規分布の臨界値を使うと、<i>s<sub>U</sub></i> のぶれによる不確実さが区間の幅に反映されない。95%にするには <i>c</i> = <i>t</i><sub>0.975,3</sub> ≈ <b>3.182</b>（問1(5) で使った値）。検定に言い換えると、1.960 で判断すると正しい <i>H</i><sub>0</sub> を約14.5%で棄却してしまう。</p>
-<p><b>（4）</b>（1）と同じ変形で</p>
-<div class="eq"><span class="h"><i>β</i></span><sub>1</sub> − 1.734 se ≤ <i>β</i><sub>1</sub> ≤ <span class="h"><i>β</i></span><sub>1</sub> + 2.878 se　⇔　−2.878 ≤ <i>T</i> ≤ 1.734<br>被覆率 = <i>F</i><sub>18</sub>(1.734) − <i>F</i><sub>18</sub>(−2.878) ≈ 0.949994 − (1 − 0.994995) ≈ <b>0.945</b></div>
-<p>幅は se の 1.734 + 2.878 = <b>4.612個分</b>。（2）で約95%だった左右対称の規則は 2 × 2.101 = 4.202個分。非対称な規則の方が<span class="str">広いのに被覆率は低い</span>。<i>t</i> 分布は0の近くほど密度が高く左右対称なので、推定値を真ん中に置くのがいちばん狭い区間で同じ被覆率を得られる。</p>
-<p><b>（5）</b></p>
-<p>（a）<b>誤り。</b>標本 <span class="nogl"><i>d</i></span> を観測した時点で区間 [0.42, 1.18] は確定し、真の傾きも決まった値なので、含むか含まないかはもう確率で変わる話ではない。95%は観測前の標本 <span class="nogl"><i>D</i></span> について、規則が真の傾きを含む確率。正しくは「この区間は、被覆率95%の規則で作った区間である」。</p>
-<p>（b）<b>正しい。</b>被覆率95%の意味そのもの。有限回ならちょうど95%とは限らず、その付近になる。</p>
-<p>（c）<b>正しい。</b>95%信頼区間は、5%の両側検定で棄却されない候補を全部集めた範囲。両端の候補では <i>p</i> = 0.05 で、<i>p</i> ≥ 0.05 なので棄却しない。</p>
+<p class="why"><b>この問題の全体像</b>　信頼区間を「データを見る前に決めておく<b>作り方（規則）</b>」として見る問題。係数 <i>c</i> を決めると作り方が1つ決まり、その作り方で作った区間が真の傾きを含む確率（被覆率）が計算できる（1）（2）。<i>c</i> の選び方を間違えるとどうなるか（3）、真ん中からずらすとどうなるか（4）、そしてできあがった1本の区間をどう言葉にするか（5）。</p>
+
+<p><b>（1）区間が真の傾きを含む ⟺ |<i>T</i>| ≤ <i>c</i></b></p>
+<p class="why"><b>なぜこの変形をする？</b>　「区間が <i>β</i><sub>1</sub> を含むか」は区間の両端（データで変わる）と <i>β</i><sub>1</sub> の位置関係なので、そのままでは確率を計算できない。分布が分かっているのは <i>T</i> = (<span class="h"><i>β</i></span><sub>1</sub> − <i>β</i><sub>1</sub>)/se だけ（自由度18の <i>t</i> 分布）。そこで、条件を <i>T</i> の言葉に言い換える。</p>
+<div class="eq"><span class="h"><i>β</i></span><sub>1</sub> − <i>c</i>·se ≤ <i>β</i><sub>1</sub> ≤ <span class="h"><i>β</i></span><sub>1</sub> + <i>c</i>·se</div>
+<p>① 各辺から <span class="h"><i>β</i></span><sub>1</sub> を引く：</p>
+<div class="eq">−<i>c</i>·se ≤ <i>β</i><sub>1</sub> − <span class="h"><i>β</i></span><sub>1</sub> ≤ <i>c</i>·se</div>
+<p>② 各辺に −1 を掛ける。不等号の向きが逆になり、左右を入れ替えると同じ形に戻る：</p>
+<div class="eq">−<i>c</i>·se ≤ <span class="h"><i>β</i></span><sub>1</sub> − <i>β</i><sub>1</sub> ≤ <i>c</i>·se</div>
+<p>③ 各辺を se で割る（se は正なので向きは変わらない）：</p>
+<div class="eq">−<i>c</i> ≤ (<span class="h"><i>β</i></span><sub>1</sub> − <i>β</i><sub>1</sub>)/se ≤ <i>c</i>　つまり　−<i>c</i> ≤ <i>T</i> ≤ <i>c</i>　⟺　|<i>T</i>| ≤ <i>c</i></div>
+<p>だから被覆率は</p>
+<div class="eq">Pr(−<i>c</i> ≤ <i>T</i> ≤ <i>c</i>) = <i>F</i><sub>18</sub>(<i>c</i>) − <i>F</i><sub>18</sub>(−<i>c</i>)<br>= <i>F</i><sub>18</sub>(<i>c</i>) − {1 − <i>F</i><sub>18</sub>(<i>c</i>)}（左右対称：−<i>c</i> より左の面積 ＝ <i>c</i> より右の面積）<br>= <b>2<i>F</i><sub>18</sub>(<i>c</i>) − 1</b></div>
+<p class="why"><b>なぜ <i>β</i><sub>1</sub>・<i>σ</i>・<i>X</i> によらない？</b>　最後の式に出てくるのは <i>c</i> と <i>F</i><sub>18</sub> だけ。<i>T</i> は「推定値のずれを、そのぶれの見積もりで割った量」で、真の傾きが何でも、誤差が大きくても小さくても、<i>X</i> の並びがどうでも、正規回帰モデルなら必ず自由度18の <i>t</i> 分布になる（誤差が大きければ分子も分母も一緒に大きくなって打ち消し合う）。だから、真の値を知らないまま「成功率○%の作り方」をデータを見る前に決められる。</p>
+
+<p><b>（2）三つの <i>c</i> の被覆率</b></p>
+<div class="eq"><i>c</i> = 1.734：2 × 0.949994 − 1 = 0.899988 ≈ <b>0.90</b><br><i>c</i> = 2.101：2 × 0.975004 − 1 = 0.950008 ≈ <b>0.95</b><br><i>c</i> = 2.878：2 × 0.994995 − 1 = 0.98999 ≈ <b>0.99</b></div>
+<p><i>c</i> を大きくする（区間を広くする）ほど、真の値を取りこぼしにくくなる。この3つの値は表の <i>t</i><sub>0.95,18</sub>, <i>t</i><sub>0.975,18</sub>, <i>t</i><sub>0.995,18</sub> そのもの。</p>
+
+<p><b>（3）自由度3なのに 1.960 を使うと</b></p>
+<p>（1）と同じ変形で、被覆率 = 2<i>F</i><sub>3</sub>(1.960) − 1。自由度は 5 − 2 = 3 なので <i>F</i><sub>3</sub> を使う。</p>
+<div class="eq">2 × 0.927574 − 1 = 0.855148 ≈ <b>0.855</b>（約85.5%）</div>
+<p class="why"><b>なぜ95%に届かない？</b>　1.960 は「<i>σ</i> が分かっていて <i>T</i> が正規分布になるとき」の境目。実際は <i>σ</i> を <i>s<sub>U</sub></i> で見積もっていて、データ5個では <i>s<sub>U</sub></i> がたまたま小さく出ることもよくある。そのとき se が小さすぎて区間が狭くなり、真の値を外す。これが自由度3の <i>t</i> 分布の「裾の厚さ」で、|<i>T</i>| &gt; 1.960 となる確率が 1 − 0.855 = 約14.5% もある。</p>
+<p>95%にするには、<i>F</i><sub>3</sub>(<i>c</i>) = 0.975 となる <i>c</i>、つまり <i>t</i><sub>0.975,3</sub> ≈ <b>3.182</b> を使う（問1(5)で使った値）。</p>
+
+<p><b>（4）左右非対称な規則</b></p>
+<p>（1）の変形をそのままたどる。下端に 1.734、上端に 2.878 を使うと：</p>
+<div class="eq"><span class="h"><i>β</i></span><sub>1</sub> − 1.734·se ≤ <i>β</i><sub>1</sub> ≤ <span class="h"><i>β</i></span><sub>1</sub> + 2.878·se<br>⟺ −2.878 ≤ <i>T</i> ≤ 1.734</div>
+<p class="dim">−1 を掛けたとき両端が入れ替わるので、<i>T</i> の範囲では 2.878 が下、1.734 が上に来る。</p>
+<div class="eq">被覆率 = <i>F</i><sub>18</sub>(1.734) − <i>F</i><sub>18</sub>(−2.878) = 0.949994 − (1 − 0.994995) = 0.949994 − 0.005005 ≈ <b>0.945</b></div>
+<p>区間の幅：1.734 + 2.878 = <b>4.612</b> 個分の se。左右対称で約95%の規則（<i>c</i> = 2.101）は 2 × 2.101 = <b>4.202</b> 個分。</p>
+<p>非対称な方が<span class="str">広いのに、被覆率は低い</span>。<i>t</i> 分布は 0 の近くほど起こりやすい（山が高い）ので、区間を推定値の真ん中に置いて左右同じだけ伸ばすのが、いちばん狭い幅で同じ確率を確保できるやり方になる。</p>
+
+<p><b>（5）できあがった区間 [0.42, 1.18] の読み方</b></p>
+<p>（a）<b>誤り</b>　データ <span class="nogl"><i>d</i></span> を見た時点で、区間は [0.42, 1.18] という1本に決まる。真の傾きも決まった1つの値。だから「含む」か「含まない」かはもう決まっていて（私たちが知らないだけ）、確率 95% で変わるものではない。95% は、観測前のまだ決まっていない標本 <span class="nogl"><i>D</i></span> について「この作り方が当たる確率」。正しくは「この区間は、成功率95%の作り方で作った区間である」。</p>
+<p>（b）<b>正しい</b>　「標本を取り直して同じ作り方で区間を作り続けると、約95%が真の値を含む」は被覆率95%の定義そのもの。回数が有限ならちょうど95%とは限らないが、その付近になる。</p>
+<p>（c）<b>正しい</b>　95%信頼区間は、5%の両側検定で棄却されない候補を全部集めたもの（問2(3)で確かめた）。両端 0.42 と 1.18 ではちょうど <i>p</i> = 0.05 で、「<i>p</i> &lt; 0.05 なら棄却」なので棄却しない。</p>
 </div></details>
 </div>
 
@@ -1403,21 +1472,36 @@ details.hint[open] summary{background:var(--panel);color:var(--ink);border-color
 <p>（4）幅 = 2 × <i>c</i> × se のうち、se 以外で計画によって違うものは？</p>
 </div></details>
 <details><summary>答えと解き方</summary><div class="ans">
-<p><b>（1）</b></p>
-<div class="eq">se = 2.0/(√100 × √1.0) = 2.0/10 = <b>0.20</b>　　幅 = 2 × 1.984 × 0.20 ≈ <b>0.794</b>（自由度98、<i>c</i> ≈ 1.984）</div>
-<p><b>（2）</b></p>
+<p class="why"><b>この問題の全体像</b>　信頼区間の幅 = 2 × <i>c</i> × se(<span class="h"><i>β</i></span><sub>1</sub>) を、計画の段階で見積もる。se を小さくする方法が3つ（人数を増やす・<i>X</i> を広げる・測定を改善する）あり、どれも se を半分にできるが、幅は完全には同じにならない（臨界値 <i>c</i> の違い）、という問題です。</p>
+
+<p><b>まず式の形を整える</b></p>
+<p class="why"><b>なぜ <i>S<sub>XX</sub></i> を <i>n</i> × (<i>S<sub>XX</sub></i>/<i>n</i>) に分ける？</b>　問題で与えられているのは <i>S<sub>XX</sub></i> そのものではなく <i>S<sub>XX</sub></i>/<i>n</i>（<i>X</i> の平均からのずれの二乗の<b>平均</b>＝<i>X</i> の散らばり具合）。<i>S<sub>XX</sub></i> はずれの二乗の<b>合計</b>なので、人数 <i>n</i> を掛ければ戻る：<i>S<sub>XX</sub></i> = <i>n</i> × (<i>S<sub>XX</sub></i>/<i>n</i>)。こう分けると「人数の効果」と「散らばり具合の効果」を別々に見られる。</p>
+<div class="eq">se(<span class="h"><i>β</i></span><sub>1</sub>) = <span class="fr"><span><i>s<sub>U</sub></i></span><span>√<i>S<sub>XX</sub></i></span></span> = <span class="fr"><span><i>s<sub>U</sub></i></span><span>√<i>n</i> × √(<i>S<sub>XX</sub></i>/<i>n</i>)</span></span>　　幅 = 2 × <i>c</i> × se</div>
+
+<p><b>（1）予備調査と同じ計画</b></p>
+<div class="eq">se = 2.0 ÷ (√100 × √1.0) = 2.0 ÷ (10 × 1) = <b>0.20</b><br>自由度 100 − 2 = 98、<i>c</i> = <i>t</i><sub>0.975,98</sub> ≈ 1.984<br>幅 = 2 × 1.984 × 0.20 = 0.7936 ≈ <b>0.794</b></div>
+<p>意味：この計画だと、傾きの95%信頼区間は「推定値 ± 約0.4」くらいの幅になる見込み。</p>
+
+<p><b>（2）三つの計画</b></p>
 <div class="scroll"><table>
-<thead><tr><th>計画</th><th class="r"><i>n</i></th><th class="r"><i>S<sub>XX</sub></i>/<i>n</i></th><th class="r"><i>s<sub>U</sub></i></th><th>自由度・<i>c</i></th><th>se と幅</th></tr></thead>
+<thead><tr><th>計画</th><th>何が変わる</th><th>se の計算</th><th>自由度・<i>c</i></th><th>幅</th></tr></thead>
 <tbody>
-<tr><td>予備と同じ</td><td class="r">100</td><td class="r">1.0</td><td class="r">2.0</td><td>98・1.984</td><td>2.0/(10 × 1) = 0.20、0.794</td></tr>
-<tr><td>A</td><td class="r">400</td><td class="r">1.0</td><td class="r">2.0</td><td>398・1.966</td><td>2.0/(20 × 1) = <b>0.10</b>、<b>0.393</b></td></tr>
-<tr><td>B</td><td class="r">100</td><td class="r">4.0</td><td class="r">2.0</td><td>98・1.984</td><td>2.0/(10 × 2) = <b>0.10</b>、<b>0.397</b></td></tr>
-<tr><td>C</td><td class="r">100</td><td class="r">1.0</td><td class="r">1.0</td><td>98・1.984</td><td>1.0/(10 × 1) = <b>0.10</b>、<b>0.397</b></td></tr>
+<tr><td>A　<i>n</i> = 400</td><td>分母の √<i>n</i>：10 → 20</td><td>2.0 ÷ (20 × 1) = <b>0.10</b></td><td>398・1.966</td><td>2 × 1.966 × 0.10 = <b>0.393</b></td></tr>
+<tr><td>B　ずれ2倍</td><td>分母の √(<i>S<sub>XX</sub></i>/<i>n</i>)：1 → 2</td><td>2.0 ÷ (10 × 2) = <b>0.10</b></td><td>98・1.984</td><td>2 × 1.984 × 0.10 = <b>0.397</b></td></tr>
+<tr><td>C　<i>s<sub>U</sub></i> = 1.0</td><td>分子の <i>s<sub>U</sub></i>：2.0 → 1.0</td><td>1.0 ÷ (10 × 1) = <b>0.10</b></td><td>98・1.984</td><td><b>0.397</b></td></tr>
 </tbody></table></div>
-<p>A は √<i>n</i> を2倍（√400 = 20）、B は √(<i>S<sub>XX</sub></i>/<i>n</i>) を2倍（√4 = 2）、C は <i>s<sub>U</sub></i> を半分。どれも se は 0.20 → 0.10 に半減。</p>
-<p><b>（3）</b><i>S<sub>XX</sub></i>/<i>n</i> = (1/<i>n</i>)Σ(<i>X<sub>i</sub></i> − <i>X̄</i>)² は、ずれの二乗の平均。各ずれを2倍にすると二乗は 2² = 4倍になるので、<i>S<sub>XX</sub></i>/<i>n</i> は 1.0 → <b>4.0（4倍）</b>、その平方根は2倍。</p>
-<p><b>（4）</b>幅は 2<i>c</i> × se で、臨界値 <i>c</i> = <i>t</i><sub>0.975,<i>n</i>−2</sub> も観測数で変わるから。A は自由度398で <i>c</i> ≈ 1.966、B と C は自由度98のままで 1.984。観測が多いほど <i>s<sub>U</sub></i> による <i>σ</i> の見積もりが安定し、<i>t</i> 分布の裾が軽くなって臨界値が小さくなる。ただ自由度98でも 1.960 に近いので、差は 0.393 と 0.397 程度とわずか。</p>
-<p><b>（5）（参考）</b>計画 B：広げた補習時間の範囲でも「同じ傾きの直線」と「同じ誤差の標準偏差 <i>σ</i>」というモデルの仮定が成り立つ必要がある。長時間で伸びが鈍るなら直線でなくなり、極端な時間でばらつきが増えれば <i>s<sub>U</sub></i> も 2.0 のままとは限らない。そもそもその時間を実際に割り当てられる必要もある。計画 C：<i>σ</i> は測定誤差だけでなく、補習時間以外の要因による生徒間の得点差も含む。測定誤差が散らばりの大部分を占めていなければ、測定を改善しても <i>σ</i> は半分にならない。</p>
+<p>3つとも、se を半分にする別々の方法。A は「人を4倍集める」（√4 = 2 で割られる）、B は「<i>X</i> の差をはっきりつける」、C は「点の上下の散らばりを減らす」。</p>
+
+<p><b>（3）ずれを2倍にすると <i>S<sub>XX</sub></i>/<i>n</i> は何倍？</b></p>
+<p><i>S<sub>XX</sub></i>/<i>n</i> = (1/<i>n</i>)Σ(<i>X<sub>i</sub></i> − <i>X̄</i>)² は「ずれの二乗」の平均。各ずれを2倍にすると、二乗は 2² = 4 倍になる（例：ずれ 1 → 2 なら二乗 1 → 4）。全員4倍なので平均も <b>4倍</b>（1.0 → 4.0）。式に入るのはその平方根なので、√4 = 2 倍。だから se が半分になる。</p>
+
+<p><b>（4）se が同じなのに幅が少し違う理由</b></p>
+<p>幅 = 2 × <i>c</i> × se のうち、se は3つとも 0.10 で同じ。違うのは臨界値 <i>c</i> = <i>t</i><sub>0.975,<i>n</i>−2</sub>。A だけ人数が増えて自由度が 398 になり、<i>c</i> が 1.984 → 1.966 と少し小さくなる。</p>
+<p class="why"><b>なぜ自由度が大きいと <i>c</i> が小さい？</b>　データが多いほど <i>s<sub>U</sub></i> による <i>σ</i> の見積もりが安定し、「<i>s<sub>U</sub></i> がたまたま小さく出て区間が狭くなりすぎる」心配が減る。その分 <i>t</i> 分布の裾が薄くなり、境目を 1.960（<i>σ</i> が分かっているときの値）に近づけてよくなる。ただ自由度98でもすでに 1.960 に近いので、差は 0.393 と 0.397 くらいとわずか。</p>
+
+<p><b>（5）（参考）B・C が見積もりどおりにいくための条件</b></p>
+<p>計画 B：補習時間をこれまでより長い・短い範囲まで広げても、「同じ傾きの直線」「点の上下の散らばり <i>σ</i> も同じ」というモデルの仮定が成り立っている必要がある。長時間では伸びが鈍る（直線でなくなる）なら、推定した傾きは予備調査の範囲の傾きと意味が変わる。極端な時間で散らばりが大きくなるなら <i>s<sub>U</sub></i> = 2.0 のままとは限らない。そもそもその時間を実際に生徒に割り当てられる必要もある。</p>
+<p>計画 C：<i>σ</i> は測定の誤差だけでなく、「補習時間以外の理由で生まれる生徒どうしの得点差」もすべて含んだ散らばり。測定を改善して減るのは前者だけなので、後者が大部分なら <i>σ</i> は半分にならない。</p>
 </div></details>
 </div>
 
@@ -1451,27 +1535,38 @@ details.hint[open] summary{background:var(--panel);color:var(--ink);border-color
 <p>（3）46 = <i>β</i><sub>0</sub> + 4 × 6 のように数字を入れるだけ。</p>
 </div></details>
 <details><summary>答えと解き方</summary><div class="ans">
-<p><b>（1）</b></p>
-<div class="eq"><i>μ</i><sub><i>X</i>0</sub> = (4 + 6 + 8)/3 = <b>6</b>　<i>μ</i><sub><i>X</i>1</sub> = (2 + 4 + 6)/3 = <b>4</b>　<i>μ</i><sub><i>Y</i>0</sub> = (40 + 46 + 52)/3 = <b>46</b>　<i>μ</i><sub><i>Y</i>1</sub> = (72 + 82 + 92)/3 = <b>82</b></div>
-<p><b>（2）</b>差 = {<i>m</i>(<i>x</i>, <i>d</i>) − <i>μ<sub>Yd</sub></i>} − <i>b</i>(<i>x</i> − <i>μ<sub>Xd</sub></i>)。</p>
+<p class="why"><b>この問題の全体像</b>　重回帰 <i>L</i>(<i>x</i>, <i>d</i>) = <i>β</i><sub>0</sub> + <i>β</i><sub>1</sub><i>x</i> + <i>β</i><sub>2</sub><i>d</i> は「傾きが共通の2本の平行線」（<i>d</i> = 0 なら切片 <i>β</i><sub>0</sub>、<i>d</i> = 1 なら切片 <i>β</i><sub>0</sub> + <i>β</i><sub>2</sub>）。この2本を、講義の順番どおりに決める：<br>① 傾き <i>b</i> を仮に決める → ② その傾きで、各群の直線を「その群の平均の点」を通る位置に置く → ③ 傾きを変えて誤差を比べ、いちばん小さい傾きを選ぶ（＝<i>β</i><sub>1</sub>） → ④ 切片を決める。<br>（1）が②の準備、（2）が③、（3）が④です。</p>
+
+<p><b>（1）群ごとの平均</b></p>
+<p class="why"><b>なぜ平均が要る？</b>　②で「各群の直線は、その群の平均の点 (<i>μ<sub>Xd</sub></i>, <i>μ<sub>Yd</sub></i>) を通す」から。直線を上下に動かして誤差をいちばん小さくすると、必ず平均の点を通る位置になる（上に外れた分と下に外れた分がちょうど打ち消し合う位置）。</p>
+<p>各群で、補習時間の3つの値はどれも確率 1/3 なので、ふつうの平均でいい。得点は条件付き期待値 <i>m</i> の3つの値を平均する（問題文の「<i>μ<sub>Yd</sub></i> = E[<i>m</i>(<i>X</i>, <i>d</i>) | <i>D</i> = <i>d</i>] を用いてよい」はこのこと。<i>U</i> は平均すると 0 なので、得点の平均は <i>m</i> の平均と同じ）。</p>
+<div class="eq"><i>μ</i><sub><i>X</i>0</sub> = (4 + 6 + 8) ÷ 3 = <b>6</b>　　<i>μ</i><sub><i>Y</i>0</sub> = (40 + 46 + 52) ÷ 3 = <b>46</b><br><i>μ</i><sub><i>X</i>1</sub> = (2 + 4 + 6) ÷ 3 = <b>4</b>　　<i>μ</i><sub><i>Y</i>1</sub> = (72 + 82 + 92) ÷ 3 = <b>82</b></div>
+<p>群0の平均の点は (6, 46)、群1は (4, 82)。群1は「補習時間が短いのに得点が高い」群。</p>
+
+<p><b>（2）傾きを 3, 4, 5 にして比べる</b></p>
+<p class="why"><b>何を計算している？</b>　傾きを <i>b</i> に固定し、各群の直線を平均の点に通すと、群 <i>d</i> の直線は「点 (<i>μ<sub>Xd</sub></i>, <i>μ<sub>Yd</sub></i>) から傾き <i>b</i> で伸びる線」なので、高さは <i>μ<sub>Yd</sub></i> + <i>b</i>(<i>x</i> − <i>μ<sub>Xd</sub></i>)。問題の「差」は、各点の本当の平均 <i>m</i>(<i>x</i>, <i>d</i>) が、この線から上下にどれだけ外れているか。差の二乗の平均が小さい傾きほど、2本の平行線がデータに合っている。</p>
+<p class="why"><b>計算を楽にする書き換え</b>　差 = <i>m</i> − <i>μ<sub>Yd</sub></i> − <i>b</i>(<i>x</i> − <i>μ<sub>Xd</sub></i>) = {<i>m</i> − <i>μ<sub>Yd</sub></i>} − <i>b</i> × {<i>x</i> − <i>μ<sub>Xd</sub></i>}。つまり「得点の、群の平均からのずれ」から「<i>b</i> × 時間の、群の平均からのずれ」を引いたもの。先に2つのずれを表にすれば、あとは <i>b</i> を掛けて引くだけ。</p>
 <div class="scroll"><table>
 <thead><tr><th>(<i>x</i>, <i>d</i>)</th><th class="r">(4, 0)</th><th class="r">(6, 0)</th><th class="r">(8, 0)</th><th class="r">(2, 1)</th><th class="r">(4, 1)</th><th class="r">(6, 1)</th></tr></thead>
 <tbody>
-<tr><td><i>x</i> − <i>μ<sub>Xd</sub></i></td><td class="r">−2</td><td class="r">0</td><td class="r">2</td><td class="r">−2</td><td class="r">0</td><td class="r">2</td></tr>
-<tr><td><i>m</i> − <i>μ<sub>Yd</sub></i></td><td class="r">−6</td><td class="r">0</td><td class="r">6</td><td class="r">−10</td><td class="r">0</td><td class="r">10</td></tr>
-<tr><td>差（<i>b</i> = 3）</td><td class="r">0</td><td class="r">0</td><td class="r">0</td><td class="r">−4</td><td class="r">0</td><td class="r">4</td></tr>
-<tr><td>差（<i>b</i> = 4）</td><td class="r">2</td><td class="r">0</td><td class="r">−2</td><td class="r">−2</td><td class="r">0</td><td class="r">2</td></tr>
-<tr><td>差（<i>b</i> = 5）</td><td class="r">4</td><td class="r">0</td><td class="r">−4</td><td class="r">0</td><td class="r">0</td><td class="r">0</td></tr>
+<tr><td>時間のずれ <i>x</i> − <i>μ<sub>Xd</sub></i></td><td class="r">4−6 = −2</td><td class="r">0</td><td class="r">2</td><td class="r">2−4 = −2</td><td class="r">0</td><td class="r">2</td></tr>
+<tr><td>得点のずれ <i>m</i> − <i>μ<sub>Yd</sub></i></td><td class="r">40−46 = −6</td><td class="r">0</td><td class="r">6</td><td class="r">72−82 = −10</td><td class="r">0</td><td class="r">10</td></tr>
+<tr><td>差（<i>b</i> = 3）</td><td class="r">−6−3×(−2) = 0</td><td class="r">0</td><td class="r">0</td><td class="r">−10−3×(−2) = −4</td><td class="r">0</td><td class="r">4</td></tr>
+<tr><td>差（<i>b</i> = 4）</td><td class="r">−6−4×(−2) = 2</td><td class="r">0</td><td class="r">−2</td><td class="r">−10−4×(−2) = −2</td><td class="r">0</td><td class="r">2</td></tr>
+<tr><td>差（<i>b</i> = 5）</td><td class="r">−6−5×(−2) = 4</td><td class="r">0</td><td class="r">−4</td><td class="r">−10−5×(−2) = 0</td><td class="r">0</td><td class="r">0</td></tr>
 </tbody></table></div>
-<p class="dim">例：(4, 0) で <i>b</i> = 4 なら −6 − 4 × (−2) = 2。</p>
-<p>各点の確率は 1/6 なので、差の二乗の期待値は</p>
-<div class="eq"><i>b</i> = 3：(16 + 16)/6 = 16/3　　<i>b</i> = 4：(4 + 4 + 4 + 4)/6 = 8/3　　<i>b</i> = 5：(16 + 16)/6 = 16/3</div>
-<p><b><i>b</i> = 4</b> が最も小さい。群0だけなら傾き3（46からのずれが 2 時間で 6 点）、群1だけなら傾き5がぴったりだが、共通の傾きは両方の誤差の合計が最小になる間の値 4 になる。</p>
-<aside class="col"><svg class="ic"><use href="#i-bulb"/></svg><div><b class="ct">簡単に言うと</b><p>「群の平均を引いてから傾きを測る」をそのまま数字でやった問題です。<i>x</i> − <i>μ<sub>Xd</sub></i> と <i>m</i> − <i>μ<sub>Yd</sub></i> の行は、両群とも原点を中心に並び直した点で、そこに一本の直線を当てています。</p></div></aside>
-<p><b>（3）</b>傾き <i>β</i><sub>1</sub> = 4 で、</p>
-<div class="eq">群0：46 = <i>β</i><sub>0</sub> + 4 × 6 → <i>β</i><sub>0</sub> = <b>22</b><br>群1：82 = (<i>β</i><sub>0</sub> + <i>β</i><sub>2</sub>) + 4 × 4 → <i>β</i><sub>0</sub> + <i>β</i><sub>2</sub> = <b>66</b><br><i>β</i><sub>2</sub> = 66 − 22 = <b>44</b>　　<i>L</i>(<i>x</i>, <i>d</i>) = 22 + 4<i>x</i> + 44<i>d</i></div>
+<p class="why"><b>なぜ各点の確率は 1/6？</b>　群は 1/2 ずつ、群の中の3つの時間は 1/3 ずつなので、1/2 × 1/3 = 1/6。「差の二乗の期待値」は、6つの差の二乗を足して6で割った値。</p>
+<div class="eq"><i>b</i> = 3：(0 + 0 + 0 + 16 + 0 + 16) ÷ 6 = 32/6 = 16/3 ≈ 5.33<br><i>b</i> = 4：(4 + 0 + 4 + 4 + 0 + 4) ÷ 6 = 16/6 = 8/3 ≈ 2.67<br><i>b</i> = 5：(16 + 0 + 16 + 0 + 0 + 0) ÷ 6 = 32/6 = 16/3 ≈ 5.33</div>
+<p><b><i>b</i> = 4</b> が最も小さいので <i>β</i><sub>1</sub> = 4。</p>
+<p class="why"><b>なぜ 4 になる？</b>　表の「ずれ」の行を見ると、群0は時間が 2 ずれると得点が 6 ずれる（群0だけなら傾き3がぴったり）、群1は 2 ずれると 10 ずれる（群1だけなら傾き5がぴったり）。共通の傾きは1つしか選べないので、群0に合わせると群1が外れ、群1に合わせると群0が外れる。両方の外れの合計がいちばん小さくなるのが、その間の 4。これが「<i>β</i><sub>1</sub> は各群の中での傾きを混ぜたもの」の正体。</p>
+<p class="why"><b>問題文の「<i>m</i> への二乗誤差を最小にする係数と、<i>Y</i> への二乗予測誤差を最小にする係数は同じ」とは？</b>　実際の得点は <i>Y</i> = <i>m</i> + <i>U</i>。直線からの外れは「<i>m</i> の外れ」＋「<i>U</i>」で、<i>U</i> の部分はどの直線を選んでも同じだけ残る（直線では予測できない個人差）。だから直線の良し悪しは <i>m</i> の外れだけで比べればよい。表に <i>m</i> しか無くても解けるのはこのため。</p>
+<p class="dim">参考：一般の <i>b</i> では差の二乗の期待値 = {(6 − 2<i>b</i>)² + (10 − 2<i>b</i>)²} ÷ 3 で、これが最小になるのは <i>b</i> = 4。</p>
+
+<p><b>（3）切片と群の係数、図</b></p>
+<p class="why"><b>何をする？</b>　傾きは 4 に決まった。あとは各群の直線を、その群の平均の点に通すように切片を決めるだけ。「点 (<i>μ<sub>Xd</sub></i>, <i>μ<sub>Yd</sub></i>) を通る」は「直線の式に <i>x</i> = <i>μ<sub>Xd</sub></i> を入れると <i>μ<sub>Yd</sub></i> になる」ということ。</p>
+<div class="eq">群0（切片 <i>β</i><sub>0</sub>）：46 = <i>β</i><sub>0</sub> + 4 × 6　→　<i>β</i><sub>0</sub> = 46 − 24 = <b>22</b><br>群1（切片 <i>β</i><sub>0</sub> + <i>β</i><sub>2</sub>）：82 = (<i>β</i><sub>0</sub> + <i>β</i><sub>2</sub>) + 4 × 4　→　<i>β</i><sub>0</sub> + <i>β</i><sub>2</sub> = 82 − 16 = <b>66</b><br><i>β</i><sub>2</sub> = 66 − 22 = <b>44</b>　　<i>L</i>(<i>x</i>, <i>d</i>) = 22 + 4<i>x</i> + 44<i>d</i></div>
 <figure class="fig"><svg viewBox="0 0 700 300" role="img" aria-label="傾き4の二本の平行線"><line x1="60" y1="250" x2="660" y2="250" stroke="var(--ink3)"/><line x1="60" y1="30" x2="60" y2="250" stroke="var(--ink3)"/><text x="60" y="270" text-anchor="middle" font-size="13" fill="var(--ink2)">0</text><text x="180" y="270" text-anchor="middle" font-size="13" fill="var(--ink2)">2</text><text x="300" y="270" text-anchor="middle" font-size="13" fill="var(--ink2)">4</text><text x="420" y="270" text-anchor="middle" font-size="13" fill="var(--ink2)">6</text><text x="540" y="270" text-anchor="middle" font-size="13" fill="var(--ink2)">8</text><text x="660" y="270" text-anchor="middle" font-size="13" fill="var(--ink2)">10</text><text x="50" y="254.0" text-anchor="end" font-size="13" fill="var(--ink2)">20</text><text x="50" y="199.0" text-anchor="end" font-size="13" fill="var(--ink2)">40</text><text x="50" y="144.0" text-anchor="end" font-size="13" fill="var(--ink2)">60</text><text x="50" y="89.0" text-anchor="end" font-size="13" fill="var(--ink2)">80</text><text x="50" y="34.0" text-anchor="end" font-size="13" fill="var(--ink2)">100</text><text x="360" y="292" text-anchor="middle" font-size="13" fill="var(--ink2)">補習時間 x（時間）</text><line x1="60" y1="244.5" x2="570.0" y2="151.0" stroke="var(--ink3)" stroke-width="2"/><line x1="60" y1="123.5" x2="570.0" y2="30.0" stroke="var(--ink)" stroke-width="2"/><circle cx="300" cy="195.0" r="5" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.5"/><text x="308" y="187.0" font-size="12" fill="var(--ink2)">40</text><circle cx="420" cy="178.5" r="5" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.5"/><text x="428" y="170.5" font-size="12" fill="var(--ink2)">46</text><circle cx="540" cy="162.0" r="5" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.5"/><text x="548" y="154.0" font-size="12" fill="var(--ink2)">52</text><circle cx="180" cy="107.0" r="5" fill="var(--ink)" stroke="var(--ink)" stroke-width="1.5"/><text x="188" y="99.0" font-size="12" fill="var(--ink2)">72</text><circle cx="300" cy="79.5" r="5" fill="var(--ink)" stroke="var(--ink)" stroke-width="1.5"/><text x="308" y="71.5" font-size="12" fill="var(--ink2)">82</text><circle cx="420" cy="52.0" r="5" fill="var(--ink)" stroke="var(--ink)" stroke-width="1.5"/><text x="428" y="44.0" font-size="12" fill="var(--ink2)">92</text><rect x="413" y="171.5" width="14" height="14" transform="rotate(45 420 178.5)" fill="var(--panel2)" stroke="var(--ink)" stroke-width="1.5"/><rect x="293" y="72.5" width="14" height="14" transform="rotate(45 300 79.5)" fill="var(--panel2)" stroke="var(--ink)" stroke-width="1.5"/><text x="432" y="196.5" font-size="13" fill="var(--ink)">(6, 46)</text><text x="230" y="69.5" font-size="13" fill="var(--ink)">(4, 82)</text><text x="72.0" y="219.8" font-size="13" fill="var(--ink)">β₀ = 22</text><text x="72.0" y="145.5" font-size="13" fill="var(--ink)">β₀ + β₂ = 66</text><text x="576.0" y="155.0" font-size="13" fill="var(--ink2)">群0：y = 22 + 4x</text><text x="354.0" y="27.2" font-size="13" fill="var(--ink2)">群1：y = 66 + 4x</text></svg><figcaption>薄い線が群0（y = 22 + 4x）、濃い線が群1（y = 66 + 4x）。ひし形は各群の平均の点 (6, 46) と (4, 82)。二本の切片の差 66 − 22 = 44 が <i>β</i><sub>2</sub>。</figcaption></figure>
-<p class="dim">確かめ：<i>β</i><sub>2</sub> = (<i>μ</i><sub><i>Y</i>1</sub> − <i>μ</i><sub><i>Y</i>0</sub>) − <i>β</i><sub>1</sub>(<i>μ</i><sub><i>X</i>1</sub> − <i>μ</i><sub><i>X</i>0</sub>) = 36 − 4 × (−2) = 44。平均点の差36より大きいのは、群1の方が平均補習時間が短いから。</p>
+<p class="why"><b><i>β</i><sub>2</sub> = 44 の意味</b>　同じ補習時間で比べたときの、群1と群0の予測得点の差＝2本の平行線の縦の間隔。平均点の差 82 − 46 = 36 より大きいのは、群1の方が平均補習時間が2時間短いから。時間をそろえて（群1の時間を群0並みに2時間増やして）比べ直すと、差は 4 × 2 = 8 点広がって 36 + 8 = 44。式で書くと <i>β</i><sub>2</sub> = (<i>μ</i><sub><i>Y</i>1</sub> − <i>μ</i><sub><i>Y</i>0</sub>) − <i>β</i><sub>1</sub>(<i>μ</i><sub><i>X</i>1</sub> − <i>μ</i><sub><i>X</i>0</sub>) = 36 − 4 × (−2) = 44。<a class="jump" href="#fv-beta2">β₂ を分解する図を見る →</a></p>
 </div></details>
 </div>
 
@@ -1496,20 +1591,59 @@ details.hint[open] summary{background:var(--panel);color:var(--ink);border-color
 <p>（4）全員 <i>X</i> = <i>P<sub>X</sub></i>(<i>Z</i>) なら <i>X̃</i> はいくつ？ <i>β</i><sub>1</sub> の式の分母は？</p>
 </div></details>
 <details><summary>答えと解き方</summary><div class="ans">
-<p><b>（1）</b></p>
-<div class="eq"><i>P<sub>X</sub></i>(60) = 10 − 0.05 × 60 = <b>7</b>　<i>P<sub>Y</sub></i>(60) = 20 + 0.6 × 60 = <b>56</b>　<i>x̃</i> = 8 − 7 = <b>1</b>　<i>ỹ</i> = 60 − 56 = <b>4</b></div>
-<p><i>P<sub>X</sub></i>(60), <i>P<sub>Y</sub></i>(60) は事前得点だけから予想した補習時間と得点。S はその予想より補習時間が1時間長く、得点が4点高い。このずれが <i>x̃</i>, <i>ỹ</i>。</p>
-<p><b>（2）</b></p>
-<div class="eq"><i>β</i><sub>1</sub> = E[<i>X̃Ỹ</i>]/E[<i>X̃</i>²] = 10/4 = <b>2.5</b></div>
-<p><i>L</i>(<i>x</i>, <i>z</i>) = <i>P<sub>Y</sub></i>(<i>z</i>) + <i>β</i><sub>1</sub>{<i>x</i> − <i>P<sub>X</sub></i>(<i>z</i>)} = <i>β</i><sub>1</sub><i>x</i> + {<i>P<sub>Y</sub></i>(<i>z</i>) − <i>β</i><sub>1</sub><i>P<sub>X</sub></i>(<i>z</i>)} なので、<i>β</i><sub>0</sub> + <i>β</i><sub>2</sub><i>z</i> = <i>P<sub>Y</sub></i>(<i>z</i>) − <i>β</i><sub>1</sub><i>P<sub>X</sub></i>(<i>z</i>)。</p>
-<div class="eq">(20 + 0.6<i>z</i>) − 2.5(10 − 0.05<i>z</i>) = (20 − 25) + (0.6 + 0.125)<i>z</i> = −5 + 0.725<i>z</i><br><i>β</i><sub>0</sub> = <b>−5</b>、<i>β</i><sub>2</sub> = <b>0.725</b>、<i>L</i>(<i>x</i>, <i>z</i>) = −5 + 2.5<i>x</i> + 0.725<i>z</i></div>
-<p class="dim">確かめ：S の予測は 56 + 2.5 × 1 = 58.5 = −5 + 2.5 × 8 + 0.725 × 60。</p>
-<p><b>（3）</b><i>P<sub>X</sub></i>(80) = 6、<i>P<sub>Y</sub></i>(80) = 68。</p>
-<div class="eq"><i>L</i>(8, 80) = 68 + 2.5 × (8 − 6) = 73　　<i>L</i>(8, 60) = 58.5<br><i>L</i>(8, 80) − <i>L</i>(8, 60) = <b>14.5</b>　　<i>P<sub>Y</sub></i>(80) − <i>P<sub>Y</sub></i>(60) = 68 − 56 = <b>12</b></div>
-<p>理由：<i>P<sub>X</sub></i> の傾きが負（事前得点が高い人ほど、普通は補習時間が短い）。だから同じ8時間でも、S は予想（7時間）より1時間長いだけだが、T は予想（6時間）より2時間長い。足す量は S が 2.5 × 1 = 2.5 点、T が 2.5 × 2 = 5 点で、差が 2.5 点広がり 12 → 14.5 になる。</p>
-<div class="eq">分解：14.5 = {<i>P<sub>Y</sub></i>(80) − <i>P<sub>Y</sub></i>(60)} − 2.5 × {<i>P<sub>X</sub></i>(80) − <i>P<sub>X</sub></i>(60)} = 12 − 2.5 × (−1)</div>
-<p class="dim">14.5 は 0.725 × 20 とも一致する（<i>β</i><sub>2</sub> は補習時間をそろえたときの事前得点1点あたりの差）。</p>
-<p><b>（4）</b>全員 <i>X</i> = <i>P<sub>X</sub></i>(<i>Z</i>) なので <i>X̃</i> = 0、E[<i>X̃</i>²] = <b>0</b>。<i>β</i><sub>1</sub> の式は分母が0で決まらない。意味で言うと、補習時間が事前得点で完全に決まっていて「事前得点が同じで補習時間だけ違う人」がいないので、補習時間だけの効果を比べようがない。式で見ると、どんな <i>b</i> でも <i>L<sub>b</sub></i>(<i>x</i>, <i>z</i>) = <i>P<sub>Y</sub></i>(<i>z</i>) + <i>b</i>{<i>x</i> − <i>P<sub>X</sub></i>(<i>z</i>)} の { } が全員0になり、予測値はすべて <i>P<sub>Y</sub></i>(<i>Z</i>) で同じ。どの <i>b</i> でも同じくらい良いので一つに定まらない。</p>
+<p class="why"><b>この問題の全体像</b>　事前得点 <i>Z</i> が群（0か1）ではなく連続な値になった版。群のときは「群の平均を引く」だったのを、「<i>Z</i> からの直線の予測（<i>P<sub>X</sub></i>, <i>P<sub>Y</sub></i>）を引く」に置き換えるだけで、同じ考え方で <i>β</i><sub>1</sub> が求まる。さらに、求めた <i>β</i><sub>1</sub> と2本の補助回帰から、重回帰の式 <i>L</i>(<i>x</i>, <i>z</i>) = <i>β</i><sub>0</sub> + <i>β</i><sub>1</sub><i>x</i> + <i>β</i><sub>2</sub><i>z</i> を丸ごと組み立てる問題です。</p>
+
+<p><b>（1）生徒 S のずれ <i>x̃</i>, <i>ỹ</i></b></p>
+<p class="why"><b><i>P<sub>X</sub></i>(<i>z</i>) と <i>P<sub>Y</sub></i>(<i>z</i>) は何？</b>　<i>P<sub>X</sub></i>(<i>z</i>) = 10 − 0.05<i>z</i> は「事前得点が <i>z</i> の人なら、補習時間はだいたいこのくらい」という、事前得点だけからの予想（補助回帰）。傾きがマイナスなので、事前得点が高い人ほど補習は短い傾向。<i>P<sub>Y</sub></i>(<i>z</i>) = 20 + 0.6<i>z</i> は同じく得点の予想。</p>
+<div class="eq"><i>P<sub>X</sub></i>(60) = 10 − 0.05 × 60 = 10 − 3 = <b>7</b> 時間<br><i>P<sub>Y</sub></i>(60) = 20 + 0.6 × 60 = 20 + 36 = <b>56</b> 点<br><i>x̃</i> = 8 − 7 = <b>1</b>　　<i>ỹ</i> = 60 − 56 = <b>4</b></div>
+<p>意味：S は、事前得点60点の人としては、補習を「予想より1時間長く」受け、得点は「予想より4点高い」。<i>x̃</i>, <i>ỹ</i> は、事前得点で説明できる部分を取り除いた後に残る、その人ならではの多さ・高さ。<a class="jump" href="#fv-px">x̃, ỹ の図を見る →</a></p>
+
+<p><b>（2）<i>β</i><sub>1</sub>、そして <i>β</i><sub>0</sub> と <i>β</i><sub>2</sub></b></p>
+<p><b>ステップ1：<i>β</i><sub>1</sub> を求める</b></p>
+<div class="eq"><i>β</i><sub>1</sub> = E[<i>X̃</i><i>Ỹ</i>] ÷ E[<i>X̃</i>²] = 10 ÷ 4 = <b>2.5</b></div>
+<p class="why"><b>なぜこの式？</b>　第9回の中心の結果：重回帰の <i>X</i> の係数は、「<i>Z</i> から予想できる部分を取り除いた後の補習時間のずれ <i>X̃</i>」と「同じく得点のずれ <i>Ỹ</i>」の関係の傾き（単回帰の傾き＝共分散 ÷ 分散。<i>X̃</i>, <i>Ỹ</i> は平均 0 なので、E[<i>X̃</i><i>Ỹ</i>] が共分散、E[<i>X̃</i>²] が分散）。意味：事前得点が同じ人どうしで比べると、補習が1時間長い人は得点の予測が 2.5 点高い。</p>
+
+<p><b>ステップ2：重回帰の式を「予想＋ずれの効果」の形で書く</b></p>
+<div class="eq"><i>L</i>(<i>x</i>, <i>z</i>) = <i>P<sub>Y</sub></i>(<i>z</i>) + <i>β</i><sub>1</sub> × {<i>x</i> − <i>P<sub>X</sub></i>(<i>z</i>)}</div>
+<p class="why"><b>なぜこう書ける？</b>　ステップ1で分かったのは「ずれ同士の関係」：得点のずれは、補習時間のずれの 2.5 倍と予測できる（<i>ỹ</i> の予測 = <i>β</i><sub>1</sub> × <i>x̃</i>）。これを元の言葉に戻す。<i>ỹ</i> = <i>y</i> − <i>P<sub>Y</sub></i>(<i>z</i>)、<i>x̃</i> = <i>x</i> − <i>P<sub>X</sub></i>(<i>z</i>) だったので、<br>
+　得点 − <i>P<sub>Y</sub></i>(<i>z</i>) の予測 = <i>β</i><sub>1</sub> × {<i>x</i> − <i>P<sub>X</sub></i>(<i>z</i>)}<br>
+<i>P<sub>Y</sub></i>(<i>z</i>) を右へ移すと、得点の予測 = <i>P<sub>Y</sub></i>(<i>z</i>) + <i>β</i><sub>1</sub>{<i>x</i> − <i>P<sub>X</sub></i>(<i>z</i>)}。<br>
+言葉で読むと：<b>まず事前得点だけで得点を予想する（<i>P<sub>Y</sub></i>(<i>z</i>)）。そこに「その事前得点の人の普通の補習時間より何時間多いか」× 2.5 点を足す。</b>補習時間のうち事前得点で予想できる部分は、すでに <i>P<sub>Y</sub></i>(<i>z</i>) の中で得点の予想に反映されているので、上乗せするのは予想を超えた分だけ、という仕組み。講義で示されたとおり、この予測は <i>X</i> と <i>Z</i> を両方使った重回帰の予測 <i>L</i> とぴったり一致する。</p>
+<p class="dim">確かめ（S）：<i>L</i>(8, 60) = 56 + 2.5 × (8 − 7) = 56 + 2.5 = 58.5。</p>
+
+<p><b>ステップ3：<i>x</i> の項と、それ以外（<i>z</i> だけの部分）に分ける</b></p>
+<p>中かっこを展開して、<i>x</i> が付いている項とそれ以外に並べ替える。</p>
+<div class="eq"><i>P<sub>Y</sub></i>(<i>z</i>) + <i>β</i><sub>1</sub><i>x</i> − <i>β</i><sub>1</sub><i>P<sub>X</sub></i>(<i>z</i>) = <i>β</i><sub>1</sub><i>x</i> + {<i>P<sub>Y</sub></i>(<i>z</i>) − <i>β</i><sub>1</sub><i>P<sub>X</sub></i>(<i>z</i>)}</div>
+<p class="why"><b>なぜ分ける？</b>　求めたい形は <i>β</i><sub>0</sub> + <i>β</i><sub>1</sub><i>x</i> + <i>β</i><sub>2</sub><i>z</i> で、これも「<i>β</i><sub>1</sub><i>x</i>」と「<i>x</i> を含まない部分 <i>β</i><sub>0</sub> + <i>β</i><sub>2</sub><i>z</i>」に分かれている。同じ形にそろえれば、部分ごとに見比べられる。</p>
+<p class="why"><b>{<i>P<sub>Y</sub></i>(<i>z</i>) − <i>β</i><sub>1</sub><i>P<sub>X</sub></i>(<i>z</i>)} の意味</b>　事前得点から予想した得点 <i>P<sub>Y</sub></i>(<i>z</i>) から、「事前得点から予想した補習時間」の効果 <i>β</i><sub>1</sub><i>P<sub>X</sub></i>(<i>z</i>) を引いたもの。補習時間の効果は <i>β</i><sub>1</sub><i>x</i> の項で（実際の時間 <i>x</i> を使って）まるごと数えるので、<i>P<sub>Y</sub></i> の中に含まれていた「補習を通じた分」を二重に数えないよう引いておく。残るのが、補習時間をそろえたときの事前得点そのものの効果＝<i>z</i> の部分。</p>
+
+<p><b>ステップ4：係数を比べる</b></p>
+<p>2つの書き方は、どちらも同じ予測 <i>L</i>(<i>x</i>, <i>z</i>) を表している。</p>
+<div class="eq"><i>β</i><sub>1</sub><i>x</i> + (<i>β</i><sub>0</sub> + <i>β</i><sub>2</sub><i>z</i>) = <i>β</i><sub>1</sub><i>x</i> + {<i>P<sub>Y</sub></i>(<i>z</i>) − <i>β</i><sub>1</sub><i>P<sub>X</sub></i>(<i>z</i>)}</div>
+<p>両辺の <i>β</i><sub>1</sub><i>x</i> は同じなので引いて消すと、</p>
+<div class="eq"><i>β</i><sub>0</sub> + <i>β</i><sub>2</sub><i>z</i> = <i>P<sub>Y</sub></i>(<i>z</i>) − <i>β</i><sub>1</sub><i>P<sub>X</sub></i>(<i>z</i>)</div>
+<p class="why"><b>なぜ係数を比べてよい？</b>　この等式は、特定の <i>z</i> だけでなく<b>どんな事前得点 <i>z</i> でも</b>成り立つ（同じ予測式を2通りに書いただけだから）。左辺も右辺も「定数 + 数 × <i>z</i>」の形の1次式。2つの1次式がすべての <i>z</i> で等しいなら、<br>
+・<i>z</i> = 0 を入れると、定数どうしが等しい（切片が一致）<br>
+・そのうえで <i>z</i> = 1 を入れると、<i>z</i> の係数どうしも等しい（傾きが一致）<br>
+となる。グラフで言えば、2本の直線がどこでも重なっているなら、切片も傾きも同じ。高校で習った恒等式の係数比較と同じ。</p>
+<p>右辺に数字を入れて1次式に整理する：</p>
+<div class="eq">(20 + 0.6<i>z</i>) − 2.5 × (10 − 0.05<i>z</i>)<br>= 20 + 0.6<i>z</i> − 25 + 0.125<i>z</i>（2.5 × 0.05 = 0.125。マイナス × マイナスでプラス）<br>= (20 − 25) + (0.6 + 0.125)<i>z</i><br>= −5 + 0.725<i>z</i></div>
+<p>左辺 <i>β</i><sub>0</sub> + <i>β</i><sub>2</sub><i>z</i> と見比べて、</p>
+<div class="eq"><i>β</i><sub>0</sub> = <b>−5</b>　　<i>β</i><sub>2</sub> = <b>0.725</b>　　<i>L</i>(<i>x</i>, <i>z</i>) = −5 + 2.5<i>x</i> + 0.725<i>z</i></div>
+<p class="dim">確かめ（S）：−5 + 2.5 × 8 + 0.725 × 60 = −5 + 20 + 43.5 = 58.5。ステップ2と一致。</p>
+<p class="why"><b><i>β</i><sub>2</sub> = 0.725 が <i>P<sub>Y</sub></i> の傾き 0.6 より大きいのはなぜ？</b>　0.6 は「事前得点が1点高い人は、得点が平均0.6点高い」。でもそういう人は、ふつう補習時間が 0.05 時間短い（<i>P<sub>X</sub></i> の傾き −0.05）。補習が短いと得点は 0.05 × 2.5 = 0.125 点下がるので、0.6 はこのマイナスを含んだ値。補習時間をそろえて比べると、このマイナスが無くなり 0.6 + 0.125 = 0.725 になる。</p>
+
+<p><b>（3）生徒 T と S の比較</b></p>
+<div class="eq"><i>P<sub>X</sub></i>(80) = 10 − 4 = 6　　<i>P<sub>Y</sub></i>(80) = 20 + 48 = 68<br><i>L</i>(8, 80) = 68 + 2.5 × (8 − 6) = 68 + 5 = 73<br><i>L</i>(8, 80) − <i>L</i>(8, 60) = 73 − 58.5 = <b>14.5</b>　　<i>P<sub>Y</sub></i>(80) − <i>P<sub>Y</sub></i>(60) = 68 − 56 = <b>12</b></div>
+<p class="why"><b>なぜ 12 と 14.5 で違う？</b>　12 は「事前得点だけで予想した差」。14.5 は「補習時間が同じ8時間の2人の予測の差」。<br>
+<i>P<sub>X</sub></i> の傾きがマイナスなので、事前得点80点の T の「普通の補習時間」は6時間、60点の S は7時間。同じ8時間でも、T は予想より2時間長く、S は1時間長いだけ。上乗せは T が 2.5 × 2 = 5 点、S が 2.5 × 1 = 2.5 点で、T の方が 2.5 点多い。だから差は 12 + 2.5 = 14.5 に広がる。</p>
+<div class="eq">14.5 = {<i>P<sub>Y</sub></i>(80) − <i>P<sub>Y</sub></i>(60)} − 2.5 × {<i>P<sub>X</sub></i>(80) − <i>P<sub>X</sub></i>(60)} = 12 − 2.5 × (6 − 7) = 12 + 2.5</div>
+<p class="dim">14.5 は <i>β</i><sub>2</sub> × 20 = 0.725 × 20 とも一致する。<i>β</i><sub>2</sub> は「補習時間をそろえたときの、事前得点1点あたりの予測の差」だから。</p>
+
+<p><b>（4）全員 <i>X</i> = 10 − 0.05<i>Z</i> のとき</b></p>
+<p>全員の補習時間がちょうど <i>P<sub>X</sub></i>(<i>Z</i>) なので、<i>X̃</i> = <i>X</i> − <i>P<sub>X</sub></i>(<i>Z</i>) = 0。だから E[<i>X̃</i>²] = <b>0</b>。</p>
+<p class="why"><b>なぜ <i>β</i><sub>1</sub> が1つに決まらない？</b>　式の上では、<i>β</i><sub>1</sub> = E[<i>X̃</i><i>Ỹ</i>] ÷ E[<i>X̃</i>²] の分母が 0 で計算できない。意味で言うと、補習時間が事前得点で完全に決まっているので、「事前得点が同じで補習時間だけ違う人」が1人もいない。<i>β</i><sub>1</sub> は「事前得点をそろえて補習時間だけ1時間違う人を比べた差」なのに、比べる相手がいない。<br>
+予測の式で見ても、ステップ2の形 <i>L</i> = <i>P<sub>Y</sub></i>(<i>z</i>) + <i>b</i>{<i>x</i> − <i>P<sub>X</sub></i>(<i>z</i>)} で、{ } の中が全員 0 になるので、<i>b</i> を 0 にしても 2.5 にしても 100 にしても予測値はすべて <i>P<sub>Y</sub></i>(<i>z</i>) で同じ。どれも同じだけ良いので、1つに選べない。</p>
 </div></details>
 </div>
 
@@ -1539,30 +1673,51 @@ details.hint[open] summary{background:var(--panel);color:var(--ink);border-color
 <p>（2a）元の式に <i>z</i> = 10<i>w</i> を代入。（2b）<i>x</i> = <i>t</i> − 1 を代入。</p>
 </div></details>
 <details><summary>答えと解き方</summary><div class="ans">
-<p><b>（1a）</b>E[<i>X</i> | <i>Z</i> = 50] = 6、E[<i>X</i> | <i>Z</i> = 60] = 3、E[<i>X</i> | <i>Z</i> = 70] = 2。</p>
-<div class="eq">E[<i>Z</i>] = 60　E[<i>X</i>] = (6 + 3 + 2)/3 = 11/3　Var(<i>Z</i>) = (100 + 0 + 100)/3 = 200/3<br>E[<i>XZ</i>] = (50 × 6 + 60 × 3 + 70 × 2)/3 = 620/3　Cov(<i>X</i>, <i>Z</i>) = 620/3 − (11/3) × 60 = −40/3<br><i>γ</i><sub>1</sub> = (−40/3)/(200/3) = <b>−1/5</b>　<i>γ</i><sub>0</sub> = 11/3 − (−1/5) × 60 = <b>47/3</b><br><i>P<sub>X</sub></i>(<i>Z</i>) = 47/3 − <i>Z</i>/5、　<i>X̃</i> = <i>X</i> − (47/3 − <i>Z</i>/5)</div>
-<p><b>（1b）</b></p>
+<p class="why"><b>この問題の全体像</b>　（1）は補助回帰 <i>P<sub>X</sub></i>(<i>Z</i>) を自分で計算し、そこからのずれ <i>X̃</i> が「<i>Z</i> と直交するが、独立とは限らない」ことを確かめる。（2）は変数の単位や記録の仕方を変えたとき、予測式の何が変わって何が変わらないかを確かめる。</p>
+
+<p><b>（1a）<i>P<sub>X</sub></i>(<i>Z</i>) = <i>γ</i><sub>0</sub> + <i>γ</i><sub>1</sub><i>Z</i> を求める</b></p>
+<p class="why"><b>方針</b>　<i>P<sub>X</sub></i> は「<i>Z</i> で <i>X</i> を予測する単回帰の直線」。単回帰の傾きは 共分散 ÷ 分散、切片は 平均 − 傾き × 平均（第2〜4回の OLS と同じ形で、Σ を期待値 E に替えただけ）。そのために E[<i>X</i>], E[<i>Z</i>], Var(<i>Z</i>), Cov(<i>X</i>, <i>Z</i>) を出す。</p>
+<p>まず各事前得点での補習時間の平均（2つの値は確率 1/2 ずつなので、ふつうの平均）：</p>
+<div class="eq">E[<i>X</i> | <i>Z</i> = 50] = (5 + 7)/2 = 6　　E[<i>X</i> | <i>Z</i> = 60] = (2 + 4)/2 = 3　　E[<i>X</i> | <i>Z</i> = 70] = (1 + 3)/2 = 2</div>
+<p class="why"><b>なぜ先にこれを出す？</b>　全体の平均は「各事前得点での平均」を、事前得点の確率（1/3 ずつ）で平均すれば求まる（繰り返し期待値の法則）。6人分を全部足すより楽。</p>
+<div class="eq">E[<i>Z</i>] = (50 + 60 + 70)/3 = <b>60</b><br>E[<i>X</i>] = (6 + 3 + 2)/3 = <b>11/3</b><br>Var(<i>Z</i>) = {(50−60)² + (60−60)² + (70−60)²}/3 = (100 + 0 + 100)/3 = <b>200/3</b><br>E[<i>X</i><i>Z</i>] = (50 × 6 + 60 × 3 + 70 × 2)/3 = (300 + 180 + 140)/3 = <b>620/3</b></div>
+<p class="dim">E[<i>X</i><i>Z</i>] も同じ考え方：事前得点 <i>z</i> の人たちの <i>X</i><i>Z</i> の平均は <i>z</i> × E[<i>X</i> | <i>Z</i> = <i>z</i>]。それを 1/3 ずつで平均する。</p>
+<div class="eq">Cov(<i>X</i>, <i>Z</i>) = E[<i>X</i><i>Z</i>] − E[<i>X</i>]E[<i>Z</i>] = 620/3 − (11/3) × 60 = 620/3 − 660/3 = <b>−40/3</b><br><i>γ</i><sub>1</sub> = Cov ÷ Var = (−40/3) ÷ (200/3) = <b>−1/5</b><br><i>γ</i><sub>0</sub> = E[<i>X</i>] − <i>γ</i><sub>1</sub>E[<i>Z</i>] = 11/3 − (−1/5) × 60 = 11/3 + 12 = <b>47/3</b></div>
+<div class="eq"><i>P<sub>X</sub></i>(<i>Z</i>) = 47/3 − <i>Z</i>/5　　<i>X̃</i> = <i>X</i> − (47/3 − <i>Z</i>/5)</div>
+<p>意味：事前得点が10点高いと、補習時間の予想は2時間短い。</p>
+
+<p><b>（1b）E[<i>X̃</i> | <i>Z</i> = <i>z</i>]</b></p>
+<p class="why"><b>何を見る？</b>　各事前得点で、「実際の補習時間の平均」が「直線の予想」からどれだけずれているか。</p>
 <div class="scroll"><table>
 <thead><tr><th>事前得点 <i>z</i></th><th class="r">50</th><th class="r">60</th><th class="r">70</th></tr></thead>
 <tbody>
-<tr><td><i>P<sub>X</sub></i>(<i>z</i>)</td><td class="r">17/3</td><td class="r">11/3</td><td class="r">5/3</td></tr>
-<tr><td>E[<i>X̃</i> | <i>Z</i> = <i>z</i>]</td><td class="r">6 − 17/3 = <b>1/3</b></td><td class="r">3 − 11/3 = <b>−2/3</b></td><td class="r">2 − 5/3 = <b>1/3</b></td></tr>
+<tr><td>実際の平均 E[<i>X</i> | <i>z</i>]</td><td class="r">6 = 18/3</td><td class="r">3 = 9/3</td><td class="r">2 = 6/3</td></tr>
+<tr><td>直線の予想 <i>P<sub>X</sub></i>(<i>z</i>) = 47/3 − <i>z</i>/5</td><td class="r">47/3 − 10 = 17/3</td><td class="r">47/3 − 12 = 11/3</td><td class="r">47/3 − 14 = 5/3</td></tr>
+<tr><td>E[<i>X̃</i> | <i>z</i>] = 差</td><td class="r"><b>1/3</b></td><td class="r"><b>−2/3</b></td><td class="r"><b>1/3</b></td></tr>
 </tbody></table></div>
-<p><b>（1c）</b></p>
-<div class="eq">E[<i>X̃</i>] = (1/3 − 2/3 + 1/3)/3 = <b>0</b>　　E[<i>ZX̃</i>] = (50 × 1/3 + 60 × (−2/3) + 70 × 1/3)/3 = (50 − 120 + 70)/9 = <b>0</b></div>
-<p><i>X̃</i> と <i>Z</i> は直交している。しかし E[<i>X̃</i> | <i>Z</i> = <i>z</i>] が <i>z</i> によって 1/3, −2/3, 1/3 と変わるので、<span class="str">独立ではない</span>。補習時間と事前得点の関係は「直線」ではなく「真ん中がへこんだ形」で、直線で引いた残りに曲がった部分が残っている。</p>
-<p><b>（2a）</b><i>z</i> = 10<i>w</i> を代入：</p>
-<div class="eq"><i>L</i> = 10 + 2<i>x</i> + 0.8 × 10<i>w</i> = <b>10 + 2<i>x</i> + 8<i>w</i></b></div>
-<p>事前得点の係数が「1点あたり0.8」から「10点あたり8」に変わるだけで、切片10と補習時間の係数2はそのまま。8<i>w</i> = 0.8<i>z</i> なので各人の予測値は同じ。<i>X</i> の線形予測も 47/3 − 2<i>W</i>（= 47/3 − <i>Z</i>/5）と書き直すだけなので、<i>X̃</i> も変わらない。</p>
-<p><b>（2b）</b><i>x</i> = <i>t</i> − 1 を代入：</p>
-<div class="eq"><i>L</i> = 10 + 2(<i>t</i> − 1) + 0.8<i>z</i> = <b>8 + 2<i>t</i> + 0.8<i>z</i></b></div>
-<p>切片が10 → 8に変わり、係数2と0.8はそのまま。2<i>t</i> + 8 = 2<i>x</i> + 10 なので予測値は同じ。<i>T</i> の線形予測は <i>P<sub>X</sub></i>(<i>Z</i>) + 1 = 50/3 − <i>Z</i>/5 で、<i>T</i> − (<i>P<sub>X</sub></i> + 1) = <i>X</i> − <i>P<sub>X</sub></i> = <i>X̃</i>。線形射影誤差も変わらない。</p>
+
+<p><b>（1c）E[<i>X̃</i>] と E[<i>Z</i><i>X̃</i>]、独立か</b></p>
+<div class="eq">E[<i>X̃</i>] = (1/3 − 2/3 + 1/3) ÷ 3 = 0 ÷ 3 = <b>0</b><br>E[<i>Z</i><i>X̃</i>] = {50 × (1/3) + 60 × (−2/3) + 70 × (1/3)} ÷ 3 = (50 − 120 + 70)/9 = <b>0</b></div>
+<p class="why"><b>なぜ両方 0 になる？</b>　<i>P<sub>X</sub></i> は「<i>Z</i> の1次式で <i>X</i> をいちばんよく予測する直線」。もし E[<i>X̃</i>] が 0 でなければ、直線を上下にずらせばもっと良くなるはず。もし E[<i>Z</i><i>X̃</i>] が 0 でなければ（<i>Z</i> が大きい所ほど <i>X̃</i> がプラス、など）、傾きを変えればもっと良くなるはず。いちばん良い直線ではこの2つが 0 になる（問7-1(2)の残差の2条件と同じ）。これを「<i>X̃</i> は定数と <i>Z</i> に<b>直交</b>する」と言う。</p>
+<p class="why"><b>でも独立ではない</b>　独立なら、<i>Z</i> がいくつかを知っても <i>X̃</i> について何も分からないはず。ところが（1b）では、<i>Z</i> = 60 だと <i>X̃</i> は平均 −2/3、50や70だと平均 +1/3 で、<i>Z</i> によって変わる。だから<span class="str">独立ではない</span>。補習時間は事前得点に対して「真ん中がへこんだ」形の関係で、直線ではそのへこみを表せず、<i>X̃</i> に残っている。「直交」は「直線的な関係が残っていない」だけで、「関係が全く無い」とは違う。</p>
+
+<p><b>（2a）事前得点を10点単位にする（<i>W</i> = <i>Z</i>/10）</b></p>
+<p class="why"><b>方針</b>　同じ人を、物差しを変えて表しただけ。60点の人は <i>w</i> = 6。だから元の式の <i>z</i> に 10<i>w</i> を入れれば、同じ人の同じ予測を <i>w</i> で書いた式になる。</p>
+<div class="eq"><i>L</i> = 10 + 2<i>x</i> + 0.8 × (10<i>w</i>) = <b>10 + 2<i>x</i> + 8<i>w</i></b></div>
+<p>事前得点の係数だけが「1点あたり 0.8」→「10点あたり 8」に変わる（同じことを違う単位で言っただけ）。切片10、補習時間の係数2はそのまま。各人で 8<i>w</i> = 0.8<i>z</i> なので、予測値は変わらない。</p>
+<p>補習時間の予想も <i>P<sub>X</sub></i> = 47/3 − <i>z</i>/5 = 47/3 − 2<i>w</i> と書き直すだけで、同じ人の予想は同じ値。だから <i>X̃</i> も変わらない。</p>
+
+<p><b>（2b）補習時間を全員 +1 時間で記録（<i>T</i> = <i>X</i> + 1）</b></p>
+<p class="why"><b>方針</b>　記録上の時間 <i>t</i> は実際より1多いので、実際の時間は <i>x</i> = <i>t</i> − 1。これを元の式に入れる。</p>
+<div class="eq"><i>L</i> = 10 + 2(<i>t</i> − 1) + 0.8<i>z</i> = 10 + 2<i>t</i> − 2 + 0.8<i>z</i> = <b>8 + 2<i>t</i> + 0.8<i>z</i></b></div>
+<p>全員に同じ数を足しただけなので、「1時間長いと何点違うか」（係数2）は変わらず、切片だけが 2 × 1 = 2 下がる。各人で 8 + 2<i>t</i> = 10 + 2<i>x</i> なので予測値は変わらない。</p>
+<p>記録時間の予想は全員1多くなる：47/3 − <i>z</i>/5 + 1 = 50/3 − <i>z</i>/5。実際の時間も予想も1ずつ多いので、差 <i>X̃</i> は変わらない。</p>
 <div class="scroll"><table>
-<thead><tr><th>表し方</th><th>説明変数の値</th><th>得点の予測値</th><th>時間の線形射影誤差</th></tr></thead>
+<thead><tr><th>事前60点・補習4時間の生徒</th><th>説明変数の値</th><th>得点の予測値</th><th>時間のずれ</th></tr></thead>
 <tbody>
 <tr><td>変更前</td><td>(<i>x</i>, <i>z</i>) = (4, 60)</td><td>10 + 8 + 48 = 66</td><td>4 − 11/3 = 1/3</td></tr>
-<tr><td>（a）</td><td>(<i>x</i>, <i>w</i>) = (4, 6)</td><td>10 + 8 + 48 = 66</td><td>4 − 11/3 = 1/3</td></tr>
-<tr><td>（b）</td><td>(<i>t</i>, <i>z</i>) = (5, 60)</td><td>8 + 10 + 48 = 66</td><td>5 − 14/3 = 1/3</td></tr>
+<tr><td>（a）10点単位</td><td>(<i>x</i>, <i>w</i>) = (4, 6)</td><td>10 + 8 + 48 = 66</td><td>4 − (47/3 − 12) = 1/3</td></tr>
+<tr><td>（b）+1時間で記録</td><td>(<i>t</i>, <i>z</i>) = (5, 60)</td><td>8 + 10 + 48 = 66</td><td>5 − 14/3 = 1/3</td></tr>
 </tbody></table></div>
 <aside class="col"><svg class="ic"><use href="#i-bulb"/></svg><div><b class="ct">簡単に言うと</b><p>単位を変える（×10）と、その変数の係数だけが割り戻される。全員に同じ数を足す（+1）と、切片だけがずれる。どちらも人の並び方は変わらないので、予測値も「同じ事前得点の中で何時間長いか」も変わりません。小テスト問5エ・問6オはこれ。</p></div></aside>
 </div></details>
@@ -1594,14 +1749,33 @@ details.hint[open] summary{background:var(--panel);color:var(--ink);border-color
 <p>（5）問3(1b) の結果。（6）<i>P<sub>Y</sub></i> は <i>X̃</i> と直交する。（7）<i>X</i> = <i>X</i>′/60 を代入。（8）問2(4) の設定は Var(<i>X</i>) &gt; 0？</p>
 </div></details>
 <details><summary>答えと解き方</summary><div class="ans">
-<p><b>（1）×</b>　重みは群の割合だけでなく群内の補習時間の分散にも比例するので、割合が等しくても分散が違えば単純平均にならない。反例：各群1/2、群0は (<i>X</i>, <i>Y</i>) = (3, 58), (5, 62)（分散1、傾き2）、群1は (2, 46), (6, 74)（分散4、傾き7）。<i>β</i><sub>1</sub> = (1 × 2 + 4 × 7)/(1 + 4) = 6 で、単純平均 4.5 と違う。正しくは「割合と群内の分散がともに等しければ単純平均」。</p>
-<p><b>（2）○</b>　条件付き期待値が群0で <i>a</i><sub>0</sub> + <i>bx</i>、群1で <i>a</i><sub>1</sub> + <i>bx</i> なら、まとめて <i>a</i><sub>0</sub> + <i>bx</i> + (<i>a</i><sub>1</sub> − <i>a</i><sub>0</sub>)<i>d</i> と書ける。これ自体が平行線の形なので、線形射影はこれに一致し、割合を変えても <i>β</i><sub>1</sub> = <i>b</i>。（加重平均で見ても、両方 <i>b</i> なら重みによらず <i>b</i>。）</p>
-<p><b>（3）○</b>　<i>μ</i><sub><i>X</i>1</sub> = <i>μ</i><sub><i>X</i>0</sub> なら引く項が0で、<i>β</i><sub>2</sub> = <i>μ</i><sub><i>Y</i>1</sub> − <i>μ</i><sub><i>Y</i>0</sub>。二本の直線が通る平均の点が同じ <i>x</i> に縦に並ぶので、その縦の差がそのまま直線の間隔になる。</p>
-<p><b>（4）×</b>　<i>L</i> は傾きが共通の二本の平行線にしかなれない。問1の条件付き期待値は群0で傾き3、群1で傾き5なので、平行線では両方を同時に表せない（<i>L</i> は傾き4）。</p>
-<p><b>（5）×</b>　一階条件から言えるのは E[<i>X̃</i>] = 0 と E[<i>ZX̃</i>] = 0 だけ。問3(1) では E[<i>X̃</i> | <i>Z</i> = <i>z</i>] が 1/3, −2/3, 1/3 で0ではない。</p>
-<p><b>（6）○</b>　<i>Y</i> = <i>P<sub>Y</sub></i> + <i>Ỹ</i> で、<i>P<sub>Y</sub></i> は定数と <i>Z</i> の一次式なので E[<i>P<sub>Y</sub>X̃</i>] = 0。E[<i>X̃</i>] = 0 も使うと、傾き = Cov(<i>Y</i>, <i>X̃</i>)/Var(<i>X̃</i>) = E[<i>YX̃</i>]/E[<i>X̃</i>²] = E[<i>ỸX̃</i>]/E[<i>X̃</i>²] = <i>β</i><sub>1</sub>。<i>Y</i> 側からは <i>Z</i> の部分を引かなくてもよい。</p>
-<p><b>（7）○</b>　<i>X</i> = <i>X</i>′/60 を代入すると <i>β</i><sub>0</sub> + (<i>β</i><sub>1</sub>/60)<i>X</i>′ + <i>β</i><sub>2</sub><i>Z</i>。係数を <i>β</i><sub>1</sub>/60 に読み替えれば同じ予測値（問3(2a) と同じ理屈）。</p>
-<p><b>（8）×</b>　反例：Var(<i>Z</i>) &gt; 0 で <i>X</i> = 10 − 0.05<i>Z</i> なら Var(<i>X</i>) = 0.05² Var(<i>Z</i>) &gt; 0 だが、<i>X̃</i> = 0 で問2(4) と同じく係数は一つに定まらない。<i>a</i> + <i>bX</i> + <i>cZ</i> = (<i>a</i> + 10<i>b</i>) + (<i>c</i> − 0.05<i>b</i>)<i>Z</i> なので、<i>b</i> を変えても <i>a</i>, <i>c</i> を調整すれば同じ予測値になる。必要なのは「<i>X</i> が定数と <i>Z</i> の一次式で完全には表せない」こと。</p>
+<p class="why"><b>使う道具</b>　（1）（2）は「共通の傾きは各群の傾きの加重平均」、（3）は <i>β</i><sub>2</sub> の式、（4）は「平行線しか表せない」、（5）は問3(1)、（6）は「直交」、（7）は問3(2)、（8）は問2(4)。どれも、ここまでの問題で手を動かした結果をそのまま使います。</p>
+
+<p><b>（1）×　割合が等しくても単純平均とは限らない</b></p>
+<p>共通の傾きは <i>β</i><sub>1</sub> = <i>w</i><sub>0</sub><i>b</i><sub>0</sub> + <i>w</i><sub>1</sub><i>b</i><sub>1</sub>、重みは「群の割合 × 群の中の補習時間の分散」に比例する。割合が同じでも、分散が違えば重みは違う。</p>
+<p class="why"><b>なぜ分散が重みになる？</b>　群の中で補習時間が広く散らばっている群では、傾きを少しずらしただけで両端の点の外れが大きくなる（問1(2)の表で、ずれが大きい点ほど差も大きかった）。誤差の合計を小さくしたいので、外れが大きくなりやすい群の傾きに、共通の傾きが引き寄せられる。</p>
+<p>反例：群0は (3, 58), (5, 62)（分散1、傾き2）、群1は (2, 46), (6, 74)（分散4、傾き7）、割合は1/2ずつ。<i>β</i><sub>1</sub> = (1 × 2 + 4 × 7) ÷ (1 + 4) = 30/5 = 6。単純平均 (2 + 7)/2 = 4.5 とは違う。正しくは「割合も群内の分散も等しければ単純平均」。</p>
+
+<p><b>（2）○　両群の本当の傾きが同じなら、割合を変えても <i>β</i><sub>1</sub> は変わらない</b></p>
+<p>群0の平均が <i>a</i><sub>0</sub> + <i>b</i><i>x</i>、群1が <i>a</i><sub>1</sub> + <i>b</i><i>x</i> なら、まとめて <i>a</i><sub>0</sub> + <i>b</i><i>x</i> + (<i>a</i><sub>1</sub> − <i>a</i><sub>0</sub>)<i>d</i> と書ける。これはそのまま「傾きが共通の2本の平行線」なので、重回帰はこれと一致し、<i>β</i><sub>1</sub> = <i>b</i>。加重平均で見ても、混ぜる2つの傾きがどちらも <i>b</i> なら、重みがどうであれ結果は <i>b</i>。</p>
+
+<p><b>（3）○　平均時間が等しければ <i>β</i><sub>2</sub> = 平均点の差</b></p>
+<p><i>β</i><sub>2</sub> = (<i>μ</i><sub><i>Y</i>1</sub> − <i>μ</i><sub><i>Y</i>0</sub>) − <i>β</i><sub>1</sub>(<i>μ</i><sub><i>X</i>1</sub> − <i>μ</i><sub><i>X</i>0</sub>) で、<i>μ</i><sub><i>X</i>1</sub> = <i>μ</i><sub><i>X</i>0</sub> なら後ろの項が 0。図で言えば、2つの群の平均の点が同じ <i>x</i> の位置に縦に並ぶので、「時間をそろえる移動（図の②）」が要らず、平均点の差がそのまま2本の直線の間隔になる。<a class="jump" href="#fv-beta2">β₂ を分解する図を見る →</a></p>
+
+<p><b>（4）×　<i>D</i> を入れても、条件付き期待値に一致するとは限らない</b></p>
+<p><i>L</i>(<i>x</i>, <i>d</i>) は傾きが共通の平行線しか表せない。問1では群0の平均は傾き3、群1は傾き5の直線で、平行ではないので、平行線でぴったり表すことはできない（<i>L</i> は傾き4の「いちばん近い平行線」）。<i>D</i> を入れて変えられるのは切片だけで、傾きは群ごとに変えられない。</p>
+
+<p><b>（5）×　E[<i>X̃</i> | <i>Z</i>] は 0 とは限らない</b></p>
+<p>補助回帰が保証するのは E[<i>X̃</i>] = 0 と E[<i>Z</i><i>X̃</i>] = 0（直交）だけ。問3(1)では E[<i>X̃</i> | <i>Z</i> = <i>z</i>] が 1/3, −2/3, 1/3 で、0 ではなかった。直線では表しきれない曲がった関係が、<i>X̃</i> に残りうる。</p>
+
+<p><b>（6）○　<i>Y</i> をそのまま <i>X̃</i> で回帰しても傾きは <i>β</i><sub>1</sub></b></p>
+<p><i>Y</i> = <i>P<sub>Y</sub></i>(<i>Z</i>) + <i>Ỹ</i> と分けると、傾きの分子は E[<i>Y</i><i>X̃</i>] = E[<i>P<sub>Y</sub></i><i>X̃</i>] + E[<i>Ỹ</i><i>X̃</i>]。<i>P<sub>Y</sub></i> は「定数 + 数 × <i>Z</i>」で、<i>X̃</i> は定数とも <i>Z</i> とも直交するので E[<i>P<sub>Y</sub></i><i>X̃</i>] = 0。残るのは E[<i>Ỹ</i><i>X̃</i>] で、傾き = E[<i>Ỹ</i><i>X̃</i>] ÷ E[<i>X̃</i>²] = <i>β</i><sub>1</sub>。つまり、<i>Z</i> の影響を取り除く作業は <i>X</i> の側だけで十分（<i>Y</i> の側は引いても引かなくても同じ）。</p>
+
+<p><b>（7）○　分に直すと係数は 1/60、予測は同じ</b></p>
+<p><i>X</i>′ = 60<i>X</i> なので <i>X</i> = <i>X</i>′/60。代入すると <i>β</i><sub>0</sub> + (<i>β</i><sub>1</sub>/60)<i>X</i>′ + <i>β</i><sub>2</sub><i>Z</i>。「1時間あたり <i>β</i><sub>1</sub> 点」を「1分あたり <i>β</i><sub>1</sub>/60 点」と言い換えただけで、同じ人の予測値は同じ（問3(2a)と同じ理屈）。</p>
+
+<p><b>（8）×　Var(<i>X</i>) &gt; 0, Var(<i>Z</i>) &gt; 0 でも一意とは限らない</b></p>
+<p>反例：<i>X</i> = 10 − 0.05<i>Z</i>（問2(4)の設定）。<i>Z</i> がばらつけば <i>X</i> もばらつく（Var(<i>X</i>) = 0.05² Var(<i>Z</i>) &gt; 0）が、<i>X̃</i> = 0 なので <i>β</i><sub>1</sub> は決まらない。式で見ると <i>a</i> + <i>b</i><i>X</i> + <i>c</i><i>Z</i> = (<i>a</i> + 10<i>b</i>) + (<i>c</i> − 0.05<i>b</i>)<i>Z</i> で、<i>b</i> を変えても <i>a</i> と <i>c</i> を調整すれば同じ予測になる。必要なのは「それぞれがばらつく」ことではなく、「<i>X</i> が <i>Z</i> の1次式で完全には決まらない（同じ <i>Z</i> で <i>X</i> が違う人がいる）」こと。</p>
 </div></details>
 </div>
 
