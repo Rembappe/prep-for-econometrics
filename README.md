@@ -1,6 +1,6 @@
 # Prep For Tests
 
-大学の授業の復習資料をまとめたサイト。Cloudflare Workers でこのリポジトリをそのまま公開している（ビルドなし。設定は `wrangler.jsonc`、公開しないファイルは `.assetsignore`）。移行が終わるまでは Vercel でも公開中。
+大学の授業の復習資料をまとめたサイト。Cloudflare Workers でこのリポジトリをそのまま公開している（ビルドなし。設定は `wrangler.jsonc`、公開しないファイルは `.assetsignore`）。古い Vercel の URL（prep-for-econometrics.vercel.app）は `vercel.json` で新しい URL に転送している。
 
 ## 構成
 
