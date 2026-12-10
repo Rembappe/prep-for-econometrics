@@ -1,0 +1,17 @@
+# 公開しないもの（Cloudflare の静的ファイルから外す）
+.git
+.gitignore
+.assetsignore
+.wrangler
+.dev.vars*
+node_modules
+wrangler.jsonc
+worker
+api
+supabase
+tools
+docs
+templates
+materials
+CLAUDE.md
+README.md

@@ -1,6 +1,6 @@
 # Prep For Tests
 
-大学の授業の復習資料をまとめたサイト。Vercel でこのリポジトリをそのまま公開している（ビルドなし）。
+大学の授業の復習資料をまとめたサイト。Cloudflare Workers でこのリポジトリをそのまま公開している（ビルドなし。設定は `wrangler.jsonc`、公開しないファイルは `.assetsignore`）。移行が終わるまでは Vercel でも公開中。
 
 ## 構成
 
@@ -49,7 +49,7 @@ econometrics/vol1/         vol.1（第5〜9回）
 - 画面：`assets/board.js` と `assets/board.css`
 - サーバー側：`api/posts.js`（一覧・投稿）、`api/report.js`（通報）
 - データベース：Supabase。テーブルは `supabase/setup.sql` で作る
-- Vercel の環境変数：`PFT_DB_URL`（Supabase の Project URL）、`PFT_DB_KEY`（Supabase の secret の鍵）、`PFT_IP_SALT`（適当な長い文字列）
+- 環境変数（Cloudflare の Settings → Variables and Secrets。移行中は Vercel にも）：`PFT_DB_URL`（Supabase の Project URL）、`PFT_DB_KEY`（Supabase の secret の鍵）、`PFT_IP_SALT`（適当な長い文字列）
 
 巻を足したら、`api/posts.js` の `BOARDS` に板の名前を1行足し、巻ページの末尾に
 `<section class="board" data-board="板の名前"></section>` と board.js / board.css を置く。
