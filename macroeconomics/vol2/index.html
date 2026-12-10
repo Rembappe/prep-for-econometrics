@@ -17,7 +17,7 @@
 <header class="top">
 <div class="wrap">
 <nav class="crumbs" aria-label="現在地"><a href="../../">Prep For Tests</a><span aria-hidden="true">›</span><a href="../">マクロ経済学</a><span aria-hidden="true">›</span><span aria-current="page">vol.2</span></nav>
-<h1>マクロ経済学　第5〜9回の復習と練習問題対策</h1>
+<h1>マクロ経済学　第5〜10回の復習と練習問題対策</h1>
 <p class="lead">ゴールは、授業の練習問題（IS-LM と AD-AS の数式の問題）を自力で解けるようになることと、財政・国債・インフレに出てくる重要語彙を、自分の言葉で説明できるようになることです。最初の第0章で、第1〜4回から使う記号と考え方をつなぎ直します。そのあと各回を「解説 → 例題 → 練習」の順で進め、最後に補足資料と授業の練習問題を全部解きます。</p>
 <p class="note">※このサイトは、私的にテスト勉強のために作った教材を、参考として公開しているものです。実際のテストの出題範囲・傾向・難易度を保証するものではありません。このサイトで勉強した結果（テストの出来や点数など）について作成者は責任を負いかねますので、あくまで一つの学習補助としてお使いください。</p>
 <p class="note">※非公式・学生作成の資料です。「演習」の問題文は、マクロ経済学Ⅰの第6〜7週・第8週の講義資料と補足資料「短期の経済分析」（担当教員作成）から、出典を明記して掲載しています。講義スライドそのものは載せていません。内容の誤りに気づいたら<a href="https://docs.google.com/forms/d/e/1FAIpQLSdwVJ8YQkkqmm0nMkQXGhc0m8_0N110NVN-8zI1FuLh92K8gQ/viewform?usp=pp_url&amp;entry.236895665=%E3%83%9E%E3%82%AF%E3%83%AD%E7%B5%8C%E6%B8%88%E5%AD%A6&amp;entry.1078331318=Vol%202." target="_blank" rel="noopener">Googleフォーム</a>でお知らせください（科目と巻は入力済みです）。</p>
@@ -32,6 +32,7 @@
 <div class="st" data-ch="ch7"><a href="#ch7"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">第6〜7週②</span><span class="t">貨幣市場と IS-LM</span><span class="qq">練習問題①②③・補足の問2〜4</span></a></div>
 <div class="st" data-ch="ch8"><a href="#ch8"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">第8回</span><span class="t">AD-AS</span><span class="qq">確認問題・練習問題①②・補足の問5</span></a></div>
 <div class="st" data-ch="ch9"><a href="#ch9"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">第9回</span><span class="t">インフレとデフレ</span><span class="qq">用語中心。実質金利だけ計算</span></a></div>
+<div class="st" data-ch="ch10"><a href="#ch10"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">第10回</span><span class="t">国際収支と為替レート</span><span class="qq">金利平価・乗数を計算</span></a></div>
 <div class="st" data-ch="test"><a href="#test"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">確認</span><span class="t">本番形式の問題</span><span class="qq">全問自力で</span></a></div>
 </nav>
 <div class="prog"><span id="progTxt">0 / 0 完了</span><span class="bar"><span id="progBar"></span></span></div>
@@ -46,6 +47,7 @@
 <a href="#ch7" data-s="ch7">第6〜7週② 貨幣市場と IS-LM</a>
 <a href="#ch8" data-s="ch8">第8回 AD-AS</a>
 <a href="#ch9" data-s="ch9">第9回 インフレとデフレ</a>
+<a href="#ch10" data-s="ch10">第10回 国際収支と為替レート</a>
 <a href="#sheet" data-s="sheet">まとめ</a>
 <a href="#traps" data-s="traps">ひっかけ一覧</a>
 <a href="#drill" data-s="drill">練習問題の演習</a>
@@ -787,6 +789,147 @@
 <button class="donebtn" data-done="ch9" aria-pressed="false"><svg class="ic"><use href="#i-check"/></svg><span>この章を完了にする</span></button>
 </section>
 
+<!-- ===================== 第10週 ===================== -->
+<section class="ch" id="ch10">
+<span class="num">第10週　国際収支と為替レート</span>
+<h2>外国との取引を測り、為替レートの決まり方と金融政策の効果を考える</h2>
+<div class="tags"><span class="tag k">配布の練習問題はなし</span><span class="tag k">計算は 金利平価・乗数</span><span class="tag">目安 60分</span></div>
+<div class="syms"><span>この章の記号</span><a href="#c10-1"><i>NX</i>・<i>EX</i>・<i>IM</i></a><a href="#c10-2"><i>E</i>（為替レート）</a><a href="#c10-3"><i>r</i><sub>US</sub>（アメリカの金利）・<i>E</i><sub>e</sub>（期待為替レート）</a></div>
+
+<details class="recall"><summary><span aria-hidden="true">↩</span> 思い出す：金融政策と乗数</summary><div>
+<p>貨幣供給 <i>M</i> を増やす金融緩和は、金利 <i>r</i> を下げ、投資 <i>I</i> を増やす。45度線モデルでは、総需要が <i>Δ</i> だけ増えると均衡GDP は 1/(1 − <i>c</i>) 倍に増える。</p>
+<p class="go"><a class="jump" href="#c7-3">金融政策の節へ移動する →</a>　<a class="jump" href="#c6-4">乗数の節へ移動する →</a></p></div></details>
+
+<div class="must">
+<h4><svg class="ic"><use href="#i-pen"/></svg>手で計算できるようにする</h4>
+<ol>
+<li>経常収支 + 資本移転等収支 = 金融収支、<i>S</i> − <i>I</i> = <i>NX</i> を使って、足りない値を求める。</li>
+<li>円建ての為替レートで、円ベースの収益率を求める（円資産と、ドル資産の期待収益率の比較）。</li>
+<li>金利平価 <i>r</i> = <i>r</i><sub>US</sub> + (<i>E</i><sub>e</sub> − <i>E</i>)/<i>E</i> から、為替レート <i>E</i> を求める。</li>
+<li>開放経済の均衡GDP の変化 <i>ΔY</i> = (<i>ΔI</i> + <i>ΔNX</i>)/(1 − <i>c</i>) を計算する。</li>
+</ol>
+</div>
+<div class="must">
+<h4><svg class="ic"><use href="#i-target"/></svg>言葉で説明できるようにする</h4>
+<ol>
+<li>国際収支の3項目と、その関係。</li>
+<li>円高・円安、変動相場制・固定相場制、名目と実質の為替レート。</li>
+<li>金融緩和・金融引き締め、期待為替レートの変化で、為替レートがどちらに動くか。</li>
+</ol>
+</div>
+<div class="over">
+<h4><svg class="ic"><use href="#i-eye"/></svg>概要だけでよい</h4>
+<p>金融収支の内訳（直接投資・証券投資・金融派生商品・外貨準備・他投資）の細かい定義、日本の経常収支の推移。</p>
+</div>
+<div class="goal"><b>この節でやること</b>これまでは輸出入のない閉鎖経済を考えました。ここでは外国との取引がある開放経済を扱います。まず取引の記録（国際収支）を整理し、為替レートの意味と決まり方を見て、最後に金融政策が為替レートと GDP に与える効果を考えます。</div>
+
+<h3><svg class="ic"><use href="#i-book"/></svg>解説</h3>
+
+<h4 id="c10-1">1. 外国との取引を測る：国際収支</h4>
+<p>一定期間に、日本が外国と行った財・サービスやお金の受け取りと支払いを整理した統計が<span data-term="国際収支">国際収支</span>です。「収支」は受け取りと支払いの差額のことです。外国との取引は、内容に応じて次の3項目に分類されます。</p>
+<div class="scroll"><table>
+<thead><tr><th>項目</th><th>何の収支か</th><th>含まれるもの</th></tr></thead>
+<tbody>
+<tr><td><span data-term="経常収支">経常収支</span></td><td>財・サービスと所得の取引</td><td><span data-term="貿易・サービス収支">貿易・サービス収支</span>（輸出 − 輸入）＋<span data-term="所得収支">所得収支</span>（雇用者報酬、利子・配当などの<b>第一次所得</b>と、寄付・贈与などの対価を伴わない<b>第二次所得</b>）</td></tr>
+<tr><td><span data-term="資本移転等収支">資本移転等収支</span></td><td>対価を伴わない固定資産の提供・債務の免除</td><td>外国政府へのインフラ整備の援助、債務免除など</td></tr>
+<tr><td><span data-term="金融収支">金融収支</span></td><td>外国との資産の取引</td><td>日本の居住者による外国資産の取得額 − 外国の居住者による日本資産の取得額（直接投資、証券投資、金融派生商品、外貨準備、他投資）</td></tr>
+</tbody></table></div>
+<p>輸出とは、日本の居住者から外国の居住者（非居住者）へ財・サービスの所有権が移ること、輸入はその逆です。貿易・サービス収支は国民経済計算の純輸出 <i>NX</i> に対応します。</p>
+<div class="eq">経常収支 + 資本移転等収支 = 金融収支<span class="rd">3つの収支の間に、いつも成り立つ式（恒等式）です。<br>例：経常収支 +20、資本移転等収支 −2 なら、金融収支 = +20 − 2 = +18。</span></div>
+<p><b>なぜいつも成り立つ？</b>資本移転等収支と所得収支が 0 の場合に確かめます（このとき貿易・サービス収支 = 金融収支）。日本企業 A 社がアメリカ企業 B 社にコンピューターを輸出すると、貿易・サービス収支が増えます。代金が B 社から A 社の口座にドルで振り込まれると、日本の居住者が持つドル資産が増えるので、金融収支も同じ額だけ増えます。代金が円で払われる場合も、B 社の持つ円資産が減り、「外国の居住者による日本資産の取得額」が減るので、金融収支は同じ額だけ増えます。財・サービスの取引の裏には必ず代金の支払いがあるので、2つは常に等しくなります。</p>
+<div class="eq"><i>S</i> − <i>I</i> = <i>NX</i><span class="rd">支出面の GDP は <i>Y</i> = <i>C</i> + <i>I</i> + <i>G</i> + <i>NX</i>（<i>NX</i> = <i>EX</i> − <i>IM</i>。<i>EX</i> は輸出、<i>IM</i> は輸入）。<i>C</i> と <i>G</i> を左辺へ移すと <i>Y</i> − <i>C</i> − <i>G</i> = <i>I</i> + <i>NX</i>。左辺は貯蓄 <i>S</i> なので <i>S</i> = <i>I</i> + <i>NX</i>、つまり <i>S</i> − <i>I</i> = <i>NX</i>（貯蓄投資バランス式）。<br>例：<i>Y</i> = 100、<i>C</i> = 60、<i>G</i> = 20、<i>I</i> = 15 なら <i>S</i> = 100 − 60 − 20 = 20、<i>NX</i> = 20 − 15 = 5。</span></div>
+<p>国内の貯蓄 <i>S</i> から国内の投資 <i>I</i> を引いた残りは、外国への投資にまわっています。したがって <i>S</i> − <i>I</i> は金融収支と同じ考え方で、ここでも「貿易・サービス収支 = 金融収支」が確かめられます。<i>NX</i> がプラスのときは、国内の需要（<i>C</i> + <i>I</i> + <i>G</i>）が GDP より少なく、その差の分だけ財・サービスが外国へ出ていき、同時に金融収支もプラスで、その分だけ外国へ投資しています。<i>NX</i> がマイナスのときは逆です。</p>
+
+<h4 id="c10-2">2. 為替レートとは</h4>
+<p>ある国の通貨と別の国の通貨を交換するときの比率が<span data-term="為替レート">為替レート</span>です。外国通貨を売買する市場が<span data-term="外国為替市場">外国為替市場</span>で、銀行や中央銀行だけが参加するインターバンク市場と、企業や個人が金融機関を通じて売買する対顧客市場があります。ニュースで報じられるレートは、インターバンク市場のレートです。</p>
+<div class="scroll"><table>
+<thead><tr><th>制度</th><th>内容</th><th>例</th></tr></thead>
+<tbody>
+<tr><td><span data-term="変動相場制">変動相場制</span></td><td>通貨の需要と供給に応じて為替レートが変動する</td><td>円・ドル・ユーロ</td></tr>
+<tr><td><span data-term="固定相場制">固定相場制</span></td><td>通貨当局が決めた値に為替レートを固定する</td><td>マレーシアなど</td></tr>
+</tbody></table></div>
+<p>どちらの制度でも、通貨当局が為替レートに影響を与えるために外国為替市場で通貨を売買することを<span data-term="為替介入">為替介入</span>と言います（固定相場制では公定レートの維持のため、変動相場制では過度な変動を抑えるため）。また、ニュースや銀行で見る通貨同士の交換レートが<span data-term="名目為替レート">名目為替レート</span>で、2国の物価も考慮したものが<span data-term="実質為替レート">実質為替レート</span>です。以下では物価が一定の短期の経済を考え、単に為替レートと言えば名目為替レートを指します。</p>
+<p><b>表記</b>：日本の授業では円建て（外国通貨 1 単位が自国通貨で何単位か）を使い、<i>E</i>（円/ドル）と書きます。「1ドル = 100円」なら <i>E</i> = 100 です。</p>
+<div class="scroll"><table>
+<thead><tr><th><i>E</i> の変化</th><th>呼び方</th><th>意味</th></tr></thead>
+<tbody>
+<tr><td>100 → 90（下がる）</td><td><span data-term="円高">円高</span>・ドル安</td><td>1ドルを買うのに必要な円が減る。円の価値が上がる（円が増価）</td></tr>
+<tr><td>100 → 110（上がる）</td><td><span data-term="円安">円安</span>・ドル高</td><td>1ドルを買うのに必要な円が増える。円の価値が下がる（円が減価）</td></tr>
+</tbody></table></div>
+<aside class="col"><svg class="ic"><use href="#i-alert"/></svg><div><b class="ct">つまずきポイント：<i>E</i> が上がると円安</b><p>数字が大きくなるので「円が強くなった」と間違えがちです。<i>E</i> は「1ドルの値段（円）」なので、上がるのは<b>ドルが高くなる</b>こと＝円が安くなることです。</p></div></aside>
+
+<h4 id="c10-3">3. 為替レートの決まり方：金利平価</h4>
+<p>結論から言うと、為替レートは「円で運用したときの収益率」と「ドルで運用したときの円ベースの期待収益率」が等しくなるように決まります。</p>
+<p><b>円ベースの収益率の比べ方</b>：手持ちの 100 円を、1年間、①円の預金で運用するか、②ドルに替えてアメリカの預金で運用するかを比べます。日本の金利を <i>r</i>、アメリカの金利を <i>r</i><sub>US</sub>、いまの為替レートを <i>E</i>、1年後の予想（<span data-term="期待為替レート">期待為替レート</span>）を <i>E</i><sub>e</sub> とします。②は、為替レートが変わると、金利以外の損益が出ます。外国資産を持っていて為替レートの変化で生じる自国通貨ベースの利益が<span data-term="為替差益">為替差益</span>、損失が<span data-term="為替差損">為替差損</span>です。</p>
+<div class="ex">
+<div class="lab"><svg class="ic"><use href="#i-pen"/></svg>数値例（授業の例）</div>
+<div class="given">日本の金利 2%、アメリカの金利 5%、運用期間 1 年、いまの <i>E</i> = 100、期待為替レート <i>E</i><sub>e</sub> = 96。</div>
+<div class="step"><b class="k">1</b><p>円で運用：100 円 → 102 円。円ベースの収益率は <span class="str">2%</span>。</p></div>
+<div class="step"><b class="k">2</b><p>ドルで運用：100 円 ÷ 100 = 1 ドル。1 年後に 1 × 1.05 = 1.05 ドル。1 年後の予想レート 96 で円に戻すと 1.05 × 96 = 100.8 円。</p></div>
+<div class="step"><b class="k">3</b><p>円ベースの収益率は (100.8 − 100)/100 = 0.8%（授業では約 1%）。アメリカの金利 5% より低いのは、円高・ドル安が予想され、為替差損が出るため。この場合は円で運用するほうが得。</p></div>
+</div>
+<div class="eq">ドルの期待収益率 = (1 + <i>r</i><sub>US</sub>) × <i>E</i><sub>e</sub>/<i>E</i> − 1 ≈ <i>r</i><sub>US</sub> + (<i>E</i><sub>e</sub> − <i>E</i>)/<i>E</i><span class="rd">前半は「アメリカの金利」、後半の (<i>E</i><sub>e</sub> − <i>E</i>)/<i>E</i> は「為替レートの期待変化率」（為替差益の率）。金利も変化率も小さいとき、これらの積は 0 とみなせるので右の近似になります。<br>例：<i>r</i><sub>US</sub> = 5%、<i>E</i> = 100、<i>E</i><sub>e</sub> = 96 → 5% + (96 − 100)/100 = 1%。</span></div>
+<p>日本の金利 <i>r</i> と <i>r</i><sub>US</sub> は、それぞれの貨幣市場で決まるので一定とします。期待為替レート <i>E</i><sub>e</sub> も一定とします。すると、ドルの期待収益率は <i>E</i> が大きいほど小さくなる右下がりの線で、日本の金利は水平の線になります。</p>
+<figure class="fig" id="fv-parity">
+<svg viewBox="0 0 720 380" role="img" aria-label="金利平価。日本の金利とドルの期待収益率が等しくなる点で為替レートが決まる。金融緩和で日本の金利が下がると為替レートは上がり円安、期待為替レートが上がっても円安"><defs><marker id="ar-parity" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--ink)"/></marker></defs><text x="70.0" y="24.0" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600">金融緩和（日本の金利 <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">r</tspan> が 2% → 1%）</text><line x1="70.0" y1="284.0" x2="344.0" y2="284.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-parity)"/><line x1="70.0" y1="284.0" x2="70.0" y2="50.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-parity)"/><text x="344.0" y="304.0" text-anchor="end" style="font-size:13px;fill:var(--ink)">為替レート <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">E</tspan>（円/ドル）</text><text x="74.0" y="44.0" text-anchor="start" style="font-size:13px;fill:var(--ink)">収益率</text><polyline points="70.0,76.0 71.6,78.0 73.3,80.1 74.9,82.2 76.5,84.2 78.1,86.3 79.7,88.4 81.4,90.4 83.0,92.4 84.6,94.5 86.2,96.5 87.9,98.6 89.5,100.6 91.1,102.6 92.8,104.6 94.4,106.6 96.0,108.7 97.6,110.7 99.2,112.7 100.9,114.7 102.5,116.7 104.1,118.6 105.8,120.6 107.4,122.6 109.0,124.6 110.6,126.6 112.2,128.5 113.9,130.5 115.5,132.5 117.1,134.4 118.8,136.4 120.4,138.3 122.0,140.3 123.6,142.2 125.3,144.1 126.9,146.1 128.5,148.0 130.1,149.9 131.7,151.8 133.4,153.8 135.0,155.7 136.6,157.6 138.3,159.5 139.9,161.4 141.5,163.3 143.1,165.2 144.7,167.1 146.4,168.9 148.0,170.8 149.6,172.7 151.2,174.6 152.9,176.4 154.5,178.3 156.1,180.2 157.8,182.0 159.4,183.9 161.0,185.7 162.6,187.6 164.2,189.4 165.9,191.2 167.5,193.1 169.1,194.9 170.8,196.7 172.4,198.6 174.0,200.4 175.6,202.2 177.2,204.0 178.9,205.8 180.5,207.6 182.1,209.4 183.8,211.2 185.4,213.0 187.0,214.8 188.6,216.6 190.3,218.4 191.9,220.2 193.5,221.9 195.1,223.7 196.7,225.5 198.4,227.2 200.0,229.0 201.6,230.8 203.3,232.5 204.9,234.3 206.5,236.0 208.1,237.8 209.7,239.5 211.4,241.2 213.0,243.0 214.6,244.7 216.2,246.4 217.9,248.1 219.5,249.9 221.1,251.6 222.8,253.3 224.4,255.0 226.0,256.7 227.6,258.4 229.2,260.1 230.9,261.8 232.5,263.5 234.1,265.2 235.8,266.9 237.4,268.6 239.0,270.3 240.6,271.9 242.2,273.6 243.9,275.3 245.5,276.9 247.1,278.6 248.8,280.3 250.4,281.9 252.0,283.6" fill="none" stroke="var(--ink)" stroke-width="3"/><line x1="70.0" y1="210.7" x2="330.0" y2="210.7" stroke="var(--ink)" stroke-width="3"/><line x1="70.0" y1="229.0" x2="330.0" y2="229.0" stroke="var(--ink3)" stroke-width="2.5" stroke-dasharray="7 5"/><text x="330.0" y="202.7" text-anchor="end" style="font-size:13px;fill:var(--ink);font-weight:600">日本の金利 <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">r</tspan> = 2%</text><text x="330.0" y="245.0" text-anchor="end" style="font-size:13px;fill:var(--ink2)"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">r</tspan> = 1%（緩和後）</text><text x="84.0" y="73.2" text-anchor="start" style="font-size:13px;fill:var(--ink)">ドルの期待収益率</text><line x1="183.2" y1="210.7" x2="183.2" y2="284.0" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/><line x1="183.2" y1="210.7" x2="70.0" y2="210.7" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/><rect x="176.2" y="203.7" width="14" height="14" transform="rotate(45 183.2 210.7)" fill="var(--panel2)" stroke="var(--ink)" stroke-width="1.5"/><line x1="200.0" y1="229.0" x2="200.0" y2="284.0" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/><line x1="200.0" y1="229.0" x2="70.0" y2="229.0" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/><circle cx="200.0" cy="229.0" r="5" fill="var(--panel2)" stroke="var(--ink)" stroke-width="1.5"/><text x="175.2" y="320.0" text-anchor="end" style="font-size:13px;fill:var(--ink)">99.0</text><text x="206.0" y="320.0" text-anchor="start" style="font-size:13px;fill:var(--ink)">100</text><text x="173.2" y="200.7" text-anchor="end" style="font-size:13px;fill:var(--ink);font-weight:600"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">E</tspan>*</text><text x="330.0" y="137.3" text-anchor="end" style="font-size:13px;fill:var(--ink);font-weight:600"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">E</tspan> が上がる＝円安 →</text><text x="430.0" y="24.0" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600">期待為替レート <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">E</tspan><tspan dy="4" style="font-size:10px;font-family:'Source Serif 4',Georgia,serif;font-style:italic">e</tspan><tspan dy="-4"> </tspan> が 96 → 100</text><line x1="430.0" y1="284.0" x2="704.0" y2="284.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-parity)"/><line x1="430.0" y1="284.0" x2="430.0" y2="50.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-parity)"/><text x="704.0" y="304.0" text-anchor="end" style="font-size:13px;fill:var(--ink)">為替レート <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">E</tspan>（円/ドル）</text><text x="434.0" y="44.0" text-anchor="start" style="font-size:13px;fill:var(--ink)">収益率</text><polyline points="430.0,76.0 431.6,78.0 433.3,80.1 434.9,82.2 436.5,84.2 438.1,86.3 439.7,88.4 441.4,90.4 443.0,92.4 444.6,94.5 446.2,96.5 447.9,98.6 449.5,100.6 451.1,102.6 452.8,104.6 454.4,106.6 456.0,108.7 457.6,110.7 459.2,112.7 460.9,114.7 462.5,116.7 464.1,118.6 465.8,120.6 467.4,122.6 469.0,124.6 470.6,126.6 472.2,128.5 473.9,130.5 475.5,132.5 477.1,134.4 478.8,136.4 480.4,138.3 482.0,140.3 483.6,142.2 485.3,144.1 486.9,146.1 488.5,148.0 490.1,149.9 491.7,151.8 493.4,153.8 495.0,155.7 496.6,157.6 498.3,159.5 499.9,161.4 501.5,163.3 503.1,165.2 504.7,167.1 506.4,168.9 508.0,170.8 509.6,172.7 511.2,174.6 512.9,176.4 514.5,178.3 516.1,180.2 517.8,182.0 519.4,183.9 521.0,185.7 522.6,187.6 524.2,189.4 525.9,191.2 527.5,193.1 529.1,194.9 530.8,196.7 532.4,198.6 534.0,200.4 535.6,202.2 537.2,204.0 538.9,205.8 540.5,207.6 542.1,209.4 543.8,211.2 545.4,213.0 547.0,214.8 548.6,216.6 550.3,218.4 551.9,220.2 553.5,221.9 555.1,223.7 556.8,225.5 558.4,227.2 560.0,229.0 561.6,230.8 563.2,232.5 564.9,234.3 566.5,236.0 568.1,237.8 569.7,239.5 571.4,241.2 573.0,243.0 574.6,244.7 576.2,246.4 577.9,248.1 579.5,249.9 581.1,251.6 582.8,253.3 584.4,255.0 586.0,256.7 587.6,258.4 589.2,260.1 590.9,261.8 592.5,263.5 594.1,265.2 595.8,266.9 597.4,268.6 599.0,270.3 600.6,271.9 602.2,273.6 603.9,275.3 605.5,276.9 607.1,278.6 608.8,280.3 610.4,281.9 612.0,283.6" fill="none" stroke="var(--ink)" stroke-width="3"/><line x1="430.0" y1="210.7" x2="690.0" y2="210.7" stroke="var(--ink)" stroke-width="3"/><polyline points="483.6,65.3 485.3,67.3 486.9,69.3 488.5,71.3 490.1,73.3 491.7,75.3 493.4,77.3 495.0,79.3 496.6,81.3 498.3,83.2 499.9,85.2 501.5,87.2 503.1,89.2 504.7,91.1 506.4,93.1 508.0,95.1 509.6,97.0 511.2,99.0 512.9,100.9 514.5,102.9 516.1,104.8 517.8,106.7 519.4,108.7 521.0,110.6 522.6,112.5 524.2,114.4 525.9,116.3 527.5,118.3 529.1,120.2 530.8,122.1 532.4,124.0 534.0,125.9 535.6,127.7 537.2,129.6 538.9,131.5 540.5,133.4 542.1,135.3 543.8,137.1 545.4,139.0 547.0,140.9 548.6,142.7 550.3,144.6 551.9,146.5 553.5,148.3 555.1,150.2 556.8,152.0 558.4,153.8 560.0,155.7 561.6,157.5 563.2,159.3 564.9,161.2 566.5,163.0 568.1,164.8 569.7,166.6 571.4,168.4 573.0,170.2 574.6,172.0 576.2,173.8 577.9,175.6 579.5,177.4 581.1,179.2 582.8,181.0 584.4,182.8 586.0,184.5 587.6,186.3 589.2,188.1 590.9,189.9 592.5,191.6 594.1,193.4 595.8,195.1 597.4,196.9 599.0,198.6 600.6,200.4 602.2,202.1 603.9,203.9 605.5,205.6 607.1,207.3 608.8,209.1 610.4,210.8 612.0,212.5 613.6,214.2 615.3,216.0 616.9,217.7 618.5,219.4 620.1,221.1 621.8,222.8 623.4,224.5 625.0,226.2 626.6,227.9 628.2,229.6 629.9,231.2 631.5,232.9 633.1,234.6 634.7,236.3 636.4,238.0 638.0,239.6 639.6,241.3 641.2,243.0 642.9,244.6 644.5,246.3 646.1,247.9 647.8,249.6 649.4,251.2 651.0,252.9 652.6,254.5 654.2,256.2 655.9,257.8 657.5,259.4 659.1,261.1 660.8,262.7 662.4,264.3 664.0,265.9 665.6,267.6 667.2,269.2 668.9,270.8 670.5,272.4 672.1,274.0 673.8,275.6 675.4,277.2 677.0,278.8 678.6,280.4 680.3,282.0 681.9,283.6" fill="none" stroke="var(--ink3)" stroke-width="2.5" stroke-dasharray="7 5"/><text x="436.0" y="226.7" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">r</tspan> = 2%</text><text x="444.0" y="73.2" text-anchor="start" style="font-size:13px;fill:var(--ink)">ドルの期待収益率</text><line x1="543.2" y1="210.7" x2="543.2" y2="284.0" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/><line x1="543.2" y1="210.7" x2="430.0" y2="210.7" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/><rect x="536.2" y="203.7" width="14" height="14" transform="rotate(45 543.2 210.7)" fill="var(--panel2)" stroke="var(--ink)" stroke-width="1.5"/><line x1="610.3" y1="210.7" x2="610.3" y2="284.0" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/><line x1="610.3" y1="210.7" x2="430.0" y2="210.7" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/><circle cx="610.3" cy="210.7" r="5" fill="var(--panel2)" stroke="var(--ink)" stroke-width="1.5"/><text x="535.2" y="320.0" text-anchor="end" style="font-size:13px;fill:var(--ink)">99.0</text><text x="616.3" y="320.0" text-anchor="start" style="font-size:13px;fill:var(--ink)">103.1</text><text x="690.0" y="174.0" text-anchor="end" style="font-size:13px;fill:var(--ink);font-weight:600"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">E</tspan> が上がる＝円安 →</text><text x="535.6" y="91.5" text-anchor="start" style="font-size:13px;fill:var(--ink2)">点線：期待が上がった後</text></svg>
+<figcaption>横軸：為替レート <i>E</i>（円/ドル）、縦軸：収益率。右下がりの線がドルの期待収益率（<i>r</i><sub>US</sub> = 5%、<i>E</i><sub>e</sub> = 96）、水平の線が日本の金利 <i>r</i> = 2%。交点 <i>E</i><sup>*</sup> ≈ 99.0 で為替レートが決まる。左：金利が 1% に下がると交点は右へ動く（<i>E</i> = 100）。右：期待為替レートが上がると右下がりの線が上へ動き、<i>E</i> ≈ 103.1。</figcaption>
+</figure>
+<ul>
+<li><i>E</i> がこの交点より低いと、ドルの期待収益率が日本の金利を上回ります。円を売ってドルを買う動きが出て、円安（<i>E</i> が上がる）になります。</li>
+<li><i>E</i> が交点より高いと、ドルの期待収益率が日本の金利を下回ります。ドルを売って円を買う動きが出て、円高（<i>E</i> が下がる）になります。</li>
+</ul>
+<div class="eq"><i>r</i> = <i>r</i><sub>US</sub> + (<i>E</i><sub>e</sub> − <i>E</i><sup>*</sup>)/<i>E</i><sup>*</sup><span class="rd">これが<span data-term="金利平価">金利平価</span>の式です。この <i>E</i> では、円とドルのどちらで運用しても収益率が同じなので、これ以上通貨を交換する動きがなくなり、為替レートは均衡します。<br>例：<i>r</i> = 0.02、<i>r</i><sub>US</sub> = 0.05、<i>E</i><sub>e</sub> = 96 → 0.02 = 0.05 + (96 − <i>E</i>)/<i>E</i> → 96/<i>E</i> = 0.97 → <i>E</i><sup>*</sup> ≈ 98.97。</span></div>
+
+<h4 id="c10-4">4. 金融政策と為替レート・GDP</h4>
+<p><b>金融緩和</b>：貨幣供給を増やすと日本の金利 <i>r</i> が下がり、日本の金利の線が下へ動きます。円の収益率がドルの期待収益率より低くなって、円売り・ドル買いが進み、<i>E</i> は上がります（円安）。<b>金融引き締め</b>はその逆で、<i>r</i> が上がり、ドル売り・円買いが進んで円高になります。</p>
+<p><b>期待の変化</b>：将来の期待為替レート <i>E</i><sub>e</sub> が上がると、ドルの期待収益率の線が上へ動き、円売り・ドル買いが進んで <i>E</i> が上がります。<i>E</i><sub>e</sub> が下がると <i>E</i> は下がります。</p>
+<p><b>為替レートが純輸出を変える</b>：円安（<i>E</i> が上がる）になると、日本の品物のドルでの値段が下がります（<i>E</i> = 100 で 100 円の品物はアメリカで 1 ドル、<i>E</i> = 110 では 100/110 ≈ 0.91 ドル）。輸出が増えます。一方、輸入品の円での値段は上がるので輸入は減ります。よって <i>E</i> が上がると、純輸出 <i>NX</i> は増えます。</p>
+<p><b>開放経済での金融政策の効果</b>：総需要が <i>D</i> = <i>C</i> + <i>I</i> + <i>G</i> + <i>NX</i> になり、金融政策は2つの道筋で効きます。</p>
+<div class="scroll"><table>
+<thead><tr><th>道筋</th><th>金融緩和のとき</th></tr></thead>
+<tbody>
+<tr><td>金利 → 投資</td><td><i>r</i> ↓ → <i>I</i> ↑</td></tr>
+<tr><td>為替レート → 純輸出</td><td><i>r</i> ↓ → 円安（<i>E</i> ↑）→ <i>NX</i> ↑</td></tr>
+</tbody></table></div>
+<div class="eq"><i>ΔY</i> = (<i>ΔI</i> + <i>ΔNX</i>)/(1 − <i>c</i>)<span class="rd"><i>ΔI</i>、<i>ΔNX</i> は、金融政策による投資と純輸出の変化量。<i>c</i> は限界消費性向。総需要が <i>ΔI</i> + <i>ΔNX</i> だけ変わるので、乗数 1/(1 − <i>c</i>) 倍が GDP の変化。<br>例：<i>c</i> = 0.75、<i>ΔI</i> = 3、<i>ΔNX</i> = 2 → <i>ΔY</i> = 5/0.25 = 20。金融引き締めなら <i>ΔI</i>、<i>ΔNX</i> が負になり GDP は減る。</span></div>
+
+<h3><svg class="ic"><use href="#i-pen"/></svg>例題</h3>
+<div class="ex">
+<div class="lab"><svg class="ic"><use href="#i-pen"/></svg>例題10-1　国際収支の恒等式</div>
+<div class="given">貿易・サービス収支 +15、第一次所得収支 +12、第二次所得収支 −3、資本移転等収支 −2。金融収支はいくらか。</div>
+<div class="step"><b class="k">1</b><p>経常収支 = 貿易・サービス収支 + 所得収支 = 15 + (12 − 3) = <span class="str">24</span>。</p></div>
+<div class="step"><b class="k">2</b><p>金融収支 = 経常収支 + 資本移転等収支 = 24 + (−2) = <span class="str">22</span>。</p></div>
+<p class="why"><b>答えの意味</b>　金融収支 +22 は、日本の居住者が外国資産を、外国の居住者が持つ日本資産より 22 多く取得したこと。国全体として外国にお金を貸している（投資している）状態です。</p>
+</div>
+<div class="ex">
+<div class="lab"><svg class="ic"><use href="#i-pen"/></svg>例題10-2　金利平価で為替レートを求める</div>
+<div class="given">日本の金利 1%、アメリカの金利 4%、期待為替レート <i>E</i><sub>e</sub> = 102。(1) 均衡の <i>E</i>。(2) 日本が金融緩和して金利が 0.5% になったときの <i>E</i>。</div>
+<div class="step"><b class="k">1</b><p>(1) 0.01 = 0.04 + (102 − <i>E</i>)/<i>E</i>。(102 − <i>E</i>)/<i>E</i> = 102/<i>E</i> − 1 なので 0.01 = 0.04 + 102/<i>E</i> − 1 → 102/<i>E</i> = 0.97 → <i>E</i> = 102/0.97 ≈ <span class="str">105.15</span>。</p></div>
+<p class="why"><b>なぜ 102/<i>E</i> − 1 に変える？</b>　(102 − <i>E</i>)/<i>E</i> を分けると 102/<i>E</i> − <i>E</i>/<i>E</i> = 102/<i>E</i> − 1 になります。<i>E</i> が分母に 1 か所だけ残る形にすると、逆数を取るだけで <i>E</i> が求まります。</p>
+<div class="step"><b class="k">2</b><p>(2) 0.005 = 0.04 + 102/<i>E</i> − 1 → 102/<i>E</i> = 0.965 → <i>E</i> = 102/0.965 ≈ <span class="str">105.70</span>。</p></div>
+<p class="why"><b>答えの意味</b>　金利が 0.5% 下がると <i>E</i> は 105.15 から 105.70 へ上がった。円安の方向で、金融緩和の効果と一致します。</p>
+</div>
+
+<h3><svg class="ic"><use href="#i-target"/></svg>練習</h3>
+<div class="pr">
+<span class="lab">練習10-1　貯蓄投資バランスと乗数</span>
+<div class="given">(1) <i>Y</i> = 200、<i>C</i> = 120、<i>G</i> = 30、<i>I</i> = 40 の経済の <i>NX</i> と金融収支（資本移転等収支・所得収支は 0 とする）。(2) 限界消費性向 <i>c</i> = 0.6 のとき、金融緩和で投資が 4、純輸出が 6 増えた。均衡GDP の変化は。</div>
+<details><summary>答えと解き方</summary><div class="ans">
+<p>(1) <i>S</i> = <i>Y</i> − <i>C</i> − <i>G</i> = 200 − 120 − 30 = 50。<i>NX</i> = <i>S</i> − <i>I</i> = 50 − 40 = <span class="str">10</span>。金融収支 = 貿易・サービス収支 = <span class="str">10</span>。</p>
+<p>(2) <i>ΔY</i> = (4 + 6)/(1 − 0.6) = 10/0.4 = <span class="str">25</span>。</p>
+</div></details>
+</div>
+<div class="pr">
+<span class="lab">練習10-2　金利平価と期待の変化</span>
+<div class="given">日本の金利 2%、アメリカの金利 3%、期待為替レート <i>E</i><sub>e</sub> = 99。(1) 均衡の <i>E</i>。(2) 期待為替レートが 102 に上がったときの <i>E</i> と、円高・円安のどちらに動いたか。</div>
+<details><summary>答えと解き方</summary><div class="ans">
+<p>(1) 0.02 = 0.03 + 99/<i>E</i> − 1 → 99/<i>E</i> = 0.99 → <i>E</i> = <span class="str">100</span>。</p>
+<p>(2) 102/<i>E</i> = 0.99 → <i>E</i> = 102/0.99 ≈ <span class="str">103.03</span>。<i>E</i> が上がったので<span class="str">円安</span>。ドルの期待収益率が上がり、円売り・ドル買いが進むため。</p>
+</div></details>
+</div>
+<button class="donebtn" data-done="ch10" aria-pressed="false"><svg class="ic"><use href="#i-check"/></svg><span>この章を完了にする</span></button>
+</section>
+
 <!-- ===================== まとめ ===================== -->
 <section class="ch" id="sheet">
 <span class="num">まとめ</span>
@@ -804,6 +947,9 @@
 <tr><td>AD-AS 均衡</td><td>AS の <i>Y</i> を AD に代入して <i>P</i><sup>*</sup>、続いて <i>Y</i><sup>*</sup></td><td><a href="#c8-2">第8週</a></td></tr>
 <tr><td>完全雇用</td><td><i>Y</i> = <i>Y</i><sub>F</sub> を IS に入れて <i>r</i>、貨幣市場の式から <i>P</i></td><td><a href="#c8-3">第8週</a></td></tr>
 <tr><td>実質金利</td><td><i>r</i> ≈ <i>i</i> − <i>π</i><sup>e</sup></td><td><a href="#c9-2">第9週</a></td></tr>
+<tr><td>国際収支</td><td>経常収支 + 資本移転等収支 = 金融収支、<i>S</i> − <i>I</i> = <i>NX</i></td><td><a href="#c10-1">第10週</a></td></tr>
+<tr><td>金利平価</td><td><i>r</i> = <i>r</i><sub>US</sub> + (<i>E</i><sub>e</sub> − <i>E</i>)/<i>E</i> → <i>E</i> が決まる</td><td><a href="#c10-3">第10週</a></td></tr>
+<tr><td>開放経済の金融政策</td><td><i>ΔY</i> = (<i>ΔI</i> + <i>ΔNX</i>)/(1 − <i>c</i>)</td><td><a href="#c10-4">第10週</a></td></tr>
 </tbody></table></div>
 </section>
 
@@ -821,6 +967,8 @@
 <tr><td>完全雇用で <i>G</i> を増やすと GDP が増える</td><td>AS が垂直なので産出量は増やせない</td><td>物価だけが上がる</td></tr>
 <tr><td>コストプッシュで GDP は増える</td><td>AS が左へ動く</td><td>物価は上がり、GDP は減る（スタグフレーション）</td></tr>
 <tr><td>実質金利 = 名目金利 + インフレ率</td><td>符号が逆</td><td><i>r</i> ≈ <i>i</i> − <i>π</i><sup>e</sup></td></tr>
+<tr><td>金融緩和をすると円高になる</td><td>金利が下がり、円の収益率が下がる</td><td>円売り・ドル買いで円安（<i>E</i> が上がる）</td></tr>
+<tr><td><i>E</i> が 100 から 90 になるのは円安</td><td><i>E</i> は 1ドルの値段（円）</td><td>下がるのは円高</td></tr>
 <tr><td>金利が高いと投資が増える</td><td>金利は借入費用</td><td>投資は金利の減少関数</td></tr>
 </tbody></table></div>
 </section>
@@ -1064,6 +1212,18 @@
 <li><label><input type="checkbox"><span class="k">ウ</span><span>赤字国債は公共事業の財源として発行される</span><span class="exp"><span class="verd">誤り</span>公共事業の財源は建設国債。赤字国債は歳出の不足を埋めるもの。</span></label></li>
 <li><label><input type="checkbox"><span class="k">エ</span><span>国民負担率は租税負担率より必ず小さい</span><span class="exp"><span class="verd">誤り</span>社会保障負担も含むので、通常は大きい。</span></label></li>
 <li><label><input type="checkbox"><span class="k">オ</span><span>累進課税は、所得にかかわらず同じ税率をかける</span><span class="exp"><span class="verd">誤り</span>所得が増えると税率が上がる仕組み。</span></label></li>
+</ul>
+<div class="qbar"><button type="button" class="grade">採点</button><button type="button" class="sub reset">やり直す</button><span class="res" aria-live="polite"></span></div>
+</div>
+<div class="qz" data-q="7">
+<h3>問7</h3>
+<div class="given">国際収支と為替レートについて、正しいものをすべて選べ。</div>
+<ul class="opts">
+<li data-ok><label><input type="checkbox"><span class="k">ア</span><span>経常収支 + 資本移転等収支 = 金融収支 が常に成り立つ</span><span class="exp"><span class="verd">正しい</span>財・サービスの取引の裏には代金の支払い（資産の取引）があるため。→ <a href="#c10-1">国際収支</a></span></label></li>
+<li data-ok><label><input type="checkbox"><span class="k">イ</span><span><i>S</i> − <i>I</i> = <i>NX</i> が成り立つ</span><span class="exp"><span class="verd">正しい</span><i>Y</i> = <i>C</i> + <i>I</i> + <i>G</i> + <i>NX</i> を変形したもの。</span></label></li>
+<li data-ok><label><input type="checkbox"><span class="k">ウ</span><span>日本が金融緩和をすると、為替レートは円安の方向に動く</span><span class="exp"><span class="verd">正しい</span>金利が下がり、円売り・ドル買いが進む。→ <a href="#c10-4">金融政策と為替</a></span></label></li>
+<li><label><input type="checkbox"><span class="k">エ</span><span>為替レートが 100 円/ドルから 90 円/ドルになるのは円安である</span><span class="exp"><span class="verd">誤り</span>1ドルを買うのに必要な円が減るので円高。</span></label></li>
+<li><label><input type="checkbox"><span class="k">オ</span><span>期待為替レート <i>E</i><sub>e</sub> が上がると、現在の <i>E</i> は下がる</span><span class="exp"><span class="verd">誤り</span>ドルの期待収益率が上がり、円売り・ドル買いが進んで <i>E</i> は上がる。</span></label></li>
 </ul>
 <div class="qbar"><button type="button" class="grade">採点</button><button type="button" class="sub reset">やり直す</button><span class="res" aria-live="polite"></span></div>
 </div>
