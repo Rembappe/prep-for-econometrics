@@ -1,9 +1,9 @@
 {
-  "redirects": [
+  "routes": [
     {
-      "source": "/:path*",
-      "destination": "https://prep-for-econometrics.flick-tasks.workers.dev/:path*",
-      "permanent": false
+      "src": "/(.*)",
+      "status": 307,
+      "headers": { "Location": "https://prep-for-econometrics.flick-tasks.workers.dev/$1" }
     }
   ]
 }
