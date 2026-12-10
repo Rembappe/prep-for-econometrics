@@ -21,7 +21,7 @@ async def main():
     time.sleep(1)
     try:
         async with async_playwright() as p:
-            b = await p.chromium.launch()
+            b = await p.chromium.launch(executable_path=os.environ.get('PFT_CHROMIUM') or None)
             for w in (390, 1200):
                 pg = await b.new_page(viewport={'width': w, 'height': 900})
                 errs = []

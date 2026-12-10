@@ -7,7 +7,7 @@
 const crypto = require('crypto');
 
 // 書き込める掲示板。巻を足したらここにも1行足す
-const BOARDS = ['general', 'econometrics-vol1'];
+const BOARDS = ['general', 'econometrics-vol1', 'macroeconomics-vol2'];
 
 const MAX_BODY = 1000;
 const MAX_NICK = 20;
