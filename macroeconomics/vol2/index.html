@@ -1,0 +1,1100 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>マクロ経済学 vol.2 | Prep For Tests</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&family=Source+Serif+4:ital,wght@1,400;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/volume.css">
+<link rel="stylesheet" href="../../assets/board.css">
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body data-notes="macroeconomics-vol2">
+
+<header class="top">
+<div class="wrap">
+<nav class="crumbs" aria-label="現在地"><a href="../../">Prep For Tests</a><span aria-hidden="true">›</span><a href="../">マクロ経済学</a><span aria-hidden="true">›</span><span aria-current="page">vol.2</span></nav>
+<h1>マクロ経済学　第5〜9回の復習と練習問題対策</h1>
+<p class="lead">ゴールは、授業の練習問題（IS-LM と AD-AS の数式の問題）を自力で解けるようになることと、財政・国債・インフレに出てくる重要語彙を、自分の言葉で説明できるようになることです。最初の第0章で、第1〜4回から使う記号と考え方をつなぎ直します。そのあと各回を「解説 → 例題 → 練習」の順で進め、最後に補足資料と授業の練習問題を全部解きます。</p>
+<p class="note">※このサイトは、私的にテスト勉強のために作った教材を、参考として公開しているものです。実際のテストの出題範囲・傾向・難易度を保証するものではありません。このサイトで勉強した結果（テストの出来や点数など）について作成者は責任を負いかねますので、あくまで一つの学習補助としてお使いください。</p>
+<p class="note">※非公式・学生作成の資料です。「演習」の問題文は、マクロ経済学Ⅰの第6〜7週・第8週の講義資料と補足資料「短期の経済分析」（担当教員作成）から、出典を明記して掲載しています。講義スライドそのものは載せていません。内容の誤りに気づいたら<a href="https://docs.google.com/forms/d/e/1FAIpQLSdwVJ8YQkkqmm0nMkQXGhc0m8_0N110NVN-8zI1FuLh92K8gQ/viewform?usp=pp_url&amp;entry.236895665=%E3%83%9E%E3%82%AF%E3%83%AD%E7%B5%8C%E6%B8%88%E5%AD%A6&amp;entry.1078331318=Vol%202." target="_blank" rel="noopener">Googleフォーム</a>でお知らせください（科目と巻は入力済みです）。</p>
+<div class="meta">
+<span><svg class="ic"><use href="#i-hash"/></svg>点線の下線が付いた記号や用語は、タップ（クリック）すると意味が出ます</span>
+<span><svg class="ic"><use href="#i-alert"/></svg>つまずきやすい所には「ひとこと」を置いています</span>
+</div>
+<nav class="route" aria-label="学習の道筋">
+<div class="st" data-ch="ch0"><a href="#ch0"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">第0章</span><span class="t">記号と前提</span><span class="qq">第1〜4回の復習。全章の土台</span></a></div>
+<div class="st" data-ch="ch5"><a href="#ch5"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">第5回</span><span class="t">財政と国債</span><span class="qq">用語中心。債務の式だけ計算</span></a></div>
+<div class="st" data-ch="ch6"><a href="#ch6"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">第6〜7週①</span><span class="t">財市場と乗数</span><span class="qq">45度線モデル。演習の土台</span></a></div>
+<div class="st" data-ch="ch7"><a href="#ch7"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">第6〜7週②</span><span class="t">貨幣市場と IS-LM</span><span class="qq">練習問題①②③・補足の問2〜4</span></a></div>
+<div class="st" data-ch="ch8"><a href="#ch8"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">第8回</span><span class="t">AD-AS</span><span class="qq">確認問題・練習問題①②・補足の問5</span></a></div>
+<div class="st" data-ch="ch9"><a href="#ch9"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">第9回</span><span class="t">インフレとデフレ</span><span class="qq">用語中心。実質金利だけ計算</span></a></div>
+<div class="st" data-ch="test"><a href="#test"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">確認</span><span class="t">本番形式の問題</span><span class="qq">全問自力で</span></a></div>
+</nav>
+<div class="prog"><span id="progTxt">0 / 0 完了</span><span class="bar"><span id="progBar"></span></span></div>
+</div>
+</header>
+
+<div class="wrap layout">
+<nav class="toc" aria-label="目次">
+<a href="#ch0" data-s="ch0">第0章 記号と前提</a>
+<a href="#ch5" data-s="ch5">第5回 財政と国債</a>
+<a href="#ch6" data-s="ch6">第6〜7週① 財市場と乗数</a>
+<a href="#ch7" data-s="ch7">第6〜7週② 貨幣市場と IS-LM</a>
+<a href="#ch8" data-s="ch8">第8回 AD-AS</a>
+<a href="#ch9" data-s="ch9">第9回 インフレとデフレ</a>
+<a href="#sheet" data-s="sheet">まとめ</a>
+<a href="#traps" data-s="traps">ひっかけ一覧</a>
+<a href="#drill" data-s="drill">練習問題の演習</a>
+<a href="#test" data-s="test">本番形式</a>
+<a href="#qa" data-s="qa">質問・相談</a>
+</nav>
+<main>
+
+<!-- ===================== 第0章：前提と記号 ===================== -->
+<section class="ch" id="ch0">
+<span class="num">第0章　第1〜4回の復習</span>
+<h2>まず記号と言葉をそろえる</h2>
+<div class="tags"><span class="tag k">ここが分かれば後の話が読める</span><span class="tag">目安 30分</span></div>
+<p>第5回以降は、第1〜4回で習った GDP・貯蓄と投資・金利・貨幣・物価の話を「道具」として使います。この章では、その道具のうち<span class="str">この巻で実際に使う分だけ</span>を、高校の数学とつなげながら言い直します。第1〜4回を見ていなくても、この章だけで後の章が読めるようにしてあります。</p>
+
+<h3 id="s-gdp"><svg class="ic"><use href="#i-book"/></svg>0-1　GDP と総需要：<i>Y</i> = <i>C</i> + <i>I</i> + <i>G</i></h3>
+<p>GDP（国内総生産）は、一国で1年間に新しく作られたモノ・サービスの価値の合計です。この授業ではこれを <i>Y</i> と書きます（読み方は「ワイ」）。「何に使われたか」という<b>需要の側</b>から見ると、4つに分けられます。</p>
+<div class="scroll"><table>
+<thead><tr><th>記号</th><th>名前と意味</th><th>例</th></tr></thead>
+<tbody>
+<tr><td class="sym"><i>C</i></td><td>消費（consumption）。家計がモノ・サービスを買うこと。日本の GDP の約6割</td><td>食費、スマホ代</td></tr>
+<tr><td class="sym"><i>I</i></td><td>投資（investment）。企業が工場・機械・店舗などを新しく作ること。株を買うことではない</td><td>パン屋が新店舗を作る</td></tr>
+<tr><td class="sym"><i>G</i></td><td>政府支出。政府が道路や学校、公務員の給料などに使うお金</td><td>河川の改修工事</td></tr>
+<tr><td class="sym"><i>NX</i></td><td>純輸出（輸出 − 輸入）。海外との取引。この巻では海外との取引はないものとして <i>NX</i> = 0</td><td>—</td></tr>
+</tbody></table></div>
+<p>海外との取引がない（<i>NX</i> = 0）とすると、次の式になります。</p>
+<div class="eq"><i>Y</i> = <i>C</i> + <i>I</i> + <i>G</i><span class="rd">左辺 <i>Y</i>：生産された量（＝その分の所得）。右辺：家計・企業・政府が買った量の合計。<br>GDP は「生産」「所得」「支出」のどこから見ても同じ値になる（三面等価）ので、<i>Y</i> は<b>生産・所得・支出</b>のどれの意味でも使います。この巻では特に、<b>総所得</b>の意味で使う場面が多くなります。</span></div>
+<p>第6週以降では、買いたい量（需要）と作る量（生産）がずれる場合を考えるので、買いたい量を<span class="str">総需要 <i>D</i></span>（demand の頭文字）と別の文字で書きます。<i>D</i> = <i>C</i> + <i>I</i> + <i>G</i> です。</p>
+<p><b>名目と実質</b>：値段が上がっただけでも金額の合計は増えます。そこで、今年の値段で計った GDP を<span data-term="名目GDP">名目GDP</span>、基準の年の値段に固定して計った GDP を<span data-term="実質GDP">実質GDP</span>と呼んで区別します。モノの量の変化を見たいときは実質を使います。この巻の <i>Y</i> は、特に断らない限り実質GDP です。</p>
+
+<h3 id="s-sav"><svg class="ic"><use href="#i-book"/></svg>0-2　貯蓄と投資：<i>S</i> = <i>I</i></h3>
+<p>所得 <i>Y</i> から、消費 <i>C</i> と政府支出 <i>G</i> を引いた残りを、経済全体の<span class="str">貯蓄</span>と呼び、<i>S</i>（saving）と書きます。</p>
+<div class="eq"><i>S</i> = <i>Y</i> − <i>C</i> − <i>G</i>　　<i>Y</i> = <i>C</i> + <i>I</i> + <i>G</i> を移項すると　<i>Y</i> − <i>C</i> − <i>G</i> = <i>I</i>　　よって　<i>S</i> = <i>I</i><span class="rd">貯蓄 <i>S</i> は「使われなかった所得」＝金融市場に出る資金の供給。投資 <i>I</i> は企業が設備のために必要とする資金＝資金の需要。<i>S</i> = <i>I</i> は「資金の供給と需要が一致している」ことを表します。</span></div>
+<figure class="fig" id="fv-flow">
+<svg viewBox="0 0 720 260" role="img" aria-label="所得 Y が消費 C・政府支出 G・貯蓄 S に分かれ、貯蓄が金融市場を通じて投資 I になる流れ"><defs><marker id="ar-flow" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--ink)"/></marker></defs><rect x="16.0" y="96.0" width="120" height="64" rx="8" fill="none" stroke="var(--ink)" stroke-width="1.5"/><text x="76.0" y="124.0" text-anchor="middle" style="font-size:13px;fill:var(--ink)">所得 <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan></text><text x="76.0" y="144.0" text-anchor="middle" style="font-size:13px;fill:var(--ink3)">経済全体の総所得</text><rect x="216.0" y="16.0" width="140" height="56" rx="8" fill="none" stroke="var(--ink)" stroke-width="1.5"/><text x="286.0" y="49.0" text-anchor="middle" style="font-size:13px;fill:var(--ink)">消費 <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">C</tspan></text><rect x="216.0" y="96.0" width="140" height="56" rx="8" fill="none" stroke="var(--ink)" stroke-width="1.5"/><text x="286.0" y="129.0" text-anchor="middle" style="font-size:13px;fill:var(--ink)">政府支出 <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">G</tspan></text><rect x="216.0" y="176.0" width="140" height="64" rx="8" fill="var(--panel2)" stroke="var(--ink)" stroke-width="1.5"/><text x="286.0" y="204.0" text-anchor="middle" style="font-size:13px;fill:var(--ink)">貯蓄 <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">S</tspan></text><text x="286.0" y="224.0" text-anchor="middle" style="font-size:13px;fill:var(--ink3)"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">S</tspan> = <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan> − <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">C</tspan> − <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">G</tspan></text><line x1="136.0" y1="128.0" x2="214.0" y2="44.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-flow)"/><line x1="136.0" y1="128.0" x2="214.0" y2="124.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-flow)"/><line x1="136.0" y1="128.0" x2="214.0" y2="208.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-flow)"/><rect x="416.0" y="176.0" width="120" height="64" rx="8" fill="none" stroke="var(--ink)" stroke-width="1.5"/><text x="476.0" y="204.0" text-anchor="middle" style="font-size:13px;fill:var(--ink)">金融市場</text><text x="476.0" y="224.0" text-anchor="middle" style="font-size:13px;fill:var(--ink3)">貸し借りの場</text><rect x="588.0" y="176.0" width="120" height="64" rx="8" fill="none" stroke="var(--ink)" stroke-width="1.5"/><text x="648.0" y="204.0" text-anchor="middle" style="font-size:13px;fill:var(--ink)">投資 <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">I</tspan></text><text x="648.0" y="224.0" text-anchor="middle" style="font-size:13px;fill:var(--ink3)">企業の設備投資</text><line x1="356.0" y1="208.0" x2="414.0" y2="208.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-flow)"/><line x1="536.0" y1="208.0" x2="586.0" y2="208.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-flow)"/><text x="486.0" y="160.0" text-anchor="middle" style="font-size:13px;fill:var(--ink);font-weight:600"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">S</tspan> = <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">I</tspan></text><text x="486.0" y="142.0" text-anchor="middle" style="font-size:13px;fill:var(--ink3)">資金供給 = 資金需要</text><text x="416.0" y="60.0" text-anchor="start" style="font-size:13px;fill:var(--ink2)">使われなかった所得（余った資金）が</text><text x="416.0" y="80.0" text-anchor="start" style="font-size:13px;fill:var(--ink2)">金融市場に出て、企業の投資に使われる</text></svg>
+<figcaption>所得 <i>Y</i> の使い道。消費 <i>C</i> と政府支出 <i>G</i> に使われなかった分が貯蓄 <i>S</i> となり、金融市場を通って企業の投資 <i>I</i> になる。</figcaption>
+</figure>
+<p>政府が税 <i>T</i>（tax）を集めるとすると、貯蓄は「民間の貯蓄」と「政府の貯蓄」に分かれます。<i>Y</i> − <i>C</i> − <i>G</i> = (<i>Y</i> − <i>T</i> − <i>C</i>) + (<i>T</i> − <i>G</i>) と書き直せるからです。<i>Y</i> − <i>T</i> は税を引いたあとの所得で、<span class="str">可処分所得</span>と呼びます。<i>T</i> − <i>G</i> は政府の収入から支出を引いたもの（政府貯蓄）で、<i>G</i> が <i>T</i> より大きければ赤字です。第5回の財政の話は、この政府貯蓄の話です。</p>
+
+<h3 id="s-money"><svg class="ic"><use href="#i-book"/></svg>0-3　金利・貨幣・債券</h3>
+<div class="scroll"><table>
+<thead><tr><th>言葉・記号</th><th>意味</th><th>例</th></tr></thead>
+<tbody>
+<tr><td>金利（利子率）<i>r</i></td><td>お金を借りたときの利子が、元本（借りた金額）の何割か。年利で言うことが多い</td><td>100円借りて2円の利子なら 2% （<i>r</i> = 0.02）</td></tr>
+<tr><td>債券</td><td>将来の利払いと元本の返済を約束する証券。企業が出せば社債、政府が出せば<span data-term="国債">国債</span></td><td>国債を買う ＝ 国にお金を貸す</td></tr>
+<tr><td>貨幣供給量 <i>M</i></td><td>経済全体に出回る貨幣（現金＋預金）の量。中央銀行（日本銀行）が増やしたり減らしたりして決める。第6〜8週では、中央銀行が決めた一定の値として扱う</td><td><i>M</i> = 30 など</td></tr>
+<tr><td>流動性</td><td>どれだけすぐ支払いに使えるか。貨幣は最も流動性が高い</td><td>現金 ＞ 定期預金 ＞ 不動産</td></tr>
+<tr><td>機会費用</td><td>ある選択をしたために、あきらめた選択肢のうち最も価値が高いもの</td><td>貨幣を持つ費用 ＝ 債券なら得られた利子</td></tr>
+</tbody></table></div>
+<p><b>金利が「貨幣を持つ費用」になる理由</b>：現金のままだと利子は 0 です。債券や預金に替えれば利子が付くので、現金を持っている人は<span class="str">利子の分だけ得をし損ねている</span>ことになります（これが機会費用）。金利が高いほど、現金を持つ費用は大きくなります。第7週の貨幣需要の話では、この一文を使います。</p>
+<p><b>記号 <i>r</i> と <i>i</i> の使い分け</b>：第6〜8週では物価を一定としているので、金利は <i>r</i> だけで足ります。第9週では物価が変わるため、見かけの金利を<span class="str">名目金利 <i>i</i></span>、物価の上昇を差し引いた金利を<span class="str">実質金利 <i>r</i></span>と書き分けます。第5回の国債の金利は、そのまま銀行などで見る金利なので <i>i</i> と書きます。</p>
+
+<h3 id="s-cpi"><svg class="ic"><use href="#i-book"/></svg>0-4　物価指数とインフレ率</h3>
+<p>物価水準 <i>P</i> は、モノやサービスの値段の平均的な高さです。基準の年を 100 とした<span data-term="物価指数">物価指数</span>で表します（代表は消費者が買うモノの値段で作る消費者物価指数 CPI）。物価指数の変化率が<span class="str">インフレ率</span>です。</p>
+<div class="eq">インフレ率 = <span class="fr"><span>今年の物価指数 − 昨年の物価指数</span><span>昨年の物価指数</span></span> × 100<span class="rd">昨年からどれだけ増えたかを、昨年の値で割って割合にします。例：昨年 100、今年 102 なら (102 − 100)/100 × 100 = 2%。継続してプラスなら<span data-term="インフレーション">インフレーション</span>、継続してマイナスなら<span data-term="デフレーション">デフレーション</span>。</span></div>
+<p>また、名目GDP と実質GDP の比を<span data-term="GDPデフレーター">GDPデフレーター</span> = 名目GDP ÷ 実質GDP × 100 と呼び、これも物価指数の一つです。</p>
+
+<h3 id="s-math"><svg class="ic"><use href="#i-book"/></svg>0-5　数学の道具</h3>
+<p>この巻の計算は、次の5つの道具だけでできます。</p>
+<div class="step"><b class="k">1</b><p><b>一次関数と記号 <i>C</i>(<i>Y</i>)</b>：<i>C</i>(<i>Y</i>) = <i>a</i> + <i>cY</i> は「<i>Y</i> を入れると <i>C</i> が出てくる式」。<i>a</i> が切片（<i>Y</i> = 0 のときの値）、<i>c</i> が傾き（<i>Y</i> が 1 増えると <i>C</i> がいくつ増えるか）。高校の <i>y</i> = <i>ax</i> + <i>b</i> と同じです。</p></div>
+<div class="step"><b class="k">2</b><p><b>連立方程式</b>：未知数が 2 つ（たとえば <i>Y</i> と <i>r</i>）で式が 2 本あるときは、片方を消す（代入する）。例：<i>r</i> = 2 − 0.1<i>Y</i> と <i>r</i> = 0.1<i>Y</i> − 1 から、2 − 0.1<i>Y</i> = 0.1<i>Y</i> − 1 → 3 = 0.2<i>Y</i> → <i>Y</i> = 15、<i>r</i> = 0.5。</p></div>
+<div class="step"><b class="k">3</b><p><b>「<i>r</i> = の形に直す」</b>：<i>Y</i> と <i>r</i> の式を、グラフの縦軸 <i>r</i> について解く操作。両辺に同じことをして、<i>r</i> を左に 1 つだけ残します。例：0.5<i>Y</i> = 10 − 5<i>r</i> → 両辺に 5<i>r</i> を足して 0.5<i>Y</i> + 5<i>r</i> = 10 → 両辺から 0.5<i>Y</i> を引いて 5<i>r</i> = 10 − 0.5<i>Y</i> → 両辺を 5 で割って <i>r</i> = 2 − 0.1<i>Y</i>。</p></div>
+<div class="step"><b class="k">4</b><p><b>増加量 <i>Δ</i></b>（デルタ）：「増えた量」を表す記号。<i>ΔI</i> は <i>I</i> の増加量。投資が 5 から 7 に増えたなら <i>ΔI</i> = 2。減ったときは負の値になります。</p></div>
+<div class="step"><b class="k">5</b><p><b>等比数列の和</b>：<i>c</i> が 0 と 1 の間のとき、1 + <i>c</i> + <i>c</i>² + <i>c</i>³ + … = 1/(1 − <i>c</i>)。例：<i>c</i> = 0.5 なら 1 + 0.5 + 0.25 + 0.125 + … = 2。理由は第6〜7週①で確かめます。</p></div>
+<aside class="col"><svg class="ic"><use href="#i-alert"/></svg><div><b class="ct">つまずきポイント：増加関数と減少関数</b><p>「<i>x</i> が増えると <i>y</i> も増える」関数が<b>増加関数</b>（グラフは右上がり）、「<i>x</i> が増えると <i>y</i> は減る」関数が<b>減少関数</b>（右下がり）です。この巻では、投資 <i>I</i> は金利 <i>r</i> の減少関数、貨幣需要は金利の減少関数、GDP の増加関数、というように何度も出てきます。向きを間違えると、曲線が右に動くか左に動くかが逆になります。</p></div></aside>
+
+<h4>0-5 の小さな練習</h4>
+<div class="pr">
+<span class="lab">練習0-1</span>
+<div class="given">(1) 昨年の物価指数が 105、今年が 107.1 のときのインフレ率。(2) <i>C</i> = 20 + 0.6<i>Y</i> のとき、<i>Y</i> = 100 での <i>C</i>。(3) 0.4<i>Y</i> = 20 − 8<i>r</i> を <i>r</i> = の形に直せ。</div>
+<details><summary>答え</summary><div class="ans">
+<p>(1) (107.1 − 105)/105 × 100 = 2.1/105 × 100 = <span class="str">2%</span>。</p>
+<p>(2) <i>C</i> = 20 + 0.6 × 100 = 20 + 60 = <span class="str">80</span>。</p>
+<p>(3) 両辺に 8<i>r</i> を足して 0.4<i>Y</i> + 8<i>r</i> = 20、両辺から 0.4<i>Y</i> を引いて 8<i>r</i> = 20 − 0.4<i>Y</i>、両辺を 8 で割って <i>r</i> = <span class="str">2.5 − 0.05<i>Y</i></span>。</p>
+</div></details>
+</div>
+<button class="donebtn" data-done="ch0" aria-pressed="false"><svg class="ic"><use href="#i-check"/></svg><span>第0章を完了にする</span></button>
+</section>
+
+<!-- ===================== 第5回 ===================== -->
+<section class="ch" id="ch5">
+<span class="num">第5回　財政の仕組みと機能</span>
+<h2>政府は何のためにお金を集めて使い、国債はなぜ問題になるのか</h2>
+<div class="tags"><span class="tag k">重要語彙が中心</span><span class="tag">計算は債務の式だけ</span><span class="tag">目安 60分</span></div>
+<div class="syms"><span>この章の記号</span><a href="#s-sav"><i>T</i>・<i>G</i>（0-2）</a><a href="#s-money"><i>i</i>・国債（0-3）</a><a href="#s-math">増加率・等比（0-5）</a></div>
+
+<div class="must">
+<h4><svg class="ic"><use href="#i-pen"/></svg>説明できる・計算できるようにする</h4>
+<ol>
+<li>財政の3つの機能（資源配分の調整・不平等の是正・経済の安定化）を、それぞれ用語（市場の失敗、累進課税、ビルトイン・スタビライザー）で説明する。</li>
+<li>税の三原則（公平・中立・簡素）と、垂直的公平・水平的公平の違い。所得税・消費税・法人税がそれぞれ何を満たし何を満たさないか。</li>
+<li>国債の種類（建設国債・赤字国債）と、国債発行の良い点・悪い点。</li>
+<li>計算：今年末の債務 = (1 + 金利) × 昨年末の債務 − 基礎的財政収支。基礎的財政収支・財政収支・公債依存度の求め方。ドーマー条件（金利 ≤ 名目成長率）で債務GDP比率が増えるか減るかを判定する。</li>
+</ol>
+</div>
+<div class="over">
+<h4><svg class="ic"><use href="#i-eye"/></svg>概要だけでよい</h4>
+<p>統計の具体的な数字（歳出が何兆円、国債の保有者が何%など）、年金制度の細かい仕組み、予算の例外（継続費・繰り越し）、ラッファー曲線の頂点が実際は何%か。これらは「傾向」と「言葉の意味」が分かれば十分です。</p>
+</div>
+<div class="goal"><b>この節でやること</b>講義の流れ（財政の機能 → 予算 → 税制 → 国債 → 政府債務の累積）に沿って、用語を「何を指すか」「似た用語と何が違うか」で整理し、最後の債務の式で計算をひとつだけ手で行います。</div>
+
+<h3><svg class="ic"><use href="#i-book"/></svg>解説</h3>
+
+<h4 id="c5-1">1. 財政の3つの機能（講義 p.3〜8）</h4>
+<p>政府が支出をして、その財源のために税を集めたり借金をしたりする経済活動を<span data-term="財政">財政</span>と言います。政府は企業と違って利益を出すための組織ではないので、収入は税か借入（国債）で確保します。財政には3つの機能があります。</p>
+<div class="scroll"><table>
+<thead><tr><th>機能</th><th>何をする</th><th>キーワード</th></tr></thead>
+<tbody>
+<tr><td>① 資源配分の調整</td><td>市場に任せるとうまくいかない分野を、政府が支出や課税で補う</td><td><span data-term="資源配分">資源配分</span>、<span data-term="市場の失敗">市場の失敗</span>、<span data-term="外部性">外部性</span>、<span data-term="公共財">公共財</span></td></tr>
+<tr><td>② 不平等の是正</td><td>所得の差を、高所得者から低所得者への移転で縮める</td><td><span data-term="累進課税">累進課税</span>、<span data-term="所得の再分配">所得の再分配</span>、失業保険、生活保護</td></tr>
+<tr><td>③ 経済の安定化</td><td>景気の波を、政府の支出や税で小さくする</td><td><span data-term="財政政策">財政政策</span>、<span data-term="ビルトイン・スタビライザー">ビルトイン・スタビライザー</span></td></tr>
+</tbody></table></div>
+<p><b>① 資源配分</b>：経済学では、生産要素（労働・機械など）、お金、それで作られるモノ・サービスをまとめて<b>資源</b>と呼びます。資源がむだなく使われ、人々の満足が最大になっている状態を「効率的」と言います。ふつう市場は自然に効率的になりますが、そうならない場面が<b>市場の失敗</b>です。原因の例が、外部性（ある人の行動が、取引していない他人に影響を与えること。工場の排煙など）と、公共財（お金を払わない人を使わせないことも、使う人どうしで取り合いになることもない財。灯台や一般道路など）です。このとき政府が税や支出で資源配分を改善できることがあります。</p>
+<p><b>② 不平等の是正</b>：高い所得ほど高い税率をかける仕組みが累進課税、所得が高い人から低い人へお金が移ることが所得の再分配です。</p>
+<p><b>③ 経済の安定化</b>：不景気には家計も企業も先行きを悲観して消費・投資を減らします。そこで政府が支出を増やしたり減税したりして経済を下支えします。この「支出や税に関する政策」の総称が財政政策です（第6〜7週で、その効果を式で確かめます）。さらに、政策を決めなくても自動的に効く仕組みがあります。所得が減ると累進課税で所得税の負担が自動的に軽くなる、赤字の会社は法人税を払わなくてよい、といった性質で、これを<b>ビルトイン・スタビライザー</b>（自動安定化装置）と呼びます。</p>
+<aside class="col"><svg class="ic"><use href="#i-alert"/></svg><div><b class="ct">つまずきポイント：財政政策とビルトイン・スタビライザー</b><p>財政政策は「政府が意図して決める」もの（今年は公共事業を増やす、など）。ビルトイン・スタビライザーは「制度の仕組みのせいで勝手に働く」もの。どちらも景気を安定させる方向に働きますが、人の判断が入るかどうかが違います。</p></div></aside>
+
+<h4 id="c5-2">2. 政府の予算（講義 p.9〜16）</h4>
+<p>政府の1年の支出を<span data-term="歳出">歳出</span>、収入を<span data-term="歳入">歳入</span>と呼び、それを示した文書が予算です。国の基本的な予算が一般会計予算です。</p>
+<div class="scroll"><table>
+<thead><tr><th>言葉</th><th>意味</th></tr></thead>
+<tbody>
+<tr><td><span data-term="予算の単年度主義">予算の単年度主義</span></td><td>予算は原則として毎年作る。複数年度の予算を同時に決めない</td></tr>
+<tr><td><span data-term="会計年度独立の原則">会計年度独立の原則</span></td><td>その年度の歳出は、原則としてその年度の歳入でまかなう</td></tr>
+<tr><td><span data-term="本予算">本予算（当初予算）</span></td><td>年度のはじめに成立する、年1回の予算</td></tr>
+<tr><td><span data-term="補正予算">補正予算</span></td><td>自然災害や景気悪化など予想外のことに対応する追加の予算</td></tr>
+<tr><td><span data-term="暫定予算">暫定予算</span></td><td>本予算の審議が年度はじめに間に合わないとき、最低限の支出と収入だけを決めるつなぎの予算</td></tr>
+</tbody></table></div>
+<p><b>歳入と歳出の中身</b>：歳入の中心は税収（消費税・所得税・法人税）で、足りない分を<span data-term="公債金収入">公債金収入</span>（国債を発行して得る収入）で補います。歳出の中心は、政策の実行にかかる<b>政策的経費</b>と、過去に出した国債の利払い・元本返済にかかる<span data-term="国債費">国債費</span>です。政策的経費で最大なのが<span data-term="社会保障関係費">社会保障関係費</span>（年金・医療・介護）で、少子高齢化（65歳以上の人口の割合である高齢化率が上がること）で増え続けています。地方自治体への補助金（地方交付税交付金）や公共事業費も政策的経費に入ります。</p>
+<p><b>年金の2つの方式</b>：<span data-term="賦課方式">賦課方式</span>は、いま働いている世代から集めた保険料を、そのときの高齢者にすぐ給付する方式。<span data-term="積立方式">積立方式</span>は、集めた保険料を基金で運用して積み立て、その世代が高齢者になったときに給付する方式。日本は賦課方式に近く、少子高齢化で保険料だけでは足りないため、基礎年金の給付の2分の1は国庫（税）で負担しています。</p>
+<aside class="col"><svg class="ic"><use href="#i-bulb"/></svg><div><b class="ct">簡単に言うと</b><p>賦課方式は「いまの働き手が、いまの高齢者を支える」仕組み。働き手が減り高齢者が増えると、一人あたりの負担が重くなるか、税で補うしかなくなります。これが歳出が増え続けて国債に頼る理由の一つです。</p></div></aside>
+
+<h4 id="c5-3">3. 税制（講義 p.17〜30）</h4>
+<p><b>税の三原則</b>：税制が満たすべき原則として、「公平・中立・簡素」の3つがあります。</p>
+<div class="scroll"><table>
+<thead><tr><th>原則</th><th>意味</th><th>細かい区別</th></tr></thead>
+<tbody>
+<tr><td><span data-term="公平・中立・簡素">公平</span></td><td>できるだけ平等な形で税をかける</td><td><span data-term="垂直的公平">垂直的公平</span>：支払い能力が高い人ほど重く負担する。<span data-term="水平的公平">水平的公平</span>：支払い能力が同じなら同じ負担にする</td></tr>
+<tr><td>中立</td><td>家計や企業の経済活動をゆがめない（特定の人や品物だけを狙い撃ちにしない）</td><td>—</td></tr>
+<tr><td>簡素</td><td>納税者にとって分かりやすい</td><td>—</td></tr>
+</tbody></table></div>
+<p>誰に負担させるかの考え方も2つあります。政府のサービスから多くの便益を受ける人に多く負担させる<span data-term="応益負担">応益負担</span>の原則と、負担する能力が高い人に多く負担させる<span data-term="応能負担">応能負担</span>の原則です（「益」＝利益、「能」＝能力）。</p>
+
+<p><b>所得税</b>は給与・利子・配当などの所得全般にかかる税です。<span class="str">累進課税</span>なので、垂直的公平を満たしています。ただし、累進が強すぎると高所得者の働く意欲を下げて経済に悪影響を与える（中立に反する）という批判があり、職業によって所得の把握のされ方に差が出るので水平的公平を満たさないという指摘もあります。</p>
+<aside class="col"><svg class="ic"><use href="#i-calc"/></svg><div><b class="ct">具体例で確かめる：累進課税の「その部分にだけ」</b><p>累進課税の税率は、所得全体にかかるのではなく、<b>段階ごとの部分にだけ</b>かかります。例：税率が「500万円までの部分は10%、それを超えた部分は20%」だとして、所得が 800 万円なら、500 × 0.1 + (800 − 500) × 0.2 = 50 + 60 = 110 万円。所得全体に対する負担率は 110/800 = 13.75%。所得が増えるほど、この負担率が大きくなっていきます。日本では所得区分が7段階あり、課税対象所得のうち 4000 万円を超える部分にかかる 45%（2025年時点）が<span data-term="最高税率">最高税率</span>です。数字は例です。</p></div></aside>
+<p>所得の不平等の度合いを表す指標が<span data-term="ジニ係数">ジニ係数</span>です。0〜1 の値をとり、全員の所得が同じなら 0、1人がすべての所得を独占していれば 1 です。再分配の前のジニ係数は上昇傾向にありますが、税と社会保障による再分配の後の値はあまり変わっておらず、再分配政策は働いていると言えます。</p>
+
+<p><b>消費税</b>は消費にかかる税です。同じ金額を消費する人は、所得に関係なくほぼ同じ額を払うので<b>水平的公平</b>は満たします。一方で、<span data-term="逆進性">逆進性</span>（所得に対する負担の割合が、低所得者ほど高くなる性質）があるので、<b>垂直的公平は満たしません</b>。</p>
+<aside class="col"><svg class="ic"><use href="#i-calc"/></svg><div><b class="ct">具体例で確かめる：なぜ逆進的なのか（数字は例）</b><p>消費税率 10%。年の可処分所得が 200 万円の人は 180 万円（所得の90%）を消費し、1000 万円の人は 600 万円（所得の60%）を消費するとします。</p><p>消費税は 180 × 0.1 = 18 万円と 600 × 0.1 = 60 万円。所得に占める負担の割合は 18/200 = 9% と 60/1000 = 6%。金額は高所得者のほうが多いのに、所得に対する割合は低所得者のほうが高くなります。<span class="str">高所得者ほど、所得のうち消費に使わず貯蓄に回す割合が大きい</span>（平均消費性向が低い）からです。</p></div></aside>
+<p>この逆進性をやわらげるため、日本もヨーロッパも、食料品など生活必需品の税率を下げる<span data-term="軽減税率">軽減税率</span>を導入しています（日本は原則 10%、食料品などは 8%）。ただし、高所得者も恩恵を受けるという批判があります。</p>
+<p><b>税率を上げれば税収が増えるとは限らない</b>：税込みの価格が上がると消費が減るからです。税率を横軸、税収を縦軸にとった曲線が<span data-term="ラッファー曲線">ラッファー曲線</span>で、「税収を最大にする税率が存在し、それを超えて上げると税収が減る（逆U字）」という主張を表します。</p>
+<aside class="col"><svg class="ic"><use href="#i-calc"/></svg><div><b class="ct">具体例で確かめる（数字は例）</b><p>税率 10% のとき、課税される消費が 200 兆円なら税収は 200 × 0.1 = 20 兆円。税率を 20% に上げたら、税込み価格が上がって消費が 80 兆円まで減ったとすると、税収は 80 × 0.2 = 16 兆円で、<b>税率を倍にしたのに税収は減ります</b>。</p></div></aside>
+<figure class="fig" id="fv-laffer">
+<svg viewBox="0 0 720 300" role="img" aria-label="ラッファー曲線：税率を上げると、ある税率までは税収が増え、それを超えると税収が減る逆U字"><defs><marker id="ar-laffer" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--ink)"/></marker></defs><line x1="80.0" y1="250.0" x2="574.0" y2="250.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-laffer)"/><line x1="80.0" y1="250.0" x2="80.0" y2="16.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-laffer)"/><text x="574.0" y="270.0" text-anchor="end" style="font-size:13px;fill:var(--ink)">税率</text><text x="84.0" y="10.0" text-anchor="start" style="font-size:13px;fill:var(--ink)">税収</text><polyline points="80.0,250.0 84.8,243.6 89.6,237.4 94.4,231.5 99.2,225.7 104.0,220.0 108.8,214.6 113.6,209.4 118.4,204.3 123.2,199.4 128.0,194.8 132.8,190.2 137.6,185.9 142.4,181.7 147.2,177.8 152.0,173.9 156.8,170.3 161.6,166.8 166.4,163.5 171.2,160.4 176.0,157.4 180.8,154.6 185.6,151.9 190.4,149.4 195.2,147.1 200.0,144.9 204.8,142.9 209.6,141.0 214.4,139.3 219.2,137.7 224.0,136.3 228.8,135.0 233.6,133.9 238.4,132.9 243.2,132.0 248.0,131.3 252.8,130.7 257.6,130.3 262.4,130.0 267.2,129.8 272.0,129.7 276.8,129.8 281.6,130.0 286.4,130.3 291.2,130.7 296.0,131.2 300.8,131.9 305.6,132.7 310.4,133.5 315.2,134.5 320.0,135.6 324.8,136.8 329.6,138.1 334.4,139.5 339.2,141.0 344.0,142.6 348.8,144.2 353.6,146.0 358.4,147.8 363.2,149.8 368.0,151.8 372.8,153.9 377.6,156.0 382.4,158.3 387.2,160.6 392.0,162.9 396.8,165.3 401.6,167.8 406.4,170.4 411.2,172.9 416.0,175.6 420.8,178.3 425.6,181.0 430.4,183.7 435.2,186.5 440.0,189.3 444.8,192.2 449.6,195.0 454.4,197.9 459.2,200.8 464.0,203.7 468.8,206.6 473.6,209.5 478.4,212.4 483.2,215.2 488.0,218.0 492.8,220.9 497.6,223.6 502.4,226.3 507.2,229.0 512.0,231.6 516.8,234.1 521.6,236.5 526.4,238.9 531.2,241.1 536.0,243.1 540.8,245.0 545.6,246.7 550.4,248.2 555.2,249.4 560.0,250.0" fill="none" stroke="var(--ink)" stroke-width="3"/><line x1="272.0" y1="129.7" x2="272.0" y2="250.0" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/><circle cx="272.0" cy="129.7" r="5" fill="var(--panel2)" stroke="var(--ink)" stroke-width="1.5"/><text x="272.0" y="286.0" text-anchor="middle" style="font-size:13px;fill:var(--ink);font-weight:600">税収が最大になる税率</text><text x="89.6" y="159.4" text-anchor="start" style="font-size:13px;fill:var(--ink2)">この範囲では</text><text x="89.6" y="177.4" text-anchor="start" style="font-size:13px;fill:var(--ink)">税率↑ → 税収↑</text><text x="377.6" y="120.6" text-anchor="start" style="font-size:13px;fill:var(--ink2)">この範囲では</text><text x="377.6" y="138.6" text-anchor="start" style="font-size:13px;fill:var(--ink)">税率↑ → 税収↓</text><text x="377.6" y="158.6" text-anchor="start" style="font-size:13px;fill:var(--ink3)">（税込価格が上がり消費が減る分が大きい）</text></svg>
+<figcaption>横軸：税率、縦軸：税収。頂点より左では税率を上げると税収が増え、右では上げるほど税収が減る。頂点が実際に何%かは、この図では示していない（形だけを見る図）。</figcaption>
+</figure>
+<p><b>法人税</b>は、法人（法律で権限が与えられた組織。企業が代表例）の利益にかかる税です。法人税が高いと企業が税率の低い国へ移り、国内の雇用が失われるおそれがあるため、各国は法人税率を引き下げる傾向にあります。しかし引き下げ競争が過熱すると各国の財政が悪化するので、主要国（G20）は 2021 年に「法人税率の下限を 15%とし、それ以上の引き下げは行わない」ことで合意しました。</p>
+<p><b>税の負担の大きさを表す2つの指標</b>：<span data-term="租税負担率">租税負担率</span>は、税の負担額が国民所得に占める割合。<span data-term="国民負担率">国民負担率</span>は、<span class="str">租税負担と社会保障負担（年金保険料など）の合計</span>が国民所得に占める割合です。国民負担率のほうが、社会保障の分だけ大きくなります。</p>
+<div class="scroll"><table>
+<thead><tr><th>税</th><th>水平的公平</th><th>垂直的公平</th><th>よく言われる問題</th></tr></thead>
+<tbody>
+<tr><td>所得税</td><td>満たさないという指摘あり</td><td>満たす（累進課税）</td><td>累進が強すぎると働く意欲を下げる（中立に反する）</td></tr>
+<tr><td>消費税</td><td>満たす</td><td>満たさない（逆進性）</td><td>低所得者の負担が重い → 軽減税率</td></tr>
+<tr><td>法人税</td><td>—</td><td>—</td><td>高いと企業が海外へ移る。引き下げ競争で各国の財政が悪化</td></tr>
+</tbody></table></div>
+
+<h4 id="c5-4">4. 国債（講義 p.31〜37）</h4>
+<p><span data-term="国債">国債</span>は、国が財源をまかなうために発行する債券です。<b>目的</b>による分類と、<b>償還までの期間</b>（お金を返す約束の日までの期間）による分類があります。</p>
+<div class="scroll"><table>
+<thead><tr><th>分け方</th><th>種類</th><th>意味</th></tr></thead>
+<tbody>
+<tr><td rowspan="2">目的</td><td><span data-term="建設国債">建設国債</span></td><td>公共事業の財源のために出す。財政法は国債の発行を原則禁止しているが、このただし書きで認められている（恩恵が将来世代まで及ぶため）</td></tr>
+<tr><td><span data-term="赤字国債">赤字国債（特例国債）</span></td><td>公務員の給与など日常的な支出の財源のために出す。出すには毎年新しい法律が必要だが、日本では常態化している</td></tr>
+<tr><td rowspan="2">償還までの期間</td><td>超長期 ＞ 長期 ＞ 中期 ＞ 短期</td><td>10年超 ＞ 5年超〜10年 ＞ 1年超〜5年以内 ＞ 1年以内</td></tr>
+<tr><td>新規発行の10年国債の利回り</td><td>日本の長期金利の代表的な指標。住宅ローンなど他の金利に大きく影響する</td></tr>
+</tbody></table></div>
+<p><b>国債発行の良い点</b>は2つあります。(1) <span class="str">世代間の公平</span>：河川改修のように利益が将来世代にも及ぶ事業の費用を、完成時の現役世代だけが税で負担するのは不公平です。国債で一部をまかない、将来の返済のための増税で将来世代にも負担してもらえば、利益を受ける世代みんなで費用を分けることになります。(2) <span class="str">不景気に増税や支出削減をしなくて済む</span>：不景気で税収が減ったとき、国債を出さないなら増税か支出削減しかなく、どちらも景気をさらに悪くします。不景気に国債を出し、好景気で税収が増えたときに返すほうが、人々の負担が小さい場合があります。</p>
+<p><b>国債は単なる借金ではない</b>：企業の社債は将来返さなければならない借金ですが、国債をすべて日本人が持っていて、増税で返すとすると、増税される人の可処分所得は減る一方、返済を受け取る国債の持ち主（これも日本人）の可処分所得は増えます。国全体で見れば、返済は納税者から国債保有者への<b>お金の移動</b>にすぎず、国内の総所得が減るわけではありません。</p>
+<p><b>それでも国債には問題がある</b>：</p>
+<div class="step"><b class="k">1</b><p><b>民間投資の減少</b>：国債を買う資金は主に家計などの貯蓄です。国債がなければ、その貯蓄は企業への融資に回って設備投資になったかもしれません。国債に資金が流れるぶん、企業に流れる資金が減って投資が減ります。</p></div>
+<div class="step"><b class="k">2</b><p><b>財政の硬直化</b>：国債が増えると、利払いと償還の費用（国債費）が歳出に占める割合が増え、政策的経費に回せるお金が減ります。</p></div>
+<div class="step"><b class="k">3</b><p><b>将来世代への負担の先送り</b>：国債を買う世代と、あとで増税される世代が違うと、負担が先送りされます。将来世代の人口が減る日本では、特に深刻です。</p></div>
+
+<h4 id="c5-5">5. 政府債務の累積（講義 p.38〜47）</h4>
+<p>国債にどのくらい頼っているかを表す指標がいくつかあります。</p>
+<div class="scroll"><table>
+<thead><tr><th>指標</th><th>式</th><th>何を表す</th></tr></thead>
+<tbody>
+<tr><td><span data-term="基礎的財政収支">基礎的財政収支</span>（プライマリー・バランス）<i>PB</i></td><td>税収 + その他収入 − 政策的経費</td><td>政策的経費を、国債に頼らない収入でどれだけまかなえているか。正なら黒字、負なら赤字</td></tr>
+<tr><td><span data-term="財政収支">財政収支</span></td><td><i>PB</i> − 国債の利払費</td><td>政策的経費と利払費の両方を、公債金収入以外でどれだけまかなえているか</td></tr>
+<tr><td><span data-term="公債依存度">公債依存度</span></td><td>公債金収入 ÷ 歳入</td><td>歳入のうち何割を国債に頼っているか。高いほど税収が足りない（2024年時点で約25%）</td></tr>
+</tbody></table></div>
+<p>国の借金は国債だけでなく、地方自治体の債券（地方債）や社会保障部門の債務もあります。中央・地方政府の債務に社会保障部門の債務を加えた合計を<span data-term="一般政府債務">一般政府債務</span>と呼びます。国債の発行残高は 2024 年で約 1080 兆円、保有者の内訳は日銀が約44%、保険会社が約18%、海外が約12%です（この数字は覚えなくて大丈夫です）。</p>
+
+<p><b>債務は毎年どう増減するか</b>。何のために：「今年は借金がいくら増えるか」を、金利と基礎的財政収支だけで計算できるようにするためです。簡単のため、政府の債務が償還期間1年の国債だけだとします。すると、昨年末に出した国債は今年すべて返す（元本）ことになり、利子は昨年末の債務の総額にかかります。</p>
+<div class="eq"><i>B<sub>t</sub></i> = (1 + <i>i</i>) × <i>B<sub>t−1</sub></i> − <i>PB</i><span class="rd"><i>B<sub>t</sub></i>：今年度末の政府債務残高。<i>B<sub>t−1</sub></i>：昨年度末の政府債務残高（<i>t</i> は年を表す番号）。<i>i</i>：金利。<i>PB</i>：今年の基礎的財政収支（税収 − 政策的経費）。<br>読み方：「(1 + 金利) × 昨年の債務」は、昨年の債務に今年の利子を足した、返さなければならない総額。そこから、今年の税収のうち政策に使い残した額（<i>PB</i>）で返せる分を引いたものが、返しきれずに新しく国債を出す額（今年度末の債務）です。</span></div>
+<div class="ex">
+<div class="lab"><svg class="ic"><use href="#i-pen"/></svg>例題5-1　債務の更新（講義の数字）</div>
+<div class="given">税収が毎年 30 兆円、その他収入は 0、政策的経費が 25 兆円、金利が 20%、昨年末の国債発行総額が 10 兆円。今年末の債務は何兆円か。さらに来年・再来年も同じ条件が続いたら、債務はどう動くか。</div>
+<div class="step"><b class="k">1</b><p>基礎的財政収支：<i>PB</i> = 30 + 0 − 25 = 5 兆円。</p></div>
+<div class="step"><b class="k">2</b><p>今年の返済額（国債費）：元本 10 + 利子 10 × 0.2 = 2 → 12 兆円。式の (1 + 0.2) × 10 = 12 と同じ。</p></div>
+<div class="step"><b class="k">3</b><p>使い残した 5 兆円で返しても、12 − 5 = 7 兆円が足りないので、新しく 7 兆円の国債を出す。<i>B<sub>t</sub></i> = 1.2 × 10 − 5 = <span class="str">7 兆円</span>。</p></div>
+<div class="step"><b class="k">4</b><p>来年：1.2 × 7 − 5 = 3.4 兆円。再来年：1.2 × 3.4 − 5 = −0.92 兆円。負になるのは、返し終えてなお 0.92 兆円の余りが出るという意味で、債務は 0 になる。<span class="dim">PB が黒字（+5）で、債務が小さいうちは利子が小さいので、黒字を返済に回すと債務が減っていく。</span></p></div>
+</div>
+<div class="ex">
+<div class="lab"><svg class="ic"><use href="#i-pen"/></svg>例題5-2　基礎的財政収支・財政収支・公債依存度（数字は例）</div>
+<div class="given">税収 60 兆円、その他収入 5 兆円、政策的経費 70 兆円、利払費 10 兆円、元本の償還費 20 兆円とする（国債費 = 利払費 + 償還費 = 30 兆円）。歳出は政策的経費と国債費の合計とし、歳入は税収 + その他収入 + 公債金収入。<i>PB</i>・財政収支・公債依存度を求めよ。</div>
+<div class="step"><b class="k">1</b><p><i>PB</i> = 税収 + その他収入 − 政策的経費 = 60 + 5 − 70 = <span class="str">−5 兆円</span>（赤字）。</p></div>
+<div class="step"><b class="k">2</b><p>財政収支 = <i>PB</i> − 利払費 = −5 − 10 = <span class="str">−15 兆円</span>。<span class="dim">利払費まで入れたぶん、赤字が大きく見える。</span></p></div>
+<div class="step"><b class="k">3</b><p>歳出 = 70 + 30 = 100 兆円。歳入のうち税収等は 65 なので、公債金収入 = 100 − 65 = 35 兆円。公債依存度 = 35/100 = <span class="str">35%</span>。</p></div>
+</div>
+<aside class="col"><svg class="ic"><use href="#i-alert"/></svg><div><b class="ct">つまずきポイント：PB には利払費が入らない</b><p>基礎的財政収支（PB）は、<b>政策的経費だけ</b>を対象にし、過去の借金の利払い・返済（国債費）は入れません。国債費まで含めた収支が財政収支（利払費だけ引く）です。PB が 0 でも、利払費の分だけ債務は増えます。</p></div></aside>
+
+<p><b>債務GDP比率</b>：政府が返せるかどうかを判断するには、債務の額そのものではなく、<span data-term="債務GDP比率">債務GDP比率</span> = 政府債務残高 ÷ 国内総生産 を見ます。債務が大きくても GDP（返済の元手になる国全体の所得）が大きければ返しやすいからです。この比率が増え続けると、国民の所得を全部返済に回しても完済できない事態に近づきます。</p>
+<p><b>比率が増えない条件</b>：簡単のため、基礎的財政収支が 0（税収 = 政策的経費）とします。すると債務は金利の分だけ増えるので <i>B<sub>t</sub></i> = (1 + <i>i</i>)<i>B<sub>t−1</sub></i>。GDP が毎年 <i>g</i>（名目成長率）の割合で増えるなら、<i>Y<sub>t</sub></i> = (1 + <i>g</i>)<i>Y<sub>t−1</sub></i> です。</p>
+<div class="eq"><span class="fr"><span><i>B<sub>t</sub></i></span><span><i>Y<sub>t</sub></i></span></span> = <span class="fr"><span>1 + <i>i</i></span><span>1 + <i>g</i></span></span> × <span class="fr"><span><i>B<sub>t−1</sub></i></span><span><i>Y<sub>t−1</sub></i></span></span><span class="rd">左辺：今年の債務GDP比率。右辺：昨年の比率に (1 + 金利)/(1 + 成長率) を掛けたもの。<br>この倍率が 1 以下、つまり金利 <i>i</i> が成長率 <i>g</i> 以下なら比率は増えず、1 より大きければ（<i>i</i> ＞ <i>g</i>）毎年増え続けます。</span></div>
+<p>これが<span data-term="ドーマー条件">ドーマー条件</span>（最初に提唱した経済学者の名前から）で、<b>債務が返せる条件は 金利 ≤ 名目経済成長率</b>です。授業では、基礎的財政収支がゼロでないときも成り立つ条件として紹介されています（その細かい議論は概要だけで構いません）。金利は通常マイナスにならないので、条件が成り立つには名目GDP がプラスで成長している必要があります。</p>
+<figure class="fig" id="fv-domar">
+<svg viewBox="0 0 720 330" role="img" aria-label="債務GDP比率が最初200%のとき、金利が成長率より高いと比率は増え続け、低いと下がる（基礎的財政収支ゼロの場合）"><defs><marker id="ar-domar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--ink)"/></marker></defs><line x1="80.0" y1="280.0" x2="574.0" y2="280.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-domar)"/><line x1="80.0" y1="280.0" x2="80.0" y2="16.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-domar)"/><text x="574.0" y="300.0" text-anchor="end" style="font-size:13px;fill:var(--ink)">年数</text><text x="84.0" y="10.0" text-anchor="start" style="font-size:13px;fill:var(--ink)">債務GDP比率（倍）</text><polyline points="80.0,161.0 96.0,158.6 112.0,156.2 128.0,153.7 144.0,151.2 160.0,148.7 176.0,146.1 192.0,143.4 208.0,140.7 224.0,138.0 240.0,135.2 256.0,132.3 272.0,129.4 288.0,126.4 304.0,123.3 320.0,120.2 336.0,117.1 352.0,113.9 368.0,110.6 384.0,107.2 400.0,103.8 416.0,100.3 432.0,96.7 448.0,93.1 464.0,89.4 480.0,85.6 496.0,81.8 512.0,77.9 528.0,73.9 544.0,69.8 560.0,65.6" fill="none" stroke="var(--ink)" stroke-width="3"/><text x="568.0" y="69.6" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600">金利 3% ＞ 成長率 1%</text><polyline points="80.0,161.0 96.0,161.0 112.0,161.0 128.0,161.0 144.0,161.0 160.0,161.0 176.0,161.0 192.0,161.0 208.0,161.0 224.0,161.0 240.0,161.0 256.0,161.0 272.0,161.0 288.0,161.0 304.0,161.0 320.0,161.0 336.0,161.0 352.0,161.0 368.0,161.0 384.0,161.0 400.0,161.0 416.0,161.0 432.0,161.0 448.0,161.0 464.0,161.0 480.0,161.0 496.0,161.0 512.0,161.0 528.0,161.0 544.0,161.0 560.0,161.0" fill="none" stroke="var(--ink2)" stroke-width="3" stroke-dasharray="7 5"/><text x="568.0" y="165.0" text-anchor="start" style="font-size:13px;fill:var(--ink2)">金利 = 成長率（2%）</text><polyline points="80.0,161.0 96.0,163.3 112.0,165.5 128.0,167.8 144.0,169.9 160.0,172.1 176.0,174.2 192.0,176.2 208.0,178.2 224.0,180.2 240.0,182.1 256.0,184.0 272.0,185.9 288.0,187.7 304.0,189.5 320.0,191.3 336.0,193.0 352.0,194.7 368.0,196.4 384.0,198.0 400.0,199.6 416.0,201.1 432.0,202.7 448.0,204.2 464.0,205.6 480.0,207.1 496.0,208.5 512.0,209.9 528.0,211.2 544.0,212.6 560.0,213.9" fill="none" stroke="var(--ink3)" stroke-width="3"/><text x="568.0" y="217.9" text-anchor="start" style="font-size:13px;fill:var(--ink2)">金利 1% ＜ 成長率 3%</text><text x="72.0" y="166.0" text-anchor="end" style="font-size:13px;fill:var(--ink)">2.0</text><circle cx="80.0" cy="161.0" r="4" fill="var(--panel2)" stroke="var(--ink)" stroke-width="1.5"/><text x="96.0" y="250.2" text-anchor="start" style="font-size:13px;fill:var(--ink2)">最初は 債務 / GDP = 2.0（200%）。</text><text x="96.0" y="268.2" text-anchor="start" style="font-size:13px;fill:var(--ink2)">毎年 債務は (1+金利) 倍、GDP は (1+成長率) 倍に</text></svg>
+<figcaption>横軸：年数、縦軸：債務GDP比率（倍）。最初が 2.0（200%）、基礎的財政収支が 0 のとき。金利が成長率より高い（3% ＞ 1%）と毎年 2.0 × 1.03/1.01 倍に増え、金利が成長率より低い（1% ＜ 3%）と減っていく。</figcaption>
+</figure>
+<div class="ex">
+<div class="lab"><svg class="ic"><use href="#i-pen"/></svg>例題5-3　ドーマー条件の判定</div>
+<div class="given">債務 1000 兆円、GDP 500 兆円（比率 2.0）。基礎的財政収支は 0。(1) 金利 3%、名目成長率 1% のとき、1年後の比率はいくつか。(2) 金利 1%、名目成長率 3% のとき、1年後の比率はいくつか。</div>
+<div class="step"><b class="k">1</b><p>(1) 債務は 1000 × 1.03 = 1030 兆円、GDP は 500 × 1.01 = 505 兆円。比率 = 1030/505 ≈ <span class="str">2.040</span>。2.0 から増えた。金利 ＞ 成長率なのでドーマー条件を満たさない。</p></div>
+<div class="step"><b class="k">2</b><p>(2) 債務は 1000 × 1.01 = 1010、GDP は 500 × 1.03 = 515。比率 = 1010/515 ≈ <span class="str">1.961</span>。2.0 から減った。金利 ＜ 成長率なのでドーマー条件を満たす。</p></div>
+</div>
+<p><b>債務不履行（デフォルト）</b>：政府・会社・個人が債務を返せなくなる事態を<span data-term="債務不履行">債務不履行（デフォルト）</span>と言います。国債費が歳入を超えると利払いや返済が滞り、人々は国債を買わなくなって政府は財源を確保できなくなります。起きれば、国債を持つ人（家計・保険会社など）の資産が失われて消費が落ち込み、保険や年金の支払いが滞るおそれがあり、日銀の資産が悪化すれば円の信頼が揺らいで通貨の価値が下がる可能性もあります。</p>
+<aside class="col"><svg class="ic"><use href="#i-eye"/></svg><div><b class="ct">図で見る</b><p>上の図の黒い線（金利 ＞ 成長率）は、基礎的財政収支をゼロにしても債務GDP比率が増え続けます。灰色の線（金利 ＜ 成長率）は、同じ条件でも下がっていきます。債務の大きさだけでなく、<b>金利と成長率の大小</b>が返せるかどうかを決めます。</p></div></aside>
+
+<h3><svg class="ic"><use href="#i-target"/></svg>練習</h3>
+<div class="pr">
+<span class="lab">練習5-1　債務の更新</span>
+<div class="given">昨年末の国債残高が 100 兆円、金利 2%。今年の税収等が 60 兆円、政策的経費が 65 兆円のとき、今年末の債務は何兆円か。政策的経費が 57 兆円なら、いくらか。</div>
+<details><summary>答えと解き方</summary><div class="ans">
+<p>前半：<i>PB</i> = 60 − 65 = −5。<i>B<sub>t</sub></i> = 1.02 × 100 − (−5) = 102 + 5 = <span class="str">107 兆円</span>。赤字（<i>PB</i> ＜ 0）なので、返済の元手がなく、利子の 2 兆円に加えて赤字の 5 兆円ぶんも新しい国債で埋める。</p>
+<p>後半：<i>PB</i> = 60 − 57 = +3。<i>B<sub>t</sub></i> = 102 − 3 = <span class="str">99 兆円</span>。黒字が利子の増加分（2）を上回るので、債務は減る。</p>
+</div></details>
+</div>
+<div class="pr">
+<span class="lab">練習5-2　ドーマー条件</span>
+<div class="given">基礎的財政収支が 0 の国で、債務が GDP の 2 倍。金利 2%、名目成長率 3% のとき、債務GDP比率は増えるか減るか。またその理由を一文で述べよ。</div>
+<details><summary>答えと解き方</summary><div class="ans">
+<p>1年後の比率は 2.0 × 1.02/1.03 ≈ 1.981（債務 1020、GDP 515 で 1020/515）。<span class="str">減る</span>。金利（2%）が名目成長率（3%）以下なので、債務の増え方（毎年 2%）が GDP の増え方（毎年 3%）より遅く、比率が下がるから。</p>
+</div></details>
+</div>
+<button class="donebtn" data-done="ch5" aria-pressed="false"><svg class="ic"><use href="#i-check"/></svg><span>第5回を完了にする</span></button>
+</section>
+
+<!-- ===================== 第6〜7週① ===================== -->
+<section class="ch" id="ch6">
+<span class="num">第6〜7週（前半）　財市場の均衡</span>
+<h2>消費関数から、GDP がいくつに決まるかを解く</h2>
+<div class="tags"><span class="tag k">補足の問1・IS 曲線の土台</span><span class="tag k">練習問題①②③の前半</span><span class="tag">目安 70分</span></div>
+<div class="syms"><span>この章の記号</span><a href="#s-gdp"><i>Y</i>・<i>C</i>・<i>I</i>・<i>G</i>・<i>D</i></a><a href="#s-math">一次関数・<i>Δ</i>・等比数列</a><a href="#s-sav"><i>T</i>・可処分所得</a></div>
+
+<div class="must">
+<h4><svg class="ic"><use href="#i-pen"/></svg>手で計算できるようにする</h4>
+<ol>
+<li>消費関数 <i>C</i> = <i>a</i> + <i>cY</i>（税があれば <i>C</i> = <i>a</i> + <i>c</i>(<i>Y</i> − <i>T</i>)）から総需要 <i>D</i> = <i>C</i> + <i>I</i> + <i>G</i> を作る。</li>
+<li><i>Y</i> = <i>D</i> を解いて均衡GDP <i>Y</i><sup>*</sup> を求める：<i>Y</i><sup>*</sup> = (<i>a</i> + <i>I</i> + <i>G</i>)/(1 − <i>c</i>)。</li>
+<li>投資乗数・政府支出乗数・消費乗数 1/(1 − <i>c</i>)、租税乗数 −<i>c</i>/(1 − <i>c</i>) で、政策変更後の GDP の変化量を出す。</li>
+</ol>
+</div>
+<div class="over">
+<h4><svg class="ic"><use href="#i-eye"/></svg>概要だけでよい</h4>
+<p>消費の理論（ケインズ型とライフサイクル仮説の違い）、「この授業でモデルを解くとはどういうことか」という注意、政府が本当に望む産出量を選べるかという議論。言葉の意味が分かれば十分です。</p>
+</div>
+<div class="goal"><b>この節でやること</b>物価を一定として、家計の消費の決まり方（消費関数）から出発し、総需要と生産が一致する GDP を求め、投資や政府支出・税が変わったときに GDP がどれだけ動くかを式とグラフで追います。</div>
+
+<h3><svg class="ic"><use href="#i-book"/></svg>解説</h3>
+
+<h4 id="c6-1">1. 長期と短期、この授業のモデルの位置づけ（講義 p.2〜6）</h4>
+<p>長期の経済では市場の調整メカニズムが働き、需要と供給が一致するように価格が調整されます。しかし<b>短期</b>では調整がうまく働かず、GDP や雇用が大きく変動します（<span data-term="景気循環">景気循環</span>）。第6〜8週は短期の分析です。第6〜7週は物価を一定として、<span data-term="IS-LMモデル">IS-LM モデル</span>（財・サービス市場と貨幣市場を同時に分析する枠組み）を作ります。第8週で物価の変動を入れます。この章はそのうち<b>財・サービス市場（財市場）</b>だけを見ます。</p>
+
+<h4 id="c6-2">2. 消費関数（講義 p.7〜15）</h4>
+<p>財市場では、生産量（供給）は GDP の <i>Y</i> で、買いたい量（需要）は <i>D</i> = <i>C</i> + <i>I</i> + <i>G</i> です。まず <i>C</i> の決まり方を考えます。家計の消費は、所得が増えるほど増える傾向があります。</p>
+<p>講義の例：標準的な勤労家計の消費と所得（万円）の関係は、ほぼ直線 <i>C</i> = 15 + 0.38 × 所得 に沿っています。所得が 40 万円なら 15 + 0.38 × 40 = 30.2 万円。</p>
+<figure class="fig" id="fv-cons">
+<svg viewBox="0 0 720 320" role="img" aria-label="消費関数 C = 15 + 0.38Y のグラフ。切片が基礎消費、傾きが限界消費性向"><defs><marker id="ar-cons" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--ink)"/></marker></defs><line x1="80.0" y1="260.0" x2="574.0" y2="260.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-cons)"/><line x1="80.0" y1="260.0" x2="80.0" y2="16.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-cons)"/><text x="574.0" y="280.0" text-anchor="end" style="font-size:13px;fill:var(--ink)">所得（万円）</text><text x="84.0" y="10.0" text-anchor="start" style="font-size:13px;fill:var(--ink)">消費（万円）</text><line x1="80.0" y1="173.8" x2="560.0" y2="42.7" stroke="var(--ink)" stroke-width="2.5"/><circle cx="80.0" cy="173.8" r="5" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.5"/><text x="92.0" y="197.8" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600">切片 15 = 基礎消費 <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">a</tspan></text><line x1="192.0" y1="143.2" x2="288.0" y2="143.2" stroke="var(--ink3)" stroke-width="1.5" stroke-dasharray="5 4"/><line x1="288.0" y1="143.2" x2="288.0" y2="116.9" stroke="var(--ink3)" stroke-width="1.5" stroke-dasharray="5 4"/><text x="240.0" y="161.2" text-anchor="middle" style="font-size:13px;fill:var(--ink2)">所得 +12</text><text x="296.0" y="135.0" text-anchor="start" style="font-size:13px;fill:var(--ink2)">消費 +4.56</text><text x="96.0" y="228.4" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600">傾き = 0.38 = 限界消費性向 <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">c</tspan></text><text x="96.0" y="246.4" text-anchor="start" style="font-size:13px;fill:var(--ink2)">（所得が 1 増えると消費が 0.38 増える）</text><line x1="400.0" y1="86.3" x2="400.0" y2="260.0" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/><line x1="400.0" y1="86.3" x2="80.0" y2="86.3" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/><circle cx="400.0" cy="86.3" r="4" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.5"/><text x="400.0" y="296.0" text-anchor="middle" style="font-size:13px;fill:var(--ink)">40</text><text x="72.0" y="91.3" text-anchor="end" style="font-size:13px;fill:var(--ink)">30.2</text><text x="408.0" y="112.3" text-anchor="start" style="font-size:13px;fill:var(--ink2)">所得 40 のとき消費は</text><text x="408.0" y="130.3" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600">15 + 0.38×40 = 30.2</text><text x="568.0" y="47.7" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600">消費関数</text></svg>
+<figcaption>横軸：所得（万円）、縦軸：消費（万円）。切片 15 が所得に関係なく必要な消費（基礎消費）、傾き 0.38 が所得が 1 増えたときの消費の増え方（限界消費性向）。</figcaption>
+</figure>
+<div class="scroll"><table>
+<thead><tr><th>用語</th><th>意味</th><th>この例</th></tr></thead>
+<tbody>
+<tr><td><span data-term="消費関数">消費関数</span></td><td>消費を所得の関数として表した式。この授業では一次関数 <i>C</i> = <i>a</i> + <i>cY</i></td><td><i>C</i> = 15 + 0.38 × 所得</td></tr>
+<tr><td><span data-term="基礎消費">基礎消費</span> <i>a</i></td><td>所得に関係なく必要な消費（水道の基本料金など生活の最低限）</td><td>15</td></tr>
+<tr><td><span data-term="限界消費性向">限界消費性向</span> <i>c</i></td><td>所得が 1 増えたときの消費の増加額。グラフの傾き。0 と 1 の間の値</td><td>0.38</td></tr>
+<tr><td><span data-term="限界貯蓄性向">限界貯蓄性向</span></td><td>所得が 1 増えたときの貯蓄の増加額 = 1 − 限界消費性向</td><td>1 − 0.38 = 0.62</td></tr>
+<tr><td><span data-term="消費の資産効果">消費の資産効果</span></td><td>株価などの資産価格が上がると消費が増える傾向。基礎消費 <i>a</i> が増えるものとして扱う</td><td><i>a</i> が増える</td></tr>
+</tbody></table></div>
+<p><b>なぜ <i>c</i> は 0 と 1 の間か</b>：所得が増えたら、その一部は貯蓄に回るので、増えた所得の全部を使う（<i>c</i> = 1）ことも、所得が増えたのに消費が減る（<i>c</i> ＜ 0）こともふつうありません。</p>
+<p><b>消費の考え方は2通り</b>：消費が「基礎消費 + 所得に比例する部分」だとする見方を<span data-term="ケインズ型消費関数">ケインズ型の消費関数</span>と言います。一方、家計が生涯の総所得を考え、現在から将来まで消費の水準が変わらないように計画を立てるという見方が<span data-term="ライフサイクル仮説">ライフサイクル仮説</span>で、この場合の消費は将来の所得にも依存します。この授業の計算では、ケインズ型を使います。</p>
+<p><b>国全体の消費関数</b>：各家計の消費が所得の関数なら、国全体の総消費も総所得（GDP）の関数です。以降は GDP を <i>Y</i> として、<i>C</i>(<i>Y</i>) = <i>a</i> + <i>cY</i> と書きます（「<i>Y</i> を入れると <i>C</i> が出る」関数という意味）。</p>
+<p><b>内生変数と外生変数</b>：モデルの中で他の変数に依存して決まる変数を<span data-term="内生変数">内生変数</span>、モデルの中では説明せず、与えられたものとして扱う変数を<span data-term="外生変数">外生変数</span>と言います。消費 <i>C</i> は <i>Y</i> に依存するので内生変数。投資 <i>I</i>・政府支出 <i>G</i>・税 <i>T</i> は、この章では外生変数です（政府は家計や企業のように規則的に動かないので、モデル内では説明しません）。第7週で <i>I</i> は金利に依存する内生変数に変わります。</p>
+
+<h4 id="c6-3">3. 総需要と均衡GDP：45度線モデル（講義 p.16〜22）</h4>
+<p>講義の例：<i>C</i> = 0.5<i>Y</i>、<i>I</i> = 10、<i>G</i> = 0。総需要は <i>D</i> = 0.5<i>Y</i> + 10 です。<i>Y</i> をいろいろに変えて、需要がどうなるかを表にします。</p>
+<div class="scroll"><table>
+<thead><tr><th class="r">生産 <i>Y</i></th><th class="r">総需要 <i>D</i> = 0.5<i>Y</i> + 10</th><th class="r"><i>D</i> − <i>Y</i></th><th>何が起こるか</th></tr></thead>
+<tbody>
+<tr><td class="r">10</td><td class="r">15</td><td class="r">+5</td><td>需要が生産より多い → 企業は増産</td></tr>
+<tr><td class="r">14</td><td class="r">17</td><td class="r">+3</td><td>増産</td></tr>
+<tr><td class="r">18</td><td class="r">19</td><td class="r">+1</td><td>増産</td></tr>
+<tr class="sum"><td class="r">20</td><td class="r">20</td><td class="r">0</td><td>需要 = 生産 → 均衡</td></tr>
+<tr><td class="r">24</td><td class="r">22</td><td class="r">−2</td><td>売れ残り → 減産</td></tr>
+</tbody></table></div>
+<p>需要と生産が一致する状態を<span class="str">財市場の均衡</span>と呼び、そのときの GDP を<span data-term="均衡GDP">均衡GDP</span> <i>Y</i><sup>*</sup>（「ワイ・スター」。星は「均衡で成り立つ値」の印）と書きます。条件式 <i>Y</i> = <i>D</i>（= <i>C</i> + <i>I</i> + <i>G</i>）を<span data-term="財市場均衡式">財市場均衡式</span>と言います。</p>
+<p><b>式で解く</b>。何のため：どんな <i>a</i>, <i>c</i>, <i>I</i>, <i>G</i> でも使える公式を作るため。</p>
+<div class="step"><b class="k">1</b><p>均衡式：<i>Y</i><sup>*</sup> = <i>a</i> + <i>cY</i><sup>*</sup> + <i>I</i> + <i>G</i>（右辺は <i>C</i> + <i>I</i> + <i>G</i> に消費関数を代入したもの）。</p></div>
+<div class="step"><b class="k">2</b><p>両辺から <i>cY</i><sup>*</sup> を引く：<i>Y</i><sup>*</sup> − <i>cY</i><sup>*</sup> = <i>a</i> + <i>I</i> + <i>G</i>、つまり (1 − <i>c</i>)<i>Y</i><sup>*</sup> = <i>a</i> + <i>I</i> + <i>G</i>。<span class="dim">左辺は <i>Y</i><sup>*</sup> でくくった。</span></p></div>
+<div class="step"><b class="k">3</b><p>1 − <i>c</i> は正（<i>c</i> は 1 未満）なので、両辺を 1 − <i>c</i> で割って向きは変わらない。</p></div>
+<div class="eq"><i>Y</i><sup>*</sup> = <span class="fr"><span><i>a</i> + <i>I</i> + <i>G</i></span><span>1 − <i>c</i></span></span><span class="rd">分子：所得に関係なく生まれる需要（基礎消費・投資・政府支出）の合計。分母 1 − <i>c</i>：限界貯蓄性向（所得が 1 増えたときの貯蓄の増え方）。<br>読み方：「最初にある需要の合計を、1 − 限界消費性向で割ったものが均衡GDP」。</span></div>
+<p>確かめ：講義の例では <i>a</i> = 0、<i>c</i> = 0.5、<i>I</i> = 10、<i>G</i> = 0 なので <i>Y</i><sup>*</sup> = 10/(1 − 0.5) = 20。上の表の「需要 = 生産」の行と一致します。</p>
+<figure class="fig" id="fv-45">
+<svg viewBox="0 0 720 360" role="img" aria-label="45度線モデル。総需要 D = 0.5Y+75 と45度線の交点 E で均衡GDP Y*=150"><defs><marker id="ar-45" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--ink)"/></marker></defs><line x1="80.0" y1="300.0" x2="594.0" y2="300.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-45)"/><line x1="80.0" y1="300.0" x2="80.0" y2="16.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-45)"/><text x="594.0" y="320.0" text-anchor="end" style="font-size:13px;fill:var(--ink)">実質GDP <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan>（生産）</text><text x="84.0" y="10.0" text-anchor="start" style="font-size:13px;fill:var(--ink)">総需要 <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">D</tspan></text><line x1="80.0" y1="300.0" x2="580.0" y2="30.0" stroke="var(--ink3)" stroke-width="2"/><line x1="80.0" y1="274.0" x2="580.0" y2="139.0" stroke="var(--ink3)" stroke-width="2" stroke-dasharray="7 5"/><line x1="80.0" y1="222.1" x2="580.0" y2="87.1" stroke="var(--ink)" stroke-width="3"/><text x="583.8" y="35.0" text-anchor="start" style="font-size:13px;fill:var(--ink2)">45度線 <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">D</tspan> = <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan></text><text x="583.8" y="92.1" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600">総需要 <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">D</tspan></text><text x="583.8" y="109.1" text-anchor="start" style="font-size:13px;fill:var(--ink)">= 0.5<tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan> + 75</text><text x="583.8" y="144.0" text-anchor="start" style="font-size:13px;fill:var(--ink2)">消費 <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">C</tspan></text><text x="583.8" y="161.0" text-anchor="start" style="font-size:13px;fill:var(--ink2)">= 0.5<tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan> + 25</text><line x1="99.2" y1="268.8" x2="99.2" y2="216.9" stroke="var(--ink)" stroke-width="3"/><line x1="98.2" y1="216.9" x2="130.0" y2="94.1" stroke="var(--ink3)" stroke-width="1"/><text x="130.0" y="90.1" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">I</tspan> + <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">G</tspan> = 20 + 30 = 50</text><text x="130.0" y="108.1" text-anchor="start" style="font-size:13px;fill:var(--ink2)">消費の線を上へ 50 だけずらしたものが総需要</text><line x1="368.5" y1="144.2" x2="368.5" y2="300.0" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/><line x1="368.5" y1="144.2" x2="80.0" y2="144.2" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/><rect x="361.5" y="137.2" width="14" height="14" transform="rotate(45 368.5 144.2)" fill="var(--panel2)" stroke="var(--ink)" stroke-width="1.5"/><text x="356.5" y="134.2" text-anchor="end" style="font-size:13px;fill:var(--ink);font-weight:600"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">E</tspan></text><text x="368.5" y="336.0" text-anchor="middle" style="font-size:13px;fill:var(--ink);font-weight:600"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan>* = 150</text><text x="72.0" y="149.2" text-anchor="end" style="font-size:13px;fill:var(--ink);font-weight:600">150</text><line x1="483.8" y1="113.1" x2="483.8" y2="81.9" stroke="var(--ink)" stroke-width="3"/><text x="475.8" y="143.0" text-anchor="end" style="font-size:13px;fill:var(--ink)">売れ残り 30</text><text x="483.8" y="336.0" text-anchor="middle" style="font-size:13px;fill:var(--ink)">210</text><line x1="483.8" y1="113.1" x2="483.8" y2="300.0" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/><line x1="253.1" y1="206.5" x2="253.1" y2="175.4" stroke="var(--ink)" stroke-width="3"/><text x="261.1" y="195.0" text-anchor="start" style="font-size:13px;fill:var(--ink)">需要が 30 多い（品不足）</text><text x="253.1" y="336.0" text-anchor="middle" style="font-size:13px;fill:var(--ink)">90</text><line x1="253.1" y1="206.5" x2="253.1" y2="300.0" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/></svg>
+<figcaption>横軸：実質GDP <i>Y</i>（生産）、縦軸：総需要 <i>D</i>。灰色の実線が 45度線（<i>D</i> = <i>Y</i>、縦と横が等しい点の集まり）。黒い太線が総需要 <i>D</i>。交点 <i>E</i> で需要と生産が一致する。補足資料の例（<i>C</i> = 0.5(<i>Y</i> − 10) + 30、<i>I</i> = 20、<i>G</i> = 30）の数字で描いた。</figcaption>
+</figure>
+<div class="scroll"><table>
+<thead><tr><th>図</th><th>式のどこ</th><th>この例</th></tr></thead>
+<tbody>
+<tr><td>灰色の破線（消費の線）</td><td><i>C</i> = 0.5(<i>Y</i> − 10) + 30 を展開した形</td><td class="r">0.5<i>Y</i> + 25</td></tr>
+<tr><td>消費の線の上への平行移動</td><td><i>I</i> + <i>G</i></td><td class="r">20 + 30 = 50</td></tr>
+<tr><td>黒い太線（総需要）</td><td><i>D</i> = <i>C</i> + <i>I</i> + <i>G</i></td><td class="r">0.5<i>Y</i> + 75</td></tr>
+<tr><td>交点 <i>E</i> の横の位置</td><td><i>Y</i><sup>*</sup></td><td class="r">150</td></tr>
+</tbody></table></div>
+<p><b>均衡に近づく理由</b>：生産が <i>Y</i><sup>*</sup> より大きい（図の 210）と、需要は 180 しかなく、30 が売れ残ります。企業は減産して、GDP は <i>Y</i><sup>*</sup> に近づきます。逆に生産が <i>Y</i><sup>*</sup> より小さい（図の 90）と、需要が 120 あって生産 90 を 30 上回るので、企業は増産します。</p>
+<aside class="col"><svg class="ic"><use href="#i-alert"/></svg><div><b class="ct">つまずきポイント：売れ残りと在庫投資</b><p>国民経済計算では、売れ残りが「在庫投資」として投資 <i>I</i> に含まれるので、均衡でなくても <i>Y</i> = <i>C</i> + <i>I</i> + <i>G</i> は常に成り立ちます。この章では <i>I</i> を<b>計画的な投資だけ</b>とし、在庫投資 = 生産 − 販売 は別に考えます。均衡GDP とは、売れ残りがなく在庫投資が 0 のときの GDP のことです。</p></div></aside>
+
+<h4 id="c6-4">4. 乗数：投資が増えると GDP はもっと増える（講義 p.23〜28）</h4>
+<p>投資が <i>I</i> から <i>I</i> + <i>ΔI</i> に増えたとき、均衡GDP はどれだけ増えるでしょうか（<i>Δ</i> は「増加量」の記号。0-5）。新しい均衡GDP を <i>Y</i><sup>**</sup> と書くと、前の公式の <i>I</i> を <i>I</i> + <i>ΔI</i> に替えるだけです。</p>
+<div class="eq"><i>Y</i><sup>**</sup> = <span class="fr"><span><i>a</i> + <i>I</i> + <i>ΔI</i> + <i>G</i></span><span>1 − <i>c</i></span></span> = <i>Y</i><sup>*</sup> + <span class="fr"><span><i>ΔI</i></span><span>1 − <i>c</i></span></span>　　よって　<i>ΔY</i> = <span class="fr"><span>1</span><span>1 − <i>c</i></span></span> × <i>ΔI</i><span class="rd"><i>ΔY</i>：均衡GDP の増加量。係数 1/(1 − <i>c</i>) を<span data-term="投資乗数">投資乗数</span>と言い、「投資が 1 増えると GDP が何倍増えるか」を表します。</span></div>
+<p>同様に、基礎消費 <i>a</i> が 1 増えたときの GDP の増え方を<span data-term="消費乗数">消費乗数</span>、政府支出 <i>G</i> が 1 増えたときを<span data-term="政府支出乗数">政府支出乗数</span>と言い、<b>どれも 1/(1 − <i>c</i>)</b> です（<i>a</i>, <i>I</i>, <i>G</i> が分子に同じ形で入っているため）。<i>c</i> は 1 未満なので 1/(1 − <i>c</i>) は必ず 1 より大きく、<i>c</i> が大きいほど大きくなります。</p>
+<p><b>なぜ 1 より大きいのか（<span data-term="乗数効果">乗数効果</span>）</b>：最初の需要の増加が、所得 → 消費 → 需要 → 所得 … と連鎖するからです。<i>c</i> = 0.5、<i>ΔI</i> = 10 で順に追います。</p>
+<figure class="fig" id="fv-mult">
+<svg viewBox="0 0 720 330" role="img" aria-label="投資が10増えたときの乗数効果。需要増と所得増が交互に起こり、均衡GDPは150から170へ"><defs><marker id="ar-mult" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--ink)"/></marker></defs><line x1="80.0" y1="290.0" x2="574.0" y2="290.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-mult)"/><line x1="80.0" y1="290.0" x2="80.0" y2="16.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-mult)"/><text x="574.0" y="310.0" text-anchor="end" style="font-size:13px;fill:var(--ink)">実質GDP <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan></text><text x="84.0" y="10.0" text-anchor="start" style="font-size:13px;fill:var(--ink)">総需要 <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">D</tspan></text><line x1="80.0" y1="290.0" x2="560.0" y2="30.0" stroke="var(--ink3)" stroke-width="2"/><line x1="80.0" y1="257.5" x2="560.0" y2="127.5" stroke="var(--ink3)" stroke-width="2.5"/><line x1="80.0" y1="192.5" x2="560.0" y2="62.5" stroke="var(--ink)" stroke-width="3"/><text x="566.0" y="132.5" text-anchor="start" style="font-size:13px;fill:var(--ink2)">D（投資増の前）</text><text x="566.0" y="67.5" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600">D'（投資 +10 の後）</text><polyline points="200.0,225.0 200.0,160.0 320.0,160.0 320.0,127.5 380.0,127.5 380.0,111.2 410.0,111.2 410.0,103.1 425.0,103.1 425.0,99.1 432.5,99.1 432.5,97.0 436.2,97.0 440.0,95.0" fill="none" stroke="var(--ink)" stroke-width="2"/><circle cx="200.0" cy="225.0" r="4" fill="var(--panel2)" stroke="var(--ink)" stroke-width="1.5"/><circle cx="200.0" cy="160.0" r="4" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.5"/><circle cx="320.0" cy="160.0" r="4" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.5"/><circle cx="320.0" cy="127.5" r="4" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.5"/><circle cx="380.0" cy="127.5" r="4" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.5"/><text x="192.0" y="243.0" text-anchor="end" style="font-size:13px;fill:var(--ink);font-weight:600">A</text><text x="192.0" y="165.0" text-anchor="end" style="font-size:13px;fill:var(--ink);font-weight:600">B</text><text x="326.0" y="178.0" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600">D</text><text x="312.0" y="132.5" text-anchor="end" style="font-size:13px;fill:var(--ink);font-weight:600">E</text><text x="386.0" y="145.5" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600">F</text><circle cx="440.0" cy="95.0" r="5" fill="var(--panel2)" stroke="var(--ink)" stroke-width="1.5"/><text x="432.0" y="87.0" text-anchor="end" style="font-size:13px;fill:var(--ink);font-weight:600"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan>** = 170</text><text x="200.0" y="324.0" text-anchor="middle" style="font-size:13px;fill:var(--ink2)">150</text><text x="440.0" y="324.0" text-anchor="middle" style="font-size:13px;fill:var(--ink2)">170</text></svg>
+<figcaption>縦横とも 140〜180 の部分を拡大した図。横軸：実質GDP <i>Y</i>、縦軸：総需要 <i>D</i>。投資が 10 増えると総需要の線が 10 上へ平行移動する。階段のような黒い折れ線が「需要が増える → 生産・所得が増える → 消費が増える → …」の連鎖で、右上の <i>Y</i><sup>**</sup> = 170 に近づいていく。</figcaption>
+</figure>
+<div class="scroll"><table>
+<thead><tr><th>図の動き</th><th>何が起こる</th><th>この例（<i>c</i> = 0.5、<i>ΔI</i> = 10）</th></tr></thead>
+<tbody>
+<tr><td>A → B</td><td>投資が増え、総需要が <i>ΔI</i> だけ増える</td><td class="r">+10</td></tr>
+<tr><td>B → D</td><td>需要に合わせて企業が増産し、GDP（所得）が <i>ΔI</i> 増える</td><td class="r">+10</td></tr>
+<tr><td>D → E</td><td>所得が増えた分の <i>c</i> 倍だけ消費が増え、総需要が <i>c</i><i>ΔI</i> 増える</td><td class="r">+5</td></tr>
+<tr><td>E → F</td><td>その需要に合わせて生産・所得が <i>c</i><i>ΔI</i> 増える</td><td class="r">+5</td></tr>
+<tr><td>以降の連鎖</td><td>次は <i>c</i>²<i>ΔI</i>、その次は <i>c</i>³<i>ΔI</i> … と増える</td><td class="r">+2.5, +1.25, …</td></tr>
+<tr class="sum"><td>合計</td><td><i>ΔI</i>(1 + <i>c</i> + <i>c</i>² + <i>c</i>³ + …)</td><td class="r">10 × 2 = 20</td></tr>
+</tbody></table></div>
+<p><b>等比数列の和の確かめ</b>：<i>S<sub>n</sub></i> = 1 + <i>c</i> + <i>c</i>² + … + <i>c</i><sup><i>n</i>−1</sup> の両辺に <i>c</i> を掛けると <i>cS<sub>n</sub></i> = <i>c</i> + <i>c</i>² + … + <i>c</i><sup><i>n</i></sup>。下から上を引くと <i>S<sub>n</sub></i> − <i>cS<sub>n</sub></i> = 1 − <i>c</i><sup><i>n</i></sup>（間の項が全部消える）なので <i>S<sub>n</sub></i> = (1 − <i>c</i><sup><i>n</i></sup>)/(1 − <i>c</i>)。0 ＜ <i>c</i> ＜ 1 なら <i>n</i> を大きくすると <i>c</i><sup><i>n</i></sup> は 0 に近づくので、無限に足すと 1/(1 − <i>c</i>)。連鎖の合計は <i>ΔI</i> × 1/(1 − <i>c</i>) で、さきほど公式から出した結果と一致します。</p>
+
+<h4 id="c6-5">5. 所得税と租税乗数（講義 p.29〜32）</h4>
+<p>家計の消費は、手元に残るお金である<b>可処分所得</b> <i>Y</i> − <i>T</i> に依存します。そこで消費関数を次の形にします。</p>
+<div class="eq"><i>C</i> = <i>a</i> + <i>c</i>(<i>Y</i> − <i>T</i>) = <i>a</i> + <i>cY</i> − <i>cT</i><span class="rd">かっこを展開しただけ。税 <i>T</i> が 1 増えると可処分所得が 1 減り、消費が <i>c</i> 減る。</span></div>
+<p>総需要は <i>D</i> = <i>cY</i> + <i>a</i> + <i>I</i> + <i>G</i> − <i>cT</i>。<i>Y</i> = <i>D</i> を解きます。</p>
+<div class="step"><b class="k">1</b><p><i>Y</i> = <i>cY</i> + (<i>a</i> + <i>I</i> + <i>G</i> − <i>cT</i>)。</p></div>
+<div class="step"><b class="k">2</b><p><i>cY</i> を左辺へ移して (1 − <i>c</i>)<i>Y</i> = <i>a</i> + <i>I</i> + <i>G</i> − <i>cT</i>。両辺を 1 − <i>c</i>（正）で割る。</p></div>
+<div class="eq"><i>Y</i><sup>*</sup> = <span class="fr"><span><i>a</i> + <i>I</i> + <i>G</i></span><span>1 − <i>c</i></span></span> − <span class="fr"><span><i>c</i></span><span>1 − <i>c</i></span></span> <i>T</i><span class="rd">増税（<i>T</i> が増える）と、<i>Y</i><sup>*</sup> は <i>T</i> の係数 <i>c</i>/(1 − <i>c</i>) 倍だけ減ります。この倍数が<span data-term="租税乗数">租税乗数</span>で、マイナスの値（−<i>c</i>/(1 − <i>c</i>)）です。</span></div>
+<p><b>租税乗数の連鎖</b>：税が 1 増える → 消費が <i>c</i> 減る → 企業が減産して所得が <i>c</i> 減る → その <i>c</i> 倍の <i>c</i>² だけ消費が減る → … 合計 <i>c</i> + <i>c</i>² + <i>c</i>³ + … = <i>c</i>/(1 − <i>c</i>)（最初の項が <i>c</i> の等比数列）。</p>
+<aside class="col"><svg class="ic"><use href="#i-alert"/></svg><div><b class="ct">つまずきポイント：政府支出乗数と租税乗数の大きさ</b><p>政府支出が 1 増えると、需要がそのまま 1 増えて連鎖が始まるので 1/(1 − <i>c</i>)。増税は、需要への最初の影響が 1 ではなく <i>c</i>（消費の減る分）だけなので、乗数の大きさが <i>c</i> 倍の <i>c</i>/(1 − <i>c</i>) になります。符号も逆（増税は GDP を減らす）。「同じ額なら、減税より政府支出のほうが GDP を増やす」はこの違いから来ます。</p></div></aside>
+<p><b>財政政策と産出量</b>：以上から、政府は <i>G</i> や <i>T</i> を選ぶことで GDP の水準を動かせます。たとえば GDP を 10 億円増やしたいなら、<i>ΔG</i> = (1 − <i>c</i>) × 10 億円（<i>ΔY</i> = <i>ΔG</i>/(1 − <i>c</i>) を <i>ΔG</i> について解いたもの）。<i>c</i> = 0.8 なら 2 億円で足ります。ただし現実にはモデルにまだ取り入れていない面が多く、産出量を望みどおりに選ぶのは容易ではありません。</p>
+
+<h3><svg class="ic"><use href="#i-pen"/></svg>例題</h3>
+<div class="ex">
+<div class="lab"><svg class="ic"><use href="#i-pen"/></svg>例題6-1　45度線モデルを解く（補足資料の例）</div>
+<div class="given">消費関数が <i>C</i> = 0.5(<i>Y</i> − <i>T</i>) + 30、投資が <i>I</i> = 20、税が <i>T</i> = 10、政府支出が <i>G</i> = 30 の経済の均衡GDP を求めよ。</div>
+<p class="why"><b>この問題の全体像</b>　総需要の式 <i>D</i> を <i>Y</i> の式として作り、<i>D</i> = <i>Y</i>（需要と生産が等しい）を解く。それだけです。</p>
+<div class="step"><b class="k">1</b><p>総需要を作る。<i>D</i> = <i>C</i> + <i>I</i> + <i>G</i> に与えられた値を代入：<i>D</i> = 0.5(<i>Y</i> − 10) + 30 + 20 + 30。かっこを展開して 0.5<i>Y</i> − 5 + 80 = <span class="str">0.5<i>Y</i> + 75</span>。</p></div>
+<div class="step"><b class="k">2</b><p><i>D</i> = <i>Y</i> を解く。0.5<i>Y</i> + 75 = <i>Y</i> → 両辺から 0.5<i>Y</i> を引いて 75 = 0.5<i>Y</i> → 両辺を 0.5 で割って <i>Y</i><sup>*</sup> = <span class="str">150</span>。</p></div>
+<p class="why"><b>なぜ <i>D</i> = <i>Y</i> でよいのか？</b>　企業は売れる分だけ作り（需要 = 生産）、売れ残りも品不足もない状態が均衡だからです。<i>Y</i> は生産であり同時に所得でもある、という 0-1 の読み方をここで使っています。</p>
+<p>公式で確かめる：<i>a</i> + <i>c</i>(−<i>T</i>) の部分は 30 − 0.5 × 10 = 25、<i>I</i> + <i>G</i> = 50 なので分子は 75、分母は 1 − 0.5 = 0.5。75/0.5 = 150。一致。</p>
+</div>
+<div class="ex">
+<div class="lab"><svg class="ic"><use href="#i-pen"/></svg>例題6-2　乗数で政策の効果を先に出す</div>
+<div class="given">例題6-1 の経済で、(1) 政府支出を 10 増やす、(2) 税を 10 増やす、のそれぞれで均衡GDP はどう変わるか。乗数で求め、方程式を解き直して確かめよ。</div>
+<div class="step"><b class="k">1</b><p><i>c</i> = 0.5 なので、政府支出乗数 = 1/(1 − 0.5) = 2、租税乗数 = −0.5/0.5 = −1。</p></div>
+<div class="step"><b class="k">2</b><p>(1) <i>ΔY</i> = 2 × 10 = <span class="str">+20</span>、<i>Y</i> = 170。(2) <i>ΔY</i> = −1 × 10 = <span class="str">−10</span>、<i>Y</i> = 140。</p></div>
+<div class="step"><b class="k">3</b><p>確かめ。(1) <i>G</i> = 40：<i>D</i> = 0.5(<i>Y</i> − 10) + 30 + 20 + 40 = 0.5<i>Y</i> + 85。<i>Y</i> = 0.5<i>Y</i> + 85 → <i>Y</i> = 170。(2) <i>T</i> = 20：<i>D</i> = 0.5(<i>Y</i> − 20) + 30 + 20 + 30 = 0.5<i>Y</i> + 70 → <i>Y</i> = 140。どちらも一致。</p></div>
+<aside class="col"><svg class="ic"><use href="#i-bulb"/></svg><div><b class="ct">簡単に言うと</b><p>政策が変わった後の均衡を、毎回「総需要を作り直して解く」のが確実な方法。乗数は、その結果を先に出せる近道です。どちらでも答えが出せるようにしておくと、検算になります。</p></div></aside>
+</div>
+
+<h3><svg class="ic"><use href="#i-target"/></svg>練習</h3>
+<div class="pr">
+<span class="lab">練習6-1　45度線モデル</span>
+<div class="given">消費関数 <i>C</i> = 20 + 0.75(<i>Y</i> − <i>T</i>)、投資 <i>I</i> = 30、政府支出 <i>G</i> = 50、税 <i>T</i> = 40。(1) 総需要 <i>D</i> を <i>Y</i> の式で表せ。(2) 均衡GDP を求めよ。(3) <i>G</i> を 10 増やしたときの <i>ΔY</i>。(4) <i>T</i> を 10 増やしたときの <i>ΔY</i>。</div>
+<details><summary>答えと解き方</summary><div class="ans">
+<p>(1) <i>D</i> = 20 + 0.75(<i>Y</i> − 40) + 30 + 50 = 20 + 0.75<i>Y</i> − 30 + 80 = <span class="str">0.75<i>Y</i> + 70</span>。</p>
+<p>(2) <i>Y</i> = 0.75<i>Y</i> + 70 → 0.25<i>Y</i> = 70 → <i>Y</i><sup>*</sup> = 70/0.25 = <span class="str">280</span>。</p>
+<p>(3) 政府支出乗数 = 1/(1 − 0.75) = 4。<i>ΔY</i> = 4 × 10 = <span class="str">+40</span>（<i>Y</i> = 320）。</p>
+<p>(4) 租税乗数 = −0.75/0.25 = −3。<i>ΔY</i> = −3 × 10 = <span class="str">−30</span>（<i>Y</i> = 250）。確かめ：<i>T</i> = 50 で <i>D</i> = 0.75<i>Y</i> + 62.5、<i>Y</i> = 250。</p>
+</div></details>
+</div>
+<div class="pr">
+<span class="lab">練習6-2　乗数の使い方</span>
+<div class="given">限界消費性向が 0.8 の経済で、政府が GDP をちょうど 100 増やしたい。政府支出を何増やせばよいか。同じことを減税で行うなら、税を何減らせばよいか（<i>C</i> = <i>a</i> + <i>c</i>(<i>Y</i> − <i>T</i>) とする）。</div>
+<details><summary>答えと解き方</summary><div class="ans">
+<p>政府支出乗数 = 1/(1 − 0.8) = 5。<i>ΔY</i> = 5<i>ΔG</i> = 100 → <i>ΔG</i> = <span class="str">20</span>。</p>
+<p>租税乗数 = −0.8/0.2 = −4。<i>ΔY</i> = −4<i>ΔT</i> = 100 → <i>ΔT</i> = <span class="str">−25</span>（25 の減税）。同じ GDP 増に、減税は支出より多くの金額が必要。</p>
+</div></details>
+</div>
+<button class="donebtn" data-done="ch6" aria-pressed="false"><svg class="ic"><use href="#i-check"/></svg><span>この章を完了にする</span></button>
+</section>
+
+<!-- ===================== 第6〜7週② ===================== -->
+<section class="ch" id="ch7">
+<span class="num">第6〜7週（後半）　貨幣市場と IS-LM</span>
+<h2>金利と GDP が同時に決まる仕組みを、式とグラフで解く</h2>
+<div class="tags"><span class="tag k">練習問題①②③に直結</span><span class="tag k">補足の問2・問3・問4</span><span class="tag">目安 90分</span></div>
+<div class="syms"><span>この章の記号</span><a href="#s-money"><i>r</i>・<i>M</i>・機会費用</a><a href="#c6-3"><i>Y</i><sup>*</sup>・45度線</a><a href="#c6-4">乗数 1/(1 − <i>c</i>)</a><a href="#s-math">「<i>r</i> = の形に直す」</a></div>
+
+<details class="recall"><summary><span aria-hidden="true">↩</span> 思い出す：財市場の均衡（前の章）</summary><div>
+<p><i>Y</i> = <i>C</i> + <i>I</i> + <i>G</i> を満たす <i>Y</i> が均衡GDP。消費関数 <i>C</i> = <i>a</i> + <i>cY</i> なら <i>Y</i><sup>*</sup> = (<i>a</i> + <i>I</i> + <i>G</i>)/(1 − <i>c</i>)。投資 <i>I</i> や政府支出 <i>G</i> が増えると、<i>Y</i><sup>*</sup> は 1/(1 − <i>c</i>) 倍に増える。</p>
+<p class="go"><a class="jump" href="#c6-3">前の章 3（均衡GDP）へ移動する →</a>　<a class="jump" href="#c6-4">前の章 4（乗数）へ移動する →</a></p></div></details>
+
+<div class="must">
+<h4><svg class="ic"><use href="#i-pen"/></svg>手で計算できるようにする</h4>
+<ol>
+<li>投資関数 <i>I</i> = <i>b</i> − <i>dr</i>、貨幣市場の均衡 <i>M</i> = <i>L</i>(<i>r</i>) から、<i>r</i><sup>*</sup> → <i>I</i><sup>*</sup> → <i>Y</i><sup>*</sup> の順に求める（貨幣需要が金利だけに依存する場合）。</li>
+<li><b>IS 曲線</b>：財市場の均衡条件 <i>Y</i> = <i>C</i> + <i>I</i>(<i>r</i>) + <i>G</i> を、<i>r</i> = の形に直す。</li>
+<li><b>LM 曲線</b>：貨幣市場の均衡条件 <i>M</i> = <i>L</i>(<i>Y</i>, <i>r</i>) を、<i>r</i> = の形に直す。</li>
+<li>IS と LM の連立方程式を解いて <i>Y</i><sup>*</sup>, <i>r</i><sup>*</sup> を求める。政策（<i>G</i> や <i>M</i> の変更）で曲線がどちらに動くか、GDP と金利がどう変わるかを説明する。</li>
+</ol>
+</div>
+<div class="over">
+<h4><svg class="ic"><use href="#i-eye"/></svg>概要だけでよい</h4>
+<p>投資の利子弾力性という言葉の細かい定義、貨幣需要を資産需要と取引需要に分けた議論の中身。「金利が上がると貨幣需要が減る」「GDP が増えると貨幣需要が増える」の2つの向きが分かれば十分です。</p>
+</div>
+<div class="goal"><b>この節でやること</b>まず投資が金利に依存すること、貨幣市場で金利が決まることを理解し、2つをつないで GDP の決まり方を見ます。そのあと、貨幣需要が GDP にも依存するより一般的な場合に、財市場の関係（IS 曲線）と貨幣市場の関係（LM 曲線）を式で導き、その交点を求めます。</div>
+
+<h3><svg class="ic"><use href="#i-book"/></svg>解説</h3>
+
+<h4 id="c7-1">1. 投資は金利に依存する（講義 p.33〜37）</h4>
+<p>前の章では投資 <i>I</i> を一定としていました。実際は金利が大きな決定要因です。例で考えます。ある企業が、A町・B町・C町のうち何か所かにお店を出すかどうか決めます。出店費用（投資額）は 1 店舗あたり 100 で、銀行から借り、金利（年利）は 2%。今年投資すれば来年開業でき、売上を得られるのは来年の 1 回だけとします。</p>
+<div class="scroll"><table>
+<thead><tr><th>出店場所</th><th class="r">投資額</th><th class="r">売上</th><th class="r">投資収益（売上 − 投資額）</th><th class="r">収益率（収益 ÷ 投資額）</th><th class="r">利払費 2 を引いた利益</th></tr></thead>
+<tbody>
+<tr><td>A町</td><td class="r">100</td><td class="r">106</td><td class="r">6</td><td class="r">6%</td><td class="r">+4</td></tr>
+<tr><td>B町</td><td class="r">100</td><td class="r">104</td><td class="r">4</td><td class="r">4%</td><td class="r">+2</td></tr>
+<tr><td>C町</td><td class="r">100</td><td class="r">101</td><td class="r">1</td><td class="r">1%</td><td class="r">−1</td></tr>
+</tbody></table></div>
+<p>来年、企業は元本 100 に加えて 100 × 0.02 = 2 の利子を払います。A・B 町の収益（6、4）は利払費 2 を上回って利益が出ますが、C 町の収益 1 は 2 に届かず損失（−1）です。総利益を最大にするには A・B 町だけに出店します（利益 +4 + 2 = +6。C 町も出すと +5 に減る）。</p>
+<div class="eq">投資をする条件：　収益率 ＞ 金利<span class="rd">自己資金で投資する場合も同じです。自己資金 100 を C 町（収益 1）に投じるより、金融市場で運用して利子 2 を得たほうが得だからです。</span></div>
+<p>金利が下がれば、条件を満たす投資案件が増えます（たとえば金利が 0.5% なら C 町の収益率 1% ＞ 0.5% で出店する）。つまり、各企業の投資は金利の減少関数で、国全体の投資 <i>I</i> も金利 <i>r</i> の減少関数です。これを<span data-term="投資関数">投資関数</span> <i>I</i>(<i>r</i>) と呼び、授業では一次関数を仮定します。</p>
+<div class="eq"><i>I</i>(<i>r</i>) = <i>b</i> − <i>d</i> × <i>r</i><span class="rd"><i>b</i>：<span data-term="独立投資">独立投資</span>（金利が 0 のときの投資の額）。<i>d</i>：金利が 1 上がったときに投資が減る額（正の数）。<br>例：<i>I</i> = 10 − 15<i>r</i> で <i>r</i> = 0.2 なら、<i>I</i> = 10 − 15 × 0.2 = 7。金利が 0.2 上がると投資が 3 減る。</span></div>
+
+<h4 id="c7-2">2. 貨幣市場（講義 p.38〜41）</h4>
+<p>財と同じように、貨幣にも需要と供給があります。経済主体が貨幣を持とうとすること、またその総量が<span data-term="貨幣需要">貨幣需要</span>、貨幣を取引する場が<span data-term="貨幣市場">貨幣市場</span>です。貨幣供給量 <i>M</i> は中央銀行が決めます（金融政策 = 貨幣供給量を決めること）。</p>
+<div class="scroll"><table>
+<thead><tr><th>貨幣需要の理由</th><th>意味</th><th>何に依存するか</th></tr></thead>
+<tbody>
+<tr><td><span data-term="資産需要">資産需要</span></td><td>金融資産の一つとして貨幣を持つ</td><td>金利が高いと、貨幣を持つ機会費用（得られたはずの利子）が増えて<b>減る</b></td></tr>
+<tr><td><span data-term="取引需要">取引需要</span></td><td>買い物など決済に使うために貨幣を持つ</td><td>GDP が増えると取引が増えて<b>増える</b></td></tr>
+</tbody></table></div>
+<p>まず簡単な場合として、貨幣需要は金利だけに依存すると考え、金利の減少関数 <i>L</i>(<i>r</i>) と書きます（<i>L</i> は liquidity＝流動性の頭文字で、貨幣需要は流動性選好とも呼ばれます）。貨幣供給 <i>M</i> は中央銀行が一定値に固定したので、金利に関係なく同じ量で、グラフでは垂直の線です。</p>
+<figure class="fig" id="fv-money">
+<svg viewBox="0 0 720 340" role="img" aria-label="貨幣市場。貨幣需要 L(r)=40−50r と貨幣供給 M=30 の交点で均衡金利 r*=0.2。M を40に増やすと r*=0"><defs><marker id="ar-money" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--ink)"/></marker></defs><line x1="80.0" y1="290.0" x2="594.0" y2="290.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-money)"/><line x1="80.0" y1="290.0" x2="80.0" y2="16.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-money)"/><text x="594.0" y="310.0" text-anchor="end" style="font-size:13px;fill:var(--ink)">貨幣量（需要 <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">L</tspan>・供給 <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">M</tspan>）</text><text x="84.0" y="10.0" text-anchor="start" style="font-size:13px;fill:var(--ink)">金利 <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">r</tspan></text><line x1="80.0" y1="30.0" x2="524.4" y2="290.0" stroke="var(--ink)" stroke-width="3"/><text x="108.2" y="49.5" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600">貨幣需要 <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">L</tspan>(<tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">r</tspan>) = 40 − 50<tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">r</tspan></text><text x="108.2" y="67.5" text-anchor="start" style="font-size:13px;fill:var(--ink2)">金利が高いと貨幣を持つ費用が増え、需要は減る</text><line x1="413.3" y1="290.0" x2="413.3" y2="30.0" stroke="var(--ink)" stroke-width="3"/><text x="405.3" y="34.0" text-anchor="end" style="font-size:13px;fill:var(--ink);font-weight:600">貨幣供給 <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">M</tspan> = 30</text><line x1="524.4" y1="290.0" x2="524.4" y2="30.0" stroke="var(--ink3)" stroke-width="2" stroke-dasharray="7 5"/><text x="532.4" y="34.0" text-anchor="start" style="font-size:13px;fill:var(--ink2)"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">M</tspan> = 40 に増やす</text><line x1="413.3" y1="225.0" x2="413.3" y2="290.0" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/><line x1="413.3" y1="225.0" x2="80.0" y2="225.0" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/><rect x="406.3" y="218.0" width="14" height="14" transform="rotate(45 413.3 225.0)" fill="var(--panel2)" stroke="var(--ink)" stroke-width="1.5"/><text x="425.3" y="217.0" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">E</tspan></text><text x="72.0" y="230.0" text-anchor="end" style="font-size:13px;fill:var(--ink);font-weight:600">0.2</text><text x="417.3" y="326.0" text-anchor="start" style="font-size:13px;fill:var(--ink)">30</text><circle cx="524.4" cy="290.0" r="5" fill="var(--panel2)" stroke="var(--ink)" stroke-width="1.5"/><text x="536.4" y="260.0" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">E'</tspan></text><text x="536.4" y="278.0" text-anchor="start" style="font-size:13px;fill:var(--ink2)">金利は 0 まで下がる</text><text x="72.0" y="295.0" text-anchor="end" style="font-size:13px;fill:var(--ink)">0</text><text x="168.9" y="217.0" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">r</tspan>* = 0.2</text></svg>
+<figcaption>横軸：貨幣量（需要 <i>L</i>・供給 <i>M</i>）、縦軸：金利 <i>r</i>。右下がりの線が貨幣需要 <i>L</i>(<i>r</i>) = 40 − 50<i>r</i>、垂直の線が貨幣供給 <i>M</i> = 30。交点 <i>E</i> が貨幣市場の均衡で、均衡金利 <i>r</i><sup>*</sup> = 0.2。<i>M</i> を 40 に増やすと交点は <i>E</i>′ に動き、金利は 0 になる。</figcaption>
+</figure>
+<div class="eq"><i>M</i> = <i>L</i>(<i>r</i><sup>*</sup>)<span class="rd">左辺：貨幣供給。右辺：均衡金利のときの貨幣需要。これを<span data-term="貨幣市場均衡式">貨幣市場均衡式</span>と呼びます。貨幣が余っていれば金利が下がり、足りなければ金利が上がって、需給が一致する金利に落ち着くと考えます。<br>例：<i>L</i> = 40 − 50<i>r</i>、<i>M</i> = 30 → 30 = 40 − 50<i>r</i> → 50<i>r</i> = 10 → <i>r</i><sup>*</sup> = 0.2。</span></div>
+
+<h4 id="c7-3">3. 2つの市場をつなぐ：金利 → 投資 → GDP（講義 p.42〜48）</h4>
+<p>財市場と貨幣市場を同時に均衡させる <i>Y</i><sup>*</sup> と <i>r</i><sup>*</sup> は、次の順で求められます。</p>
+<div class="step"><b class="k">1</b><p><b>貨幣市場</b>：<i>M</i> = <i>L</i>(<i>r</i>) を解いて均衡金利 <i>r</i><sup>*</sup> を求める。</p></div>
+<div class="step"><b class="k">2</b><p><b>投資関数</b>：<i>I</i><sup>*</sup> = <i>I</i>(<i>r</i><sup>*</sup>) = <i>b</i> − <i>dr</i><sup>*</sup> を求める。</p></div>
+<div class="step"><b class="k">3</b><p><b>45度線モデル</b>：<i>I</i><sup>*</sup> を前の章の公式に入れて、<i>Y</i><sup>*</sup> = (<i>a</i> + <i>I</i><sup>*</sup> + <i>G</i>)/(1 − <i>c</i>) を求める。</p></div>
+<figure class="fig" id="fv-three">
+<svg viewBox="0 0 720 330" role="img" aria-label="貨幣市場で金利 r* を決め、投資関数で I* を決め、45度線モデルで Y* を決める3段の図"><defs><marker id="ar-three" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--ink)"/></marker></defs><line x1="40.0" y1="230.0" x2="224.0" y2="230.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-three)"/><line x1="40.0" y1="230.0" x2="40.0" y2="46.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-three)"/><text x="224.0" y="250.0" text-anchor="end" style="font-size:13px;fill:var(--ink)">貨幣量</text><text x="44.0" y="40.0" text-anchor="start" style="font-size:13px;fill:var(--ink)">金利 <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">r</tspan></text><line x1="40.0" y1="60.0" x2="191.1" y2="230.0" stroke="var(--ink)" stroke-width="2.5"/><line x1="153.3" y1="230.0" x2="153.3" y2="60.0" stroke="var(--ink)" stroke-width="2.5"/><text x="147.3" y="58.0" text-anchor="end" style="font-size:13px;fill:var(--ink);font-weight:600"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">M</tspan></text><text x="51.3" y="64.0" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">L</tspan></text><line x1="153.3" y1="187.5" x2="153.3" y2="230.0" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/><line x1="153.3" y1="187.5" x2="40.0" y2="187.5" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/><rect x="146.3" y="180.5" width="14" height="14" transform="rotate(45 153.3 187.5)" fill="var(--panel2)" stroke="var(--ink)" stroke-width="1.5"/><text x="34.0" y="192.5" text-anchor="end" style="font-size:13px;fill:var(--ink);font-weight:600">0.2</text><text x="40.0" y="40.0" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600">① 貨幣市場</text><line x1="290.0" y1="230.0" x2="474.0" y2="230.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-three)"/><line x1="290.0" y1="230.0" x2="290.0" y2="46.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-three)"/><text x="474.0" y="250.0" text-anchor="end" style="font-size:13px;fill:var(--ink)">投資 <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">I</tspan></text><text x="294.0" y="40.0" text-anchor="start" style="font-size:13px;fill:var(--ink)">金利 <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">r</tspan></text><line x1="290.0" y1="88.3" x2="431.7" y2="230.0" stroke="var(--ink)" stroke-width="2.5"/><text x="435.7" y="222.0" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">I</tspan>(<tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">r</tspan>)</text><line x1="153.3" y1="187.5" x2="389.2" y2="187.5" stroke="var(--ink3)" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#ar-three)"/><line x1="389.2" y1="187.5" x2="389.2" y2="230.0" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/><circle cx="389.2" cy="187.5" r="5" fill="var(--panel2)" stroke="var(--ink)" stroke-width="1.5"/><text x="389.2" y="250.0" text-anchor="middle" style="font-size:13px;fill:var(--ink);font-weight:600"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">I</tspan>* = 7</text><text x="294.0" y="179.5" text-anchor="start" style="font-size:13px;fill:var(--ink)">0.2</text><text x="290.0" y="40.0" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600">② 投資関数</text><line x1="520.0" y1="230.0" x2="704.0" y2="230.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-three)"/><line x1="520.0" y1="230.0" x2="520.0" y2="46.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-three)"/><text x="704.0" y="250.0" text-anchor="end" style="font-size:13px;fill:var(--ink)"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan></text><text x="524.0" y="40.0" text-anchor="start" style="font-size:13px;fill:var(--ink)"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">D</tspan></text><line x1="520.0" y1="230.0" x2="690.0" y2="60.0" stroke="var(--ink3)" stroke-width="2"/><line x1="520.0" y1="207.1" x2="690.0" y2="71.0" stroke="var(--ink)" stroke-width="2.5"/><line x1="634.8" y1="115.2" x2="634.8" y2="230.0" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/><rect x="627.8" y="108.2" width="14" height="14" transform="rotate(45 634.8 115.2)" fill="var(--panel2)" stroke="var(--ink)" stroke-width="1.5"/><text x="634.8" y="250.0" text-anchor="middle" style="font-size:13px;fill:var(--ink);font-weight:600"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan>* = 135</text><text x="622.8" y="105.2" text-anchor="end" style="font-size:13px;fill:var(--ink);font-weight:600"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">E</tspan></text><text x="688.0" y="89.0" text-anchor="end" style="font-size:13px;fill:var(--ink);font-weight:600"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">D</tspan></text><text x="520.0" y="40.0" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600">③ 45度線モデル</text><line x1="389.2" y1="260.0" x2="530.0" y2="260.0" stroke="var(--ink3)" stroke-width="0"/><text x="40.0" y="292.0" text-anchor="start" style="font-size:13px;fill:var(--ink2)"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">I</tspan>* = 7 を総需要に入れると <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">D</tspan> = 0.8<tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan> + 15 + 7 + 5 = 0.8<tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan> + 27（練習問題①の数字）</text></svg>
+<figcaption>左：貨幣市場（横軸：貨幣量、縦軸：金利）で <i>r</i><sup>*</sup> が決まる。中：投資関数（横軸：投資、縦軸：金利）で <i>r</i><sup>*</sup> に対応する <i>I</i><sup>*</sup> が決まる。右：45度線モデル（横軸：<i>Y</i>、縦軸：<i>D</i>）で <i>Y</i><sup>*</sup> が決まる。授業の練習問題①の数字（<i>M</i> = 30、<i>L</i> = 40 − 50<i>r</i>、<i>I</i> = 10 − 15<i>r</i>）で描いた。</figcaption>
+</figure>
+<p><b>金融政策の効果</b>：中央銀行が貨幣供給量を <i>ΔM</i> 増やす（<span data-term="金融緩和">金融緩和</span>）と、貨幣供給の線が右に動き、均衡金利が下がります。金利が下がると投資が増え、総需要の線が上に動き、均衡GDP が増えます。逆に、貨幣供給を減らす<span data-term="金融引き締め">金融引き締め</span>は、金利を上げて GDP を減らします。</p>
+<p><b>流動性の罠</b>：金利は通常マイナスにできません（<span data-term="ゼロ金利制約">ゼロ金利制約</span>）。上の図で <i>M</i> を 40 まで増やしたとき、金利は 0 になりました。金利が 0 に近いところでは、さらに貨幣を増やしても金利が下がりにくく、投資も GDP も増えにくくなります。金利の下限のために金融緩和が効かなくなるこの状況を<span data-term="流動性の罠">流動性の罠</span>と呼びます。このとき GDP を増やすには、財政政策など別の手段に頼ります。政府支出の乗数効果は、ゼロ金利制約に関係なく働くからです。</p>
+<aside class="col"><svg class="ic"><use href="#i-alert"/></svg><div><b class="ct">つまずきポイント：式の上では金利がマイナスになることもある</b><p>授業の計算問題では、直線の式を機械的に解くので、答えの金利がマイナスになる問題もあります（補足資料の問4など）。そのときは式どおり答えればよく、「現実の金利は 0 より下げにくいので、この数字は流動性の罠の状況を表しているとも読める」と添えられれば十分です。</p></div></aside>
+
+<h4 id="c7-4">4. IS-LM モデル：貨幣需要が GDP にも依存するとき（講義 p.49〜58）</h4>
+<p>貨幣需要は金利だけでなく GDP にも依存します（GDP が増えると取引が増えて取引需要が増える）。<span data-term="貨幣需要関数">貨幣需要関数</span>を <i>L</i>(<i>Y</i>, <i>r</i>) と書きます。<i>Y</i> と <i>r</i> の両方が未知数なので、2つの市場それぞれが均衡する <i>Y</i> と <i>r</i> の関係を曲線で表して、その交点を求めます。</p>
+<p><b>IS 曲線（財市場）</b>：金利 <i>r</i> が上がる → 投資 <i>I</i>(<i>r</i>) が減る → 総需要 <i>D</i> が下に動く → 財市場の均衡GDP が下がる。つまり、財市場を均衡させる <i>Y</i> と <i>r</i> の間には負の関係があり、<i>Y</i>-<i>r</i> 平面で<span class="str">右下がり</span>の曲線になります（Investment-Saving の頭文字で IS 曲線）。</p>
+<figure class="fig" id="fv-isderive">
+<svg viewBox="0 0 720 330" role="img" aria-label="金利が上がると投資が減って総需要が下がり、均衡GDPが下がる。その関係をY-r平面に描いたものがIS曲線"><defs><marker id="ar-isderive" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--ink)"/></marker></defs><line x1="50.0" y1="264.0" x2="314.0" y2="264.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-isderive)"/><line x1="50.0" y1="264.0" x2="50.0" y2="50.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-isderive)"/><text x="314.0" y="284.0" text-anchor="end" style="font-size:13px;fill:var(--ink)"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan></text><text x="54.0" y="44.0" text-anchor="start" style="font-size:13px;fill:var(--ink)"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">D</tspan></text><line x1="50.0" y1="264.0" x2="300.0" y2="64.0" stroke="var(--ink3)" stroke-width="2"/><line x1="50.0" y1="204.0" x2="300.0" y2="104.0" stroke="var(--ink)" stroke-width="2.5"/><line x1="50.0" y1="217.3" x2="300.0" y2="117.3" stroke="var(--ink)" stroke-width="2.5" stroke-dasharray="7 5"/><text x="304.0" y="102.0" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">D</tspan>(<tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">r</tspan><tspan dy="4" style="font-size:10px;font-family:'Source Serif 4',Georgia,serif;font-style:italic">1</tspan><tspan dy="-4"> </tspan>)</text><text x="304.0" y="133.3" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">D</tspan>(<tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">r</tspan><tspan dy="4" style="font-size:10px;font-family:'Source Serif 4',Georgia,serif;font-style:italic">2</tspan><tspan dy="-4"> </tspan>)</text><line x1="200.0" y1="144.0" x2="200.0" y2="264.0" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/><line x1="166.7" y1="170.7" x2="166.7" y2="264.0" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/><circle cx="200.0" cy="144.0" r="4" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.5"/><circle cx="166.7" cy="170.7" r="4" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.5"/><text x="200.0" y="282.0" text-anchor="middle" style="font-size:13px;fill:var(--ink)">18</text><text x="166.7" y="282.0" text-anchor="middle" style="font-size:13px;fill:var(--ink)">14</text><text x="50.0" y="24.0" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600">財市場：金利が上がると <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan> が下がる</text><line x1="420.0" y1="264.0" x2="684.0" y2="264.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-isderive)"/><line x1="420.0" y1="264.0" x2="420.0" y2="50.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-isderive)"/><text x="684.0" y="284.0" text-anchor="end" style="font-size:13px;fill:var(--ink)"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan></text><text x="424.0" y="44.0" text-anchor="start" style="font-size:13px;fill:var(--ink)">金利 <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">r</tspan></text><line x1="420.0" y1="82.2" x2="628.3" y2="264.0" stroke="var(--ink)" stroke-width="3"/><text x="461.7" y="86.2" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600">IS 曲線</text><text x="461.7" y="104.2" text-anchor="start" style="font-size:13px;fill:var(--ink)"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">r</tspan> = 2 − 0.1<tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan></text><line x1="607.5" y1="245.8" x2="607.5" y2="264.0" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/><line x1="607.5" y1="245.8" x2="420.0" y2="245.8" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/><circle cx="607.5" cy="245.8" r="4" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.5"/><text x="414.0" y="250.8" text-anchor="end" style="font-size:13px;fill:var(--ink)">0.2</text><text x="607.5" y="282.0" text-anchor="middle" style="font-size:13px;fill:var(--ink)">18</text><line x1="565.8" y1="209.5" x2="565.8" y2="264.0" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/><line x1="565.8" y1="209.5" x2="420.0" y2="209.5" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/><circle cx="565.8" cy="209.5" r="4" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.5"/><text x="414.0" y="214.5" text-anchor="end" style="font-size:13px;fill:var(--ink)">0.6</text><text x="565.8" y="282.0" text-anchor="middle" style="font-size:13px;fill:var(--ink)">14</text><text x="420.0" y="24.0" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600">IS 曲線：右下がり</text><text x="50.0" y="306.0" text-anchor="start" style="font-size:13px;fill:var(--ink2)"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">C</tspan> = 0.5<tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan> + 1,　<tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">I</tspan> = 4 − 5<tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">r</tspan>,　<tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">G</tspan> = 5 のとき <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">r</tspan><tspan dy="4" style="font-size:10px;font-family:'Source Serif 4',Georgia,serif;font-style:italic">1</tspan><tspan dy="-4"> </tspan> = 0.2 なら <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan> = 18、<tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">r</tspan><tspan dy="4" style="font-size:10px;font-family:'Source Serif 4',Georgia,serif;font-style:italic">2</tspan><tspan dy="-4"> </tspan> = 0.6 なら <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan> = 14</text></svg>
+<figcaption>左：横軸 <i>Y</i>、縦軸 <i>D</i>。金利が <i>r</i><sub>1</sub> = 0.2 から <i>r</i><sub>2</sub> = 0.6 に上がると、投資が減って総需要の線が下に動き、均衡GDP は 18 から 14 に下がる。右：横軸 <i>Y</i>、縦軸 <i>r</i>。この2点を結んだものが IS 曲線。</figcaption>
+</figure>
+<p><b>LM 曲線（貨幣市場）</b>：GDP <i>Y</i> が増える → 貨幣の取引需要が増える → 貨幣需要の線が右に動く → 貨幣供給 <i>M</i> は一定なので、貨幣市場の均衡金利が上がる。つまり、貨幣市場を均衡させる <i>Y</i> と <i>r</i> の間には正の関係があり、<span class="str">右上がり</span>の曲線になります（Liquidity preference-Money supply の頭文字で LM 曲線）。</p>
+<figure class="fig" id="fv-lmderive">
+<svg viewBox="0 0 720 330" role="img" aria-label="GDPが増えると貨幣の取引需要が増え、貨幣需要曲線が右に動いて均衡金利が上がる。その関係がLM曲線"><defs><marker id="ar-lmderive" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--ink)"/></marker></defs><line x1="50.0" y1="264.0" x2="314.0" y2="264.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-lmderive)"/><line x1="50.0" y1="264.0" x2="50.0" y2="50.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-lmderive)"/><text x="314.0" y="284.0" text-anchor="end" style="font-size:13px;fill:var(--ink)">貨幣量</text><text x="54.0" y="44.0" text-anchor="start" style="font-size:13px;fill:var(--ink)">金利 <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">r</tspan></text><line x1="197.1" y1="264.0" x2="50.0" y2="142.8" stroke="var(--ink)" stroke-width="2.5"/><line x1="270.6" y1="264.0" x2="50.0" y2="82.2" stroke="var(--ink)" stroke-width="2.5" stroke-dasharray="7 5"/><line x1="123.5" y1="264.0" x2="123.5" y2="64.0" stroke="var(--ink)" stroke-width="3"/><text x="129.5" y="70.0" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">M</tspan> = 5</text><text x="61.8" y="221.6" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">L</tspan>(<tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan><tspan dy="4" style="font-size:10px;font-family:'Source Serif 4',Georgia,serif;font-style:italic">1</tspan><tspan dy="-4"> </tspan>,<tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">r</tspan>)</text><text x="191.2" y="167.0" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">L</tspan>(<tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan><tspan dy="4" style="font-size:10px;font-family:'Source Serif 4',Georgia,serif;font-style:italic">2</tspan><tspan dy="-4"> </tspan>,<tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">r</tspan>)</text><line x1="123.5" y1="203.4" x2="50.0" y2="203.4" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/><circle cx="123.5" cy="203.4" r="4" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.5"/><text x="44.0" y="208.4" text-anchor="end" style="font-size:13px;fill:var(--ink)">1</text><line x1="123.5" y1="142.8" x2="50.0" y2="142.8" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/><circle cx="123.5" cy="142.8" r="4" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.5"/><text x="44.0" y="147.8" text-anchor="end" style="font-size:13px;fill:var(--ink)">2</text><text x="50.0" y="24.0" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600">貨幣市場：<tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan> が増えると金利が上がる</text><line x1="420.0" y1="264.0" x2="684.0" y2="264.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-lmderive)"/><line x1="420.0" y1="264.0" x2="420.0" y2="50.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-lmderive)"/><text x="684.0" y="284.0" text-anchor="end" style="font-size:13px;fill:var(--ink)"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan></text><text x="424.0" y="44.0" text-anchor="start" style="font-size:13px;fill:var(--ink)">金利 <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">r</tspan></text><line x1="476.8" y1="264.0" x2="664.3" y2="64.0" stroke="var(--ink)" stroke-width="3"/><text x="465.5" y="86.2" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600">LM 曲線</text><text x="465.5" y="104.2" text-anchor="start" style="font-size:13px;fill:var(--ink)"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">r</tspan> = 0.1<tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan> − 1</text><line x1="533.6" y1="203.4" x2="533.6" y2="264.0" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/><line x1="533.6" y1="203.4" x2="420.0" y2="203.4" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/><circle cx="533.6" cy="203.4" r="4" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.5"/><text x="414.0" y="208.4" text-anchor="end" style="font-size:13px;fill:var(--ink)">1</text><text x="533.6" y="282.0" text-anchor="middle" style="font-size:13px;fill:var(--ink)">20</text><line x1="590.5" y1="142.8" x2="590.5" y2="264.0" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/><line x1="590.5" y1="142.8" x2="420.0" y2="142.8" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/><circle cx="590.5" cy="142.8" r="4" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.5"/><text x="414.0" y="147.8" text-anchor="end" style="font-size:13px;fill:var(--ink)">2</text><text x="590.5" y="282.0" text-anchor="middle" style="font-size:13px;fill:var(--ink)">30</text><text x="420.0" y="24.0" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600">LM 曲線：右上がり</text><text x="50.0" y="306.0" text-anchor="start" style="font-size:13px;fill:var(--ink2)"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">L</tspan> = 0.5<tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan> − 5<tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">r</tspan>,　<tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">M</tspan> = 5 のとき <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan><tspan dy="4" style="font-size:10px;font-family:'Source Serif 4',Georgia,serif;font-style:italic">1</tspan><tspan dy="-4"> </tspan> = 20 なら <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">r</tspan> = 1、<tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan><tspan dy="4" style="font-size:10px;font-family:'Source Serif 4',Georgia,serif;font-style:italic">2</tspan><tspan dy="-4"> </tspan> = 30 なら <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">r</tspan> = 2</text></svg>
+<figcaption>左：横軸：貨幣量、縦軸：金利 <i>r</i>。GDP が <i>Y</i><sub>1</sub> = 20 から <i>Y</i><sub>2</sub> = 30 に増えると、貨幣需要の線が右に動き、均衡金利は 1 から 2 に上がる。右：横軸 <i>Y</i>、縦軸 <i>r</i>。この2点を結んだものが LM 曲線。</figcaption>
+</figure>
+<div class="scroll"><table>
+<thead><tr><th></th><th>IS 曲線</th><th>LM 曲線</th></tr></thead>
+<tbody>
+<tr><td>どの市場の均衡</td><td>財・サービス市場</td><td>貨幣市場</td></tr>
+<tr><td>均衡条件</td><td><i>Y</i> = <i>C</i>(<i>Y</i>) + <i>I</i>(<i>r</i>) + <i>G</i></td><td><i>M</i> = <i>L</i>(<i>Y</i>, <i>r</i>)</td></tr>
+<tr><td>形</td><td>右下がり（<i>r</i> ↑ → <i>I</i> ↓ → <i>Y</i> ↓）</td><td>右上がり（<i>Y</i> ↑ → <i>L</i> ↑ → <i>r</i> ↑）</td></tr>
+<tr><td>導き方</td><td>条件式を <i>r</i> = の形に直す</td><td>条件式を <i>r</i> = の形に直す</td></tr>
+</tbody></table></div>
+<p>2つの曲線の交点 <i>E</i> で、財市場と貨幣市場が同時に均衡します。この経済モデルが IS-LM モデルです。</p>
+<figure class="fig" id="fv-islm">
+<svg viewBox="0 0 720 360" role="img" aria-label="IS曲線とLM曲線の交点Eで、財市場と貨幣市場が同時に均衡する。Y*=6, r*=0.1"><defs><marker id="ar-islm" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--ink)"/></marker></defs><line x1="80.0" y1="300.0" x2="574.0" y2="300.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-islm)"/><line x1="80.0" y1="300.0" x2="80.0" y2="16.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-islm)"/><text x="574.0" y="320.0" text-anchor="end" style="font-size:13px;fill:var(--ink)">実質GDP <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan></text><text x="84.0" y="10.0" text-anchor="start" style="font-size:13px;fill:var(--ink)">金利 <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">r</tspan></text><line x1="80.0" y1="84.0" x2="506.7" y2="300.0" stroke="var(--ink)" stroke-width="3"/><text x="133.3" y="60.0" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600">IS 曲線</text><text x="133.3" y="78.0" text-anchor="start" style="font-size:13px;fill:var(--ink)"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">r</tspan> = 0.4 − 0.05<tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan></text><line x1="293.3" y1="300.0" x2="560.0" y2="165.0" stroke="var(--ink)" stroke-width="3"/><text x="566.0" y="169.0" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600">LM 曲線</text><text x="566.0" y="187.0" text-anchor="start" style="font-size:13px;fill:var(--ink)"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">r</tspan> = 0.05<tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan> − 0.2</text><line x1="400.0" y1="246.0" x2="400.0" y2="300.0" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/><line x1="400.0" y1="246.0" x2="80.0" y2="246.0" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/><rect x="393.0" y="239.0" width="14" height="14" transform="rotate(45 400.0 246.0)" fill="var(--panel2)" stroke="var(--ink)" stroke-width="1.5"/><text x="400.0" y="230.0" text-anchor="middle" style="font-size:13px;fill:var(--ink);font-weight:600"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">E</tspan></text><text x="400.0" y="336.0" text-anchor="middle" style="font-size:13px;fill:var(--ink);font-weight:600"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan>* = 6</text><text x="72.0" y="251.0" text-anchor="end" style="font-size:13px;fill:var(--ink);font-weight:600"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">r</tspan>* = 0.1</text><text x="362.7" y="73.2" text-anchor="start" style="font-size:13px;fill:var(--ink2)">この点だけで、財市場と貨幣市場が</text><text x="362.7" y="91.2" text-anchor="start" style="font-size:13px;fill:var(--ink2)">どちらも均衡している</text><text x="293.3" y="318.0" text-anchor="middle" style="font-size:13px;fill:var(--ink2)">4</text></svg>
+<figcaption>横軸：実質GDP <i>Y</i>、縦軸：金利 <i>r</i>。授業の練習問題②の数字で描いた IS 曲線と LM 曲線。交点 <i>E</i> が <i>Y</i><sup>*</sup> = 6、<i>r</i><sup>*</sup> = 0.1。</figcaption>
+</figure>
+<div class="eq">【IS-LM を解く手順】<br>① IS：<i>Y</i> = <i>C</i> + <i>I</i> + <i>G</i> に代入 → <i>r</i> = の形に整理<br>② LM：<i>M</i> = <i>L</i> を整理 → <i>r</i> = の形に整理<br>③ ①と②の右辺を等しいとおいて <i>Y</i><sup>*</sup> を求める<br>④ <i>Y</i><sup>*</sup> を①か②に代入して <i>r</i><sup>*</sup> を求める<span class="rd">③は「2つの式が両方成り立つ <i>Y</i> と <i>r</i>」を探すこと。両方とも <i>r</i> = … の形なので、右辺どうしを等しいとおけば <i>r</i> が消えて <i>Y</i> だけの式になります。④で戻すときは、どちらの式に入れてもよいので、計算が楽なほうを使い、もう一方で検算できます。</span></div>
+
+<h4 id="c7-5">5. IS-LM での政策分析（講義 p.55〜58）</h4>
+<p><b>政府支出の増加</b>：<i>G</i> が増えると、同じ金利でも財市場の均衡GDP が乗数倍だけ増えるので、IS 曲線が右へ動きます。同時均衡は <i>E</i> から <i>E</i>″ へ動き、GDP は増えます。ただし、GDP が増えると貨幣の取引需要が増えて金利が上がり（LM 曲線に沿って右上へ）、金利上昇で投資が減るため、GDP の増え方は当初の乗数効果より小さくなります。政府支出の増加が金利上昇を通じて民間投資を減らすこの現象を<span data-term="クラウディング・アウト">クラウディング・アウト</span>（押し出し）と言います。</p>
+<p><b>貨幣供給の増加</b>：<i>M</i> が増えると、同じ GDP でも貨幣市場の均衡金利が下がるので、LM 曲線は右（下）へ動きます。同時均衡は <i>E</i> から <i>E</i>″ へ動き、GDP は増え、金利は下がります。ただし GDP が増えると貨幣の取引需要が増えて金利が一部戻り、金利の下がり方は最初に見た分より小さくなります。</p>
+<figure class="fig" id="fv-policy">
+<svg viewBox="0 0 720 366" role="img" aria-label="財政拡張ではIS曲線が右へ、金融緩和ではLM曲線が右へ動く。財政拡張では金利上昇で民間投資が減る（クラウディング・アウト）"><defs><marker id="ar-policy" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--ink)"/></marker></defs><line x1="60.0" y1="310.0" x2="344.0" y2="310.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-policy)"/><line x1="60.0" y1="310.0" x2="60.0" y2="56.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-policy)"/><text x="344.0" y="330.0" text-anchor="end" style="font-size:13px;fill:var(--ink)"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan></text><text x="64.0" y="50.0" text-anchor="start" style="font-size:13px;fill:var(--ink)">金利 <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">r</tspan></text><text x="60.0" y="24.0" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600">財政拡張（<tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">G</tspan> を 1 増やす）</text><line x1="60.0" y1="118.0" x2="276.0" y2="310.0" stroke="var(--ink3)" stroke-width="2.5"/><line x1="60.0" y1="70.0" x2="330.0" y2="310.0" stroke="var(--ink)" stroke-width="3"/><line x1="168.0" y1="310.0" x2="303.0" y2="190.0" stroke="var(--ink3)" stroke-width="2.5"/><text x="66.0" y="132.0" text-anchor="start" style="font-size:13px;fill:var(--ink2)">IS</text><text x="66.0" y="84.0" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600">IS'</text><text x="307.0" y="194.0" text-anchor="start" style="font-size:13px;fill:var(--ink2)">LM</text><circle cx="222.0" cy="262.0" r="4" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.5"/><text x="214.0" y="280.0" text-anchor="end" style="font-size:13px;fill:var(--ink);font-weight:600"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">E</tspan></text><circle cx="276.0" cy="262.0" r="4" fill="var(--panel2)" stroke="var(--ink)" stroke-width="1.5"/><text x="284.0" y="280.0" text-anchor="start" style="font-size:13px;fill:var(--ink2)"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">E'</tspan></text><circle cx="249.0" cy="238.0" r="5" fill="var(--panel2)" stroke="var(--ink)" stroke-width="1.5"/><text x="239.0" y="228.0" text-anchor="end" style="font-size:13px;fill:var(--ink);font-weight:600"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">E''</tspan></text><line x1="228.0" y1="262.0" x2="269.0" y2="262.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-policy)"/><line x1="273.0" y1="255.0" x2="254.0" y2="244.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-policy)"/><text x="222.0" y="328.0" text-anchor="middle" style="font-size:13px;fill:var(--ink2)">6</text><text x="249.0" y="328.0" text-anchor="middle" style="font-size:13px;fill:var(--ink2)">7</text><text x="276.0" y="328.0" text-anchor="middle" style="font-size:13px;fill:var(--ink2)">8</text><line x1="410.0" y1="310.0" x2="694.0" y2="310.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-policy)"/><line x1="410.0" y1="310.0" x2="410.0" y2="56.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-policy)"/><text x="694.0" y="330.0" text-anchor="end" style="font-size:13px;fill:var(--ink)"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan></text><text x="414.0" y="50.0" text-anchor="start" style="font-size:13px;fill:var(--ink)">金利 <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">r</tspan></text><text x="410.0" y="24.0" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600">金融緩和（<tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">M</tspan> を 2 から 3 へ）</text><line x1="410.0" y1="118.0" x2="626.0" y2="310.0" stroke="var(--ink3)" stroke-width="2.5"/><text x="416.0" y="132.0" text-anchor="start" style="font-size:13px;fill:var(--ink2)">IS</text><line x1="518.0" y1="310.0" x2="653.0" y2="190.0" stroke="var(--ink3)" stroke-width="2.5"/><text x="657.0" y="194.0" text-anchor="start" style="font-size:13px;fill:var(--ink2)">LM</text><line x1="572.0" y1="310.0" x2="680.0" y2="214.0" stroke="var(--ink)" stroke-width="3"/><text x="684.0" y="218.0" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600">LM'</text><circle cx="572.0" cy="262.0" r="4" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.5"/><text x="564.0" y="254.0" text-anchor="end" style="font-size:13px;fill:var(--ink);font-weight:600"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">E</tspan></text><circle cx="599.0" cy="286.0" r="5" fill="var(--panel2)" stroke="var(--ink)" stroke-width="1.5"/><text x="607.0" y="278.0" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">E''</tspan></text><line x1="578.0" y1="266.0" x2="593.0" y2="283.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-policy)"/><text x="572.0" y="328.0" text-anchor="middle" style="font-size:13px;fill:var(--ink2)">6</text><text x="599.0" y="328.0" text-anchor="middle" style="font-size:13px;fill:var(--ink2)">7</text><text x="60.0" y="352.0" text-anchor="start" style="font-size:13px;fill:var(--ink3)">どちらも練習問題②の数字から出発（最初は <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan>* = 6, <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">r</tspan>* = 0.1）</text></svg>
+<figcaption>横軸：実質GDP <i>Y</i>、縦軸：金利 <i>r</i>。左：<i>G</i> を 1 増やすと IS 曲線が右へ動く。同じ金利（<i>r</i> = 0.1）のままなら GDP は 6 から 8 へ（乗数 2 × 1）。しかし金利が 0.15 に上がって投資が減るので、実際の均衡は <i>E</i>″（<i>Y</i> = 7）。右：<i>M</i> を 2 から 3 に増やすと LM 曲線が右へ動き、金利は 0.05 に下がって <i>Y</i> = 7。</figcaption>
+</figure>
+<div class="scroll"><table>
+<thead><tr><th>政策</th><th>動く曲線</th><th>GDP</th><th>金利</th><th>民間投資</th></tr></thead>
+<tbody>
+<tr><td>政府支出 <i>G</i> を増やす</td><td>IS が右へ</td><td>増える</td><td>上がる</td><td>減る（クラウディング・アウト）</td></tr>
+<tr><td>貨幣供給 <i>M</i> を増やす</td><td>LM が右（下）へ</td><td>増える</td><td>下がる</td><td>増える</td></tr>
+<tr><td>緊縮的な財政・金融政策</td><td>IS・LM が左（上）へ</td><td>減る</td><td>—</td><td>—</td></tr>
+</tbody></table></div>
+
+<h3><svg class="ic"><use href="#i-pen"/></svg>例題</h3>
+<div class="ex">
+<div class="lab"><svg class="ic"><use href="#i-pen"/></svg>例題7-1　貨幣需要が金利だけのとき（<i>r</i><sup>*</sup> → <i>I</i><sup>*</sup> → <i>Y</i><sup>*</sup>）</div>
+<div class="given">消費関数 <i>C</i> = 0.6<i>Y</i> + 10、投資関数 <i>I</i> = 20 − 30<i>r</i>、政府支出 <i>G</i> = 10、貨幣需要関数 <i>L</i> = 10 − 20<i>r</i>、貨幣供給量 <i>M</i> = 6。(1) 均衡金利と均衡GDP を求めよ。(2) <i>M</i> を 8 に増やしたときの均衡GDP の変化を求めよ。</div>
+<p class="why"><b>この問題の全体像</b>　貨幣市場で金利を決め、それを投資関数に入れて投資を決め、最後に45度線モデルで GDP を決める。授業の練習問題①と同じ型です。</p>
+<div class="step"><b class="k">1</b><p>貨幣市場：<i>M</i> = <i>L</i> より 6 = 10 − 20<i>r</i>。20<i>r</i> = 4 → <i>r</i><sup>*</sup> = <span class="str">0.2</span>。<span class="dim">貨幣供給と貨幣需要が等しくなる金利を探している。</span></p></div>
+<div class="step"><b class="k">2</b><p>投資：<i>I</i><sup>*</sup> = 20 − 30 × 0.2 = 20 − 6 = <span class="str">14</span>。</p></div>
+<div class="step"><b class="k">3</b><p>財市場：<i>Y</i> = 0.6<i>Y</i> + 10 + 14 + 10。0.4<i>Y</i> = 34 → <i>Y</i><sup>*</sup> = 34/0.4 = <span class="str">85</span>。<span class="dim">（0.6<i>Y</i> を左辺に移すと 1 − 0.6 = 0.4 が係数になる。）</span></p></div>
+<div class="step"><b class="k">4</b><p>(2) <i>M</i> = 8：8 = 10 − 20<i>r</i> → <i>r</i><sup>*</sup> = 0.1。<i>I</i><sup>*</sup> = 20 − 3 = 17。0.4<i>Y</i> = 10 + 17 + 10 = 37 → <i>Y</i><sup>*</sup> = 92.5。変化は 92.5 − 85 = <span class="str">+7.5</span>。</p></div>
+<p class="why"><b>答えの意味</b>　貨幣供給が 2 増えると、金利が 0.1 下がり、投資が 3 増え、それが乗数 1/(1 − 0.6) = 2.5 倍になって GDP が 3 × 2.5 = 7.5 増えた。「貨幣供給 ↑ → 金利 ↓ → 投資 ↑ → GDP ↑」の連鎖を数字で追えています。</p>
+</div>
+<div class="ex">
+<div class="lab"><svg class="ic"><use href="#i-pen"/></svg>例題7-2　IS 曲線と LM 曲線を求める（補足資料の例）</div>
+<div class="given">(1) 消費関数 <i>C</i> = 0.5<i>Y</i> + 1、投資関数 <i>I</i> = 4 − 5<i>r</i>、政府支出 <i>G</i> = 5 のときの IS 曲線。(2) 貨幣需要関数 <i>L</i> = 0.5<i>Y</i> − 5<i>r</i>、貨幣供給量 <i>M</i> = 5 のときの LM 曲線。</div>
+<div class="step"><b class="k">1</b><p>(1) 財市場の均衡条件 <i>Y</i> = <i>D</i> の <i>D</i> を作る。<i>D</i> = <i>C</i> + <i>I</i> + <i>G</i> = 0.5<i>Y</i> + 1 + 4 − 5<i>r</i> + 5 = 0.5<i>Y</i> + 10 − 5<i>r</i>。</p></div>
+<div class="step"><b class="k">2</b><p><i>Y</i> = 0.5<i>Y</i> + 10 − 5<i>r</i>。両辺から 0.5<i>Y</i> を引いて 0.5<i>Y</i> = 10 − 5<i>r</i>。両辺に 5<i>r</i> を足して 5<i>r</i> + 0.5<i>Y</i> = 10、両辺から 0.5<i>Y</i> を引いて 5<i>r</i> = 10 − 0.5<i>Y</i>。両辺を 5 で割って <span class="str"><i>r</i> = 2 − 0.1<i>Y</i></span>。</p></div>
+<p class="why"><b>なぜこれが IS 曲線？</b>　この式は「財市場を均衡させる <i>Y</i> と <i>r</i> の組み合わせ」を全部表しているからです。<i>Y</i> の係数が負（−0.1）なので右下がりになっています。</p>
+<div class="step"><b class="k">3</b><p>(2) 貨幣市場の均衡条件 <i>L</i> = <i>M</i>：0.5<i>Y</i> − 5<i>r</i> = 5。</p></div>
+<div class="step"><b class="k">4</b><p>両辺に 5<i>r</i> を足して 0.5<i>Y</i> = 5 + 5<i>r</i>、両辺から 5 を引いて 5<i>r</i> = 0.5<i>Y</i> − 5、両辺を 5 で割って <span class="str"><i>r</i> = 0.1<i>Y</i> − 1</span>。<i>Y</i> の係数が正（0.1）で右上がり。</p></div>
+</div>
+<div class="ex">
+<div class="lab"><svg class="ic"><use href="#i-pen"/></svg>例題7-3　IS-LM の交点を求める（補足資料の例）</div>
+<div class="given">消費関数 <i>C</i> = 0.5<i>Y</i> + 6、投資関数 <i>I</i> = 4 − 10<i>r</i>、政府支出 <i>G</i> = 5、貨幣需要関数 <i>L</i> = 0.5<i>Y</i> − 5<i>r</i>、貨幣供給量 <i>M</i> = 10 のときの <i>Y</i><sup>*</sup>, <i>r</i><sup>*</sup>。</div>
+<div class="step"><b class="k">1</b><p>IS：<i>Y</i> = 0.5<i>Y</i> + 6 + 4 − 10<i>r</i> + 5 = 0.5<i>Y</i> + 15 − 10<i>r</i>。0.5<i>Y</i> = 15 − 10<i>r</i>、10<i>r</i> = 15 − 0.5<i>Y</i>、<span class="str"><i>r</i> = 1.5 − 0.05<i>Y</i></span>。</p></div>
+<div class="step"><b class="k">2</b><p>LM：0.5<i>Y</i> − 5<i>r</i> = 10、5<i>r</i> = 0.5<i>Y</i> − 10、<span class="str"><i>r</i> = 0.1<i>Y</i> − 2</span>。</p></div>
+<div class="step"><b class="k">3</b><p>2つの式の右辺を等しいとおく：1.5 − 0.05<i>Y</i> = 0.1<i>Y</i> − 2。両辺に 0.05<i>Y</i> と 2 を足して 3.5 = 0.15<i>Y</i>。<i>Y</i><sup>*</sup> = 3.5/0.15 = 70/3 ≈ <span class="str">23.3</span>。</p></div>
+<div class="step"><b class="k">4</b><p>LM に代入：<i>r</i><sup>*</sup> = 0.1 × 70/3 − 2 = 7/3 − 2 = <span class="str">1/3</span> ≈ 0.33。検算（IS に代入）：1.5 − 0.05 × 70/3 = 1.5 − 7/6 = 1/3。一致。</p></div>
+</div>
+
+<h3><svg class="ic"><use href="#i-target"/></svg>練習</h3>
+<div class="pr">
+<span class="lab">練習7-1　IS-LM と政策</span>
+<div class="given">消費関数 <i>C</i> = 0.6<i>Y</i> + 10、投資関数 <i>I</i> = 30 − 5<i>r</i>、政府支出 <i>G</i> = 10、貨幣需要関数 <i>L</i> = 0.6<i>Y</i> − 5<i>r</i>、貨幣供給量 <i>M</i> = 10。(1) IS 曲線、(2) LM 曲線、(3) <i>Y</i><sup>*</sup>, <i>r</i><sup>*</sup> と投資 <i>I</i>。(4) <i>G</i> を 15 に増やしたときの <i>Y</i><sup>*</sup>, <i>r</i><sup>*</sup>。(5) <i>G</i> は 10 のまま <i>M</i> を 15 に増やしたときの <i>Y</i><sup>*</sup>, <i>r</i><sup>*</sup>。</div>
+<details><summary>答えと解き方</summary><div class="ans">
+<p>(1) <i>Y</i> = 0.6<i>Y</i> + 10 + 30 − 5<i>r</i> + 10 = 0.6<i>Y</i> + 50 − 5<i>r</i> → 0.4<i>Y</i> = 50 − 5<i>r</i> → <span class="str"><i>r</i> = 10 − 0.08<i>Y</i></span>。</p>
+<p>(2) 0.6<i>Y</i> − 5<i>r</i> = 10 → 5<i>r</i> = 0.6<i>Y</i> − 10 → <span class="str"><i>r</i> = 0.12<i>Y</i> − 2</span>。</p>
+<p>(3) 10 − 0.08<i>Y</i> = 0.12<i>Y</i> − 2 → 12 = 0.2<i>Y</i> → <i>Y</i><sup>*</sup> = <span class="str">60</span>。<i>r</i><sup>*</sup> = 0.12 × 60 − 2 = <span class="str">5.2</span>（IS でも 10 − 4.8 = 5.2）。投資 <i>I</i> = 30 − 5 × 5.2 = 4。</p>
+<p>(4) IS が 0.4<i>Y</i> = 55 − 5<i>r</i>（<i>G</i> の 5 増加）→ <i>r</i> = 11 − 0.08<i>Y</i>。11 − 0.08<i>Y</i> = 0.12<i>Y</i> − 2 → 13 = 0.2<i>Y</i> → <i>Y</i><sup>*</sup> = <span class="str">65</span>、<i>r</i><sup>*</sup> = 0.12 × 65 − 2 = <span class="str">5.8</span>。GDP は増え、金利は上がった（投資は 30 − 29 = 1 に減少：クラウディング・アウト）。</p>
+<p>(5) LM が 0.6<i>Y</i> − 5<i>r</i> = 15 → <i>r</i> = 0.12<i>Y</i> − 3。10 − 0.08<i>Y</i> = 0.12<i>Y</i> − 3 → 13 = 0.2<i>Y</i> → <i>Y</i><sup>*</sup> = <span class="str">65</span>、<i>r</i><sup>*</sup> = 0.12 × 65 − 3 = <span class="str">4.8</span>。GDP は同じだけ増え、金利は下がった（投資は 30 − 24 = 6 に増加）。</p>
+</div></details>
+</div>
+<button class="donebtn" data-done="ch7" aria-pressed="false"><svg class="ic"><use href="#i-check"/></svg><span>この章を完了にする</span></button>
+</section>
+
+<!-- ===================== 第8週 ===================== -->
+<section class="ch" id="ch8">
+<span class="num">第8週　AD-AS モデル</span>
+<h2>物価も動くときの GDP の決まり方</h2>
+<div class="tags"><span class="tag k">第8週 確認問題・練習①②に直結</span><span class="tag k">補足の問5</span><span class="tag">目安 60分</span></div>
+<div class="syms"><span>この章の記号</span><a href="#c8-1"><i>P</i>（物価）</a><a href="#c8-1"><i>M</i>/<i>P</i>（実質貨幣供給）</a><a href="#c8-3"><i>Y</i><sub>F</sub>（完全雇用GDP）</a></div>
+
+<details class="recall"><summary><span aria-hidden="true">↩</span> 思い出す：IS 曲線と LM 曲線（前の章）</summary><div>
+<p>IS 曲線は財市場の均衡条件 <i>Y</i> = <i>C</i> + <i>I</i>(<i>r</i>) + <i>G</i> を <i>r</i> = の形にしたもの（右下がり）。LM 曲線は貨幣市場の均衡条件 <i>M</i> = <i>L</i>(<i>Y</i>, <i>r</i>) を <i>r</i> = の形にしたもの（右上がり）。前の章では物価を一定としていた。</p>
+<p class="go"><a class="jump" href="#c7-4">IS-LM の節へ移動する →</a></p></div></details>
+
+<div class="must">
+<h4><svg class="ic"><use href="#i-pen"/></svg>手で計算できるようにする</h4>
+<ol>
+<li>貨幣需要が <i>L</i> = <i>P</i>・<i>l</i>(<i>r</i>) の形のとき、貨幣市場の均衡 <i>M</i> = <i>L</i> から <i>r</i> と <i>P</i> の関係を作り、IS 曲線と連立して <b>AD 曲線</b>（<i>Y</i> と <i>P</i> の関係）を導く。</li>
+<li>AS 曲線と AD 曲線を連立して、均衡の <i>P</i><sup>*</sup>, <i>Y</i><sup>*</sup> を求める。</li>
+<li>政府支出や貨幣供給が変わったとき、AD 曲線の移動を通じて <i>P</i>, <i>Y</i> がどう変わるかを計算する。</li>
+<li>完全雇用GDP <i>Y</i><sub>F</sub> のとき（AS が垂直）は、<i>Y</i> は <i>Y</i><sub>F</sub> で固定され、<i>P</i> と <i>r</i> が動くことを使って解く。</li>
+</ol>
+</div>
+<div class="over">
+<h4><svg class="ic"><use href="#i-eye"/></svg>概要だけでよい</h4>
+<p>名目賃金が硬直的な理由の細かい説明、企業の利潤最大化の数式展開。「物価が上がると AS の産出量が増える（短期）」「完全雇用では AS が垂直」の2点が分かれば十分です。</p>
+</div>
+<div class="goal"><b>この節でやること</b>IS-LM では物価 <i>P</i> を一定と考えていました。ここでは <i>P</i> も変わる経済を扱います。需要側から <i>Y</i> と <i>P</i> の関係（AD 曲線）を導き、供給側の関係（AS 曲線）と合わせて、<i>Y</i> と <i>P</i> を同時に決めます。</div>
+
+<h3><svg class="ic"><use href="#i-book"/></svg>解説</h3>
+
+<h4 id="c8-1">1. 総需要曲線（AD 曲線）</h4>
+<p><span data-term="総需要曲線">総需要曲線</span>（AD 曲線、Aggregate Demand）は、財市場と貨幣市場の両方が均衡しているときの、物価 <i>P</i> と実質GDP <i>Y</i> の関係です。<i>Y</i>-<i>P</i> 平面（横軸 <i>Y</i>、縦軸 <i>P</i>）に描きます。</p>
+<p>IS-LM との違いは、貨幣の需要が<b>名目</b>の取引に使われる点です。物価が <i>P</i> なら、同じ実質の取引でも必要な貨幣は <i>P</i> 倍になります。そこで貨幣需要を <i>L</i> = <i>P</i>・<i>l</i>(<i>r</i>) と書きます（<i>l</i>(<i>r</i>) は実質の貨幣需要）。貨幣市場の均衡 <i>M</i> = <i>P</i>・<i>l</i>(<i>r</i>) の両辺を <i>P</i> で割ると次の式になります。</p>
+<div class="eq"><i>M</i>/<i>P</i> = <i>l</i>(<i>r</i>)<span class="rd">左辺 <i>M</i>/<i>P</i> は<span data-term="実質貨幣供給">実質貨幣供給</span>（貨幣供給量を物価で割ったもの：貨幣の「買える量」）。右辺は実質貨幣需要。<br>例：<i>M</i> = 1000、<i>P</i> = 10 なら <i>M</i>/<i>P</i> = 100。物価が 10 から 20 に上がると 50 に半減する。</span></div>
+<p>つまり、物価が上がると実質貨幣供給 <i>M</i>/<i>P</i> が減り、貨幣が足りなくなって金利が上がります。金利が上がると投資が減り、総需要が減って GDP が減ります。したがって AD 曲線は<span class="str">右下がり</span>です（<i>P</i> ↑ → <i>M</i>/<i>P</i> ↓ → <i>r</i> ↑ → <i>I</i> ↓ → <i>Y</i> ↓）。</p>
+<figure class="fig" id="fv-adderive">
+<svg viewBox="0 0 720 340" role="img" aria-label="物価Pが2から4に上がると、貨幣市場で金利が0.2から0.4に上がり、財市場で均衡GDPが12から4に下がる"><defs><marker id="ar-adderive" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--ink)"/></marker></defs><line x1="50.0" y1="264.0" x2="314.0" y2="264.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-adderive)"/><line x1="50.0" y1="264.0" x2="50.0" y2="50.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-adderive)"/><text x="314.0" y="284.0" text-anchor="end" style="font-size:13px;fill:var(--ink)">貨幣量</text><text x="54.0" y="44.0" text-anchor="start" style="font-size:13px;fill:var(--ink)">金利 <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">r</tspan></text><polyline points="85.7,69.6 89.3,87.2 92.9,102.0 96.4,114.4 100.0,125.1 103.6,134.4 107.1,142.5 110.7,149.6 114.3,156.0 117.9,161.7 121.4,166.8 125.0,171.4 128.6,175.6 132.1,179.5 135.7,183.0 139.3,186.2 142.9,189.2 146.4,192.0 150.0,194.6 153.6,197.0 157.1,199.2 160.7,201.3 164.3,203.2 167.9,205.1 171.4,206.8 175.0,208.4 178.6,210.0 182.1,211.4 185.7,212.8 189.3,214.1 192.9,215.4 196.4,216.6 200.0,217.7 203.6,218.8 207.1,219.8 210.7,220.8 214.3,221.7 217.9,222.6 221.4,223.5 225.0,224.3 228.6,225.1 232.1,225.9 235.7,226.6 239.3,227.3 242.9,228.0 246.4,228.6 250.0,229.3 253.6,229.9 257.1,230.5 260.7,231.0 264.3,231.6 267.9,232.1 271.4,232.6 275.0,233.1 278.6,233.6 282.1,234.1 285.7,234.5 289.3,235.0 292.9,235.4 296.4,235.8 300.0,236.2" fill="none" stroke="var(--ink3)" stroke-width="2.5"/><polyline points="121.4,69.6 124.4,77.3 127.4,84.5 130.4,91.2 133.3,97.3 136.3,103.1 139.3,108.4 142.3,113.5 145.2,118.2 148.2,122.6 151.2,126.7 154.2,130.7 157.1,134.4 160.1,137.9 163.1,141.2 166.1,144.3 169.0,147.3 172.0,150.2 175.0,152.9 178.0,155.5 181.0,157.9 183.9,160.3 186.9,162.6 189.9,164.7 192.9,166.8 195.8,168.8 198.8,170.7 201.8,172.5 204.8,174.3 207.7,175.9 210.7,177.6 213.7,179.2 216.7,180.7 219.6,182.1 222.6,183.5 225.6,184.9 228.6,186.2 231.5,187.5 234.5,188.7 237.5,189.9 240.5,191.1 243.5,192.2 246.4,193.3 249.4,194.3 252.4,195.4 255.4,196.4 258.3,197.3 261.3,198.3 264.3,199.2 267.3,200.1 270.2,200.9 273.2,201.8 276.2,202.6 279.2,203.4 282.1,204.2 285.1,204.9 288.1,205.7 291.1,206.4 294.0,207.1 297.0,207.8 300.0,208.4" fill="none" stroke="var(--ink)" stroke-width="2.5"/><text x="298.0" y="228.2" text-anchor="end" style="font-size:13px;fill:var(--ink2)"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">P</tspan> = 2</text><text x="298.0" y="200.4" text-anchor="end" style="font-size:13px;fill:var(--ink);font-weight:600"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">P</tspan> = 4</text><line x1="175.0" y1="264.0" x2="175.0" y2="64.0" stroke="var(--ink)" stroke-width="2.5"/><text x="181.0" y="70.0" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">M</tspan> = 10</text><line x1="175.0" y1="208.4" x2="50.0" y2="208.4" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/><circle cx="175.0" cy="208.4" r="4" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.5"/><text x="44.0" y="213.4" text-anchor="end" style="font-size:13px;fill:var(--ink)">0.2</text><line x1="175.0" y1="152.9" x2="50.0" y2="152.9" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/><circle cx="175.0" cy="152.9" r="4" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.5"/><text x="44.0" y="157.9" text-anchor="end" style="font-size:13px;fill:var(--ink)">0.4</text><text x="50.0" y="24.0" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600">貨幣市場：<tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">P</tspan> が上がると <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">r</tspan> が上がる</text><line x1="420.0" y1="264.0" x2="684.0" y2="264.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-adderive)"/><line x1="420.0" y1="264.0" x2="420.0" y2="50.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-adderive)"/><text x="684.0" y="284.0" text-anchor="end" style="font-size:13px;fill:var(--ink)"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan></text><text x="424.0" y="44.0" text-anchor="start" style="font-size:13px;fill:var(--ink)"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">D</tspan></text><line x1="420.0" y1="264.0" x2="670.0" y2="64.0" stroke="var(--ink3)" stroke-width="2"/><line x1="420.0" y1="214.0" x2="670.0" y2="114.0" stroke="var(--ink3)" stroke-width="2.5"/><line x1="420.0" y1="247.3" x2="649.2" y2="155.7" stroke="var(--ink)" stroke-width="2.5"/><text x="674.0" y="118.0" text-anchor="start" style="font-size:13px;fill:var(--ink2)"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">r</tspan> = 0.2</text><text x="653.2" y="173.7" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">r</tspan> = 0.4</text><line x1="545.0" y1="164.0" x2="545.0" y2="264.0" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/><circle cx="545.0" cy="164.0" r="4" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.5"/><text x="545.0" y="282.0" text-anchor="middle" style="font-size:13px;fill:var(--ink)">12</text><line x1="461.7" y1="230.7" x2="461.7" y2="264.0" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/><circle cx="461.7" cy="230.7" r="4" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.5"/><text x="461.7" y="282.0" text-anchor="middle" style="font-size:13px;fill:var(--ink)">4</text><text x="420.0" y="24.0" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600">財市場：<tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">r</tspan> が上がると <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan> が下がる</text><text x="50.0" y="312.0" text-anchor="start" style="font-size:13px;fill:var(--ink2)"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">C</tspan> = 0.5<tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan>,　<tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">I</tspan> = 10 − 20<tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">r</tspan>,　<tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">G</tspan> = 0,　<tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">L</tspan> = <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">P</tspan>/<tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">r</tspan>,　<tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">M</tspan> = 10。<tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">P</tspan> = 2 → <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan> = 12、<tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">P</tspan> = 4 → <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan> = 4</text></svg>
+<figcaption>左：横軸 <i>Y</i>、縦軸 <i>r</i>。物価が <i>P</i> = 2 から 4 に上がると実質貨幣供給が減り、LM 曲線が左（上）へ動いて、IS との交点は <i>Y</i> = 12 から 4 へ。右：横軸 <i>Y</i>、縦軸 <i>P</i>。それぞれの <i>P</i> での <i>Y</i> を結んだものが AD 曲線。（授業の確認問題の数字）</figcaption>
+</figure>
+<p><b>AD 曲線を式で導く手順</b>：①貨幣市場の均衡 <i>M</i> = <i>P</i>・<i>l</i>(<i>r</i>) から <i>r</i> を <i>P</i> の式で表す。②IS 曲線（<i>r</i> = … の形）に代入して <i>r</i> を消す。③残った <i>Y</i> と <i>P</i> の関係が AD 曲線。</p>
+<p><b>AD 曲線の移動</b>：政府支出 <i>G</i> や貨幣供給 <i>M</i> が増えると、同じ <i>P</i> に対して <i>Y</i> が増えるので、AD 曲線は右へ動きます。物価が変わったときは曲線の上を動くだけで、曲線自体は動きません。</p>
+
+<h4 id="c8-2">2. 総供給曲線（AS 曲線）と同時決定</h4>
+<p><span data-term="総供給曲線">総供給曲線</span>（AS 曲線、Aggregate Supply）は、企業が供給したい産出量 <i>Y</i> と物価 <i>P</i> の関係です。短期では<span data-term="名目賃金の硬直性">名目賃金が硬直的</span>（すぐには変わらない）と考えます。物価が上がっても賃金はすぐ上がらないので、企業の利潤が増えて、生産を増やします。したがって AS 曲線は<span class="str">右上がり</span>です。授業では、たとえば <i>Y</i> = 10<i>P</i> のような直線で与えられます。</p>
+<div class="eq">AD：<i>P</i> = （<i>Y</i> の式）　AS：<i>Y</i> = （<i>P</i> の式）　→　連立して <i>P</i><sup>*</sup>, <i>Y</i><sup>*</sup><span class="rd">需要側と供給側が一致する点が均衡。AD の <i>Y</i> を AS で置き換えると、<i>P</i> だけの式（多くは二次方程式か一次方程式）になります。</span></div>
+<figure class="fig" id="fv-adas">
+<svg viewBox="0 0 720 360" role="img" aria-label="AD曲線とAS曲線の交点Eで均衡物価P*=5と均衡GDP Y*=50。政府支出を18増やすとAD曲線が右へ動き、Y=80,P=8"><defs><marker id="ar-adas" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--ink)"/></marker></defs><line x1="80.0" y1="300.0" x2="574.0" y2="300.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-adas)"/><line x1="80.0" y1="300.0" x2="80.0" y2="16.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-adas)"/><text x="574.0" y="320.0" text-anchor="end" style="font-size:13px;fill:var(--ink)">実質GDP <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan></text><text x="84.0" y="10.0" text-anchor="start" style="font-size:13px;fill:var(--ink)">物価水準 <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">P</tspan></text><line x1="80.0" y1="46.9" x2="368.0" y2="300.0" stroke="var(--ink)" stroke-width="3"/><text x="137.6" y="63.8" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600">AD曲線</text><text x="137.6" y="81.8" text-anchor="start" style="font-size:13px;fill:var(--ink)"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">P</tspan> = 30 − 0.5<tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan></text><line x1="252.8" y1="46.9" x2="540.8" y2="300.0" stroke="var(--ink3)" stroke-width="3" stroke-dasharray="7 5"/><text x="260.8" y="48.9" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600">AD'（<tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">G</tspan> +18）</text><line x1="80.0" y1="300.0" x2="560.0" y2="215.6" stroke="var(--ink)" stroke-width="3"/><text x="566.0" y="219.6" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600">AS曲線</text><text x="566.0" y="237.6" text-anchor="start" style="font-size:13px;fill:var(--ink)"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan> = 10<tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">P</tspan></text><line x1="320.0" y1="257.8" x2="320.0" y2="300.0" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/><line x1="320.0" y1="257.8" x2="80.0" y2="257.8" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/><rect x="313.0" y="250.8" width="14" height="14" transform="rotate(45 320.0 257.8)" fill="var(--panel2)" stroke="var(--ink)" stroke-width="1.5"/><text x="308.0" y="279.8" text-anchor="end" style="font-size:13px;fill:var(--ink);font-weight:600"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">E</tspan></text><text x="320.0" y="336.0" text-anchor="middle" style="font-size:13px;fill:var(--ink);font-weight:600"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan>* = 50</text><text x="72.0" y="262.8" text-anchor="end" style="font-size:13px;fill:var(--ink);font-weight:600"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">P</tspan>* = 5</text><line x1="464.0" y1="232.5" x2="464.0" y2="300.0" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/><line x1="464.0" y1="232.5" x2="80.0" y2="232.5" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/><rect x="457.0" y="225.5" width="14" height="14" transform="rotate(45 464.0 232.5)" fill="var(--panel2)" stroke="var(--ink)" stroke-width="1.5"/><text x="474.0" y="222.5" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">E'</tspan></text><text x="464.0" y="336.0" text-anchor="middle" style="font-size:13px;fill:var(--ink);font-weight:600">80</text><text x="72.0" y="237.5" text-anchor="end" style="font-size:13px;fill:var(--ink);font-weight:600">8</text></svg>
+<figcaption>横軸：実質GDP <i>Y</i>、縦軸：物価 <i>P</i>。右下がりの AD 曲線と右上がりの AS 曲線の交点 <i>E</i> が均衡（<i>P</i><sup>*</sup> = 5、<i>Y</i><sup>*</sup> = 50）。<i>G</i> が増えると AD が右へ動き、<i>E</i>′ で <i>P</i> も <i>Y</i> も増える。授業の練習問題①の数字。</figcaption>
+</figure>
+
+<h4 id="c8-3">3. 完全雇用GDP と物価（講義 p.20〜31）</h4>
+<p>長期には賃金も調整され、資本や労働が使い切られた状態になります。このときの GDP を<span data-term="完全雇用GDP">完全雇用GDP</span> <i>Y</i><sub>F</sub> と呼び、実際の GDP との差（<i>Y</i> − <i>Y</i><sub>F</sub>）を<span data-term="GDPギャップ">GDPギャップ</span>と呼びます。<i>Y</i> が <i>Y</i><sub>F</sub> より小さければ需要不足、大きければ過熱です。</p>
+<p><i>Y</i><sub>F</sub> では、物価がいくらになっても産出量は <i>Y</i><sub>F</sub> 以上に増やせないので、AS 曲線は <i>Y</i> = <i>Y</i><sub>F</sub> のところで<span class="str">垂直</span>になります。このとき AD 曲線がいくら右へ動いても、<i>Y</i> は <i>Y</i><sub>F</sub> のままで、<b>物価だけが上がります</b>。この場合の解き方は、<i>Y</i> = <i>Y</i><sub>F</sub> を IS 曲線に入れて <i>r</i> を求め、貨幣市場の式から <i>P</i> を求める順です。</p>
+<figure class="fig" id="fv-fullemp">
+<svg viewBox="0 0 720 380" role="img" aria-label="完全雇用GDP Y_F=200ではAS曲線が垂直。政府支出や貨幣供給を増やしてAD曲線が右に動いても、物価だけが12から20、18に上がる"><defs><marker id="ar-fullemp" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--ink)"/></marker></defs><line x1="80.0" y1="320.0" x2="514.0" y2="320.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-fullemp)"/><line x1="80.0" y1="320.0" x2="80.0" y2="16.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-fullemp)"/><text x="514.0" y="340.0" text-anchor="end" style="font-size:13px;fill:var(--ink)">実質GDP <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan></text><text x="84.0" y="10.0" text-anchor="start" style="font-size:13px;fill:var(--ink)">物価水準 <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">P</tspan></text><polyline points="80.0,287.8 84.0,287.8 88.1,287.7 92.1,287.7 96.2,287.7 100.2,287.6 104.2,287.5 108.3,287.4 112.3,287.3 116.3,287.2 120.4,287.0 124.4,286.9 128.5,286.7 132.5,286.5 136.5,286.3 140.6,286.1 144.6,285.8 148.7,285.6 152.7,285.3 156.7,285.1 160.8,284.8 164.8,284.4 168.8,284.1 172.9,283.8 176.9,283.4 181.0,283.1 185.0,282.7 189.0,282.3 193.1,281.9 197.1,281.4 201.2,281.0 205.2,280.5 209.2,280.0 213.3,279.6 217.3,279.0 221.3,278.5 225.4,278.0 229.4,277.4 233.5,276.9 237.5,276.3 241.5,275.7 245.6,275.1 249.6,274.5 253.7,273.8 257.7,273.2 261.7,272.5 265.8,271.8 269.8,271.1 273.8,270.4 277.9,269.6 281.9,268.9 286.0,268.1 290.0,267.4 294.0,266.6 298.1,265.8 302.1,264.9 306.2,264.1 310.2,263.2 314.2,262.4 318.3,261.5 322.3,260.6 326.3,259.7 330.4,258.7 334.4,257.8 338.5,256.8 342.5,255.9 346.5,254.9 350.6,253.9 354.6,252.9 358.7,251.8 362.7,250.8 366.7,249.7 370.8,248.6 374.8,247.5 378.8,246.4 382.9,245.3 386.9,244.2 391.0,243.0 395.0,241.8 399.0,240.6 403.1,239.4 403.1,30.0" fill="none" stroke="var(--ink)" stroke-width="3"/><text x="411.1" y="42.1" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600">AS曲線</text><line x1="403.1" y1="320.0" x2="403.1" y2="30.0" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/><text x="403.1" y="356.0" text-anchor="middle" style="font-size:13px;fill:var(--ink);font-weight:600"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan><tspan dy="4" style="font-size:10px;font-family:'Source Serif 4',Georgia,serif;font-style:italic">F</tspan><tspan dy="-4"> </tspan> = 200（完全雇用GDP）</text><line x1="80.0" y1="94.4" x2="500.0" y2="262.0" stroke="var(--ink)" stroke-width="3"/><text x="508.0" y="266.0" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600">AD（最初）</text><line x1="112.3" y1="42.9" x2="500.0" y2="197.6" stroke="var(--ink3)" stroke-width="2.5" stroke-dasharray="7 5"/><text x="508.0" y="195.6" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600">AD'（<tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">G</tspan> +10）</text><line x1="80.0" y1="46.1" x2="500.0" y2="213.7" stroke="var(--ink3)" stroke-width="2.5" stroke-dasharray="2 3"/><text x="508.0" y="229.7" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600">AD''（<tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">M</tspan> +300）</text><line x1="403.1" y1="223.3" x2="80.0" y2="223.3" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/><circle cx="403.1" cy="223.3" r="4" fill="var(--panel2)" stroke="var(--ink)" stroke-width="1.5"/><text x="72.0" y="228.3" text-anchor="end" style="font-size:13px;fill:var(--ink);font-weight:600">12</text><line x1="403.1" y1="158.9" x2="80.0" y2="158.9" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/><circle cx="403.1" cy="158.9" r="4" fill="var(--panel2)" stroke="var(--ink)" stroke-width="1.5"/><text x="72.0" y="163.9" text-anchor="end" style="font-size:13px;fill:var(--ink);font-weight:600">20</text><line x1="403.1" y1="175.0" x2="80.0" y2="175.0" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/><circle cx="403.1" cy="175.0" r="4" fill="var(--panel2)" stroke="var(--ink)" stroke-width="1.5"/><text x="72.0" y="180.0" text-anchor="end" style="font-size:13px;fill:var(--ink);font-weight:600">18</text></svg>
+<figcaption>横軸：実質GDP <i>Y</i>、縦軸：物価 <i>P</i>。<i>Y</i><sub>F</sub> = 200 で垂直な AS 曲線と AD 曲線の交点 <i>E</i>。<i>G</i> を増やすと AD が右へ動き、<i>Y</i> は 200 のまま <i>P</i> だけが 12 から 20 に上がる。</figcaption>
+</figure>
+<p><b>貨幣数量説</b>：完全雇用で <i>Y</i> が固定され、貨幣需要が取引にのみ使われるなら、貨幣供給 <i>M</i> が増えた分だけ物価が比例して上がります（<i>M</i> が 2 倍なら <i>P</i> も 2 倍）。この考え方を<span data-term="貨幣数量説">貨幣数量説</span>と呼びます。</p>
+
+<h3><svg class="ic"><use href="#i-pen"/></svg>例題</h3>
+<div class="ex">
+<div class="lab"><svg class="ic"><use href="#i-pen"/></svg>例題8-1　AD 曲線と AS 曲線の連立（授業の確認問題＋AS を足した形）</div>
+<div class="given">IS 曲線が <i>r</i> = 0.5 − <i>Y</i>/40、貨幣市場の均衡が <i>r</i> = <i>P</i>/10（貨幣需要 <i>L</i> = <i>P</i>/<i>r</i>、貨幣供給 <i>M</i> = 10 より）。(1) AD 曲線を <i>P</i> = の形で求めよ。(2) AS 曲線が <i>Y</i> = 4<i>P</i> のとき、均衡の <i>P</i>, <i>Y</i> を求めよ。</div>
+<div class="step"><b class="k">1</b><p>(1) 2つの <i>r</i> を等しいとおく：<i>P</i>/10 = 0.5 − <i>Y</i>/40。両辺に 10 を掛けて <i>P</i> = 5 − <i>Y</i>/4。これが <span class="str">AD 曲線</span>（<i>Y</i> = 20 − 4<i>P</i> とも書ける）。</p></div>
+<p class="why"><b>なぜ等しいとおく？</b>　IS は「財市場が均衡する <i>r</i>」、貨幣市場の式は「貨幣市場が均衡する <i>r</i>」。両方が同時に成り立つ <i>r</i> は同じ値のはずなので、右辺どうしが等しくなります。これで <i>r</i> が消えて、<i>Y</i> と <i>P</i> の関係だけが残ります。</p>
+<div class="step"><b class="k">2</b><p>(2) AS の <i>Y</i> = 4<i>P</i> を AD に代入：<i>P</i> = 5 − 4<i>P</i>/4 = 5 − <i>P</i>。2<i>P</i> = 5 → <i>P</i><sup>*</sup> = <span class="str">2.5</span>。<i>Y</i><sup>*</sup> = 4 × 2.5 = <span class="str">10</span>。</p></div>
+<p class="why"><b>検算</b>　AD の式 <i>Y</i> = 20 − 4 × 2.5 = 10。一致。金利は <i>r</i> = 2.5/10 = 0.25（IS でも 0.5 − 10/40 = 0.25）。</p>
+</div>
+
+<h3><svg class="ic"><use href="#i-target"/></svg>練習</h3>
+<div class="pr">
+<span class="lab">練習8-1　AD の導出と政策（物価が動く場合）</span>
+<div class="given">IS 曲線が <i>r</i> = 0.4 − <i>Y</i>/50、貨幣市場の均衡が <i>r</i> = <i>P</i>/20。AS 曲線は <i>Y</i> = 5<i>P</i>。(1) AD 曲線、(2) 均衡の <i>P</i><sup>*</sup>, <i>Y</i><sup>*</sup>。</div>
+<details><summary>答えと解き方</summary><div class="ans">
+<p>(1) <i>P</i>/20 = 0.4 − <i>Y</i>/50。両辺に 20 を掛けて <i>P</i> = 8 − 0.4<i>Y</i>。<span class="str">AD：<i>P</i> = 8 − 0.4<i>Y</i></span>。</p>
+<p>(2) <i>Y</i> = 5<i>P</i> を代入：<i>P</i> = 8 − 0.4 × 5<i>P</i> = 8 − 2<i>P</i> → 3<i>P</i> = 8 → <i>P</i><sup>*</sup> = <span class="str">8/3 ≈ 2.67</span>、<i>Y</i><sup>*</sup> = 40/3 ≈ <span class="str">13.3</span>。検算：<i>r</i> = (8/3)/20 = 2/15、IS で 0.4 − (40/3)/50 = 0.4 − 4/15 = 2/15。一致。</p>
+</div></details>
+</div>
+<button class="donebtn" data-done="ch8" aria-pressed="false"><svg class="ic"><use href="#i-check"/></svg><span>この章を完了にする</span></button>
+</section>
+
+<!-- ===================== 第9週 ===================== -->
+<section class="ch" id="ch9">
+<span class="num">第9週　インフレーションとデフレーション</span>
+<h2>物価が動くと何が起きるか：原因・金利・コスト・失業</h2>
+<div class="tags"><span class="tag k">重要語彙が中心</span><span class="tag k">計算は フィッシャー方程式</span><span class="tag">目安 60分</span></div>
+<div class="syms"><span>この章の記号</span><a href="#c9-2"><i>i</i>（名目金利）</a><a href="#c9-2"><i>r</i>（実質金利）</a><a href="#c9-2"><i>π</i><sup>e</sup>（期待インフレ率）</a><a href="#c9-4"><i>π</i>（インフレ率）・<i>u</i>（失業率）</a></div>
+
+<details class="recall"><summary><span aria-hidden="true">↩</span> 思い出す：インフレーションとは</summary><div>
+<p>物価の水準が持続的に上がる現象がインフレーション、下がる現象がデフレーション。物価水準は物価指数（消費者物価指数など）で測り、増減率がインフレ率。</p>
+<p class="go"><a class="jump" href="#s-cpi">第0章の物価指数へ移動する →</a>　<a class="jump" href="#c8-1">AD 曲線の節へ移動する →</a></p></div></details>
+
+<div class="must">
+<h4><svg class="ic"><use href="#i-pen"/></svg>手で計算できるようにする</h4>
+<ol>
+<li>フィッシャー方程式：<i>r</i> ≈ <i>i</i> − <i>π</i><sup>e</sup>。正確な式 1 + <i>r</i> = (1 + <i>i</i>)/(1 + <i>π</i><sup>e</sup>) も使える。</li>
+<li>インフレ率 <i>π</i> を物価指数から計算する（(今年 − 去年)/去年）。</li>
+</ol>
+</div>
+<div class="must">
+<h4><svg class="ic"><use href="#i-target"/></svg>言葉で説明できるようにする</h4>
+<ol>
+<li>ディマンドプル・インフレ／コストプッシュ・インフレ／スタグフレーションの違いと、AD・AS 曲線の動き。</li>
+<li>インフレ・デフレのコスト（靴底・メニュー・相対価格・税制・所得再分配・ハイパーインフレ・デフレ・スパイラル）。</li>
+<li>フィリップス曲線、自然失業率、オークンの法則。</li>
+</ol>
+</div>
+<div class="over">
+<h4><svg class="ic"><use href="#i-eye"/></svg>概要だけでよい</h4>
+<p>各国の歴史的なインフレの事例、日本銀行の政策手段の細かい名前。</p>
+</div>
+<div class="goal"><b>この節でやること</b>物価が動く原因（需要側と供給側）、金利を「物価の変化を引いた実質」で測り直す考え方、インフレ・デフレの害、そして失業との関係の順に見ます。</div>
+
+<h3><svg class="ic"><use href="#i-book"/></svg>解説</h3>
+
+<h4 id="c9-1">1. インフレの原因</h4>
+<p>AD-AS モデルで、物価が上がる原因は 2 通りに分かれます。</p>
+<figure class="fig" id="fv-pull">
+<svg viewBox="0 0 720 330" role="img" aria-label="ディマンドプル・インフレは需要が増えてAD曲線が右へ動き物価もGDPも上がる。コストプッシュ・インフレは費用が増えてAS曲線が左へ動き物価が上がりGDPは下がる"><defs><marker id="ar-pull" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--ink)"/></marker></defs><line x1="40.0" y1="264.0" x2="314.0" y2="264.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-pull)"/><line x1="40.0" y1="264.0" x2="40.0" y2="50.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-pull)"/><text x="314.0" y="284.0" text-anchor="end" style="font-size:13px;fill:var(--ink)"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan></text><text x="44.0" y="44.0" text-anchor="start" style="font-size:13px;fill:var(--ink)"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">P</tspan></text><text x="40.0" y="24.0" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600">ディマンドプル・インフレ</text><polyline points="40.0,234.0 43.9,234.0 47.8,233.9 51.7,233.7 55.6,233.4 59.5,233.1 63.4,232.7 67.3,232.2 71.2,231.7 75.1,231.1 79.0,230.4 82.9,229.7 86.8,228.8 90.7,227.9 94.6,227.0 98.5,225.9 102.4,224.8 106.3,223.6 110.2,222.4 114.1,221.0 118.0,219.6 121.9,218.2 125.8,216.6 129.7,215.0 133.6,213.3 137.5,211.6 141.4,209.7 145.3,207.8 149.2,205.9 153.1,203.8 157.0,201.7 160.9,199.5 164.8,197.2 168.7,194.9 172.6,192.5 176.5,190.0 180.4,187.5 184.3,184.9 188.2,182.2 192.1,179.4 196.0,176.6 199.9,173.7 203.8,170.7 207.7,167.6 211.6,164.5 215.5,161.3 219.4,158.0 223.3,154.7 227.2,151.3 231.1,147.8 235.0,144.2 238.9,140.6 242.8,136.9 246.7,133.2 250.6,129.3 254.5,125.4 258.4,121.4 262.3,117.4 266.2,113.2 270.1,109.0 274.0,104.8 277.9,100.4 281.8,96.0 285.7,91.5" fill="none" stroke="var(--ink3)" stroke-width="2.5"/><text x="289.6" y="90.0" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600">AS</text><line x1="40.0" y1="84.0" x2="222.0" y2="224.0" stroke="var(--ink3)" stroke-width="2.5"/><text x="45.2" y="76.0" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600">AD<tspan dy="4" style="font-size:10px">1</tspan><tspan dy="-4"> </tspan></text><line x1="79.0" y1="74.0" x2="261.0" y2="214.0" stroke="var(--ink)" stroke-width="2.5"/><text x="87.0" y="76.0" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600">AD<tspan dy="4" style="font-size:10px">2</tspan><tspan dy="-4"> </tspan></text><rect x="155.2" y="171.0" width="14" height="14" transform="rotate(45 162.2 178.0)" fill="var(--panel2)" stroke="var(--ink)" stroke-width="1.5"/><text x="150.2" y="198.0" text-anchor="end" style="font-size:13px;fill:var(--ink);font-weight:600"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">E</tspan><tspan dy="4" style="font-size:10px">1</tspan><tspan dy="-4"> </tspan></text><rect x="183.8" y="147.0" width="14" height="14" transform="rotate(45 190.8 154.0)" fill="var(--panel2)" stroke="var(--ink)" stroke-width="1.5"/><text x="202.8" y="148.0" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">E</tspan><tspan dy="4" style="font-size:10px">2</tspan><tspan dy="-4"> </tspan></text><text x="40.0" y="304.0" text-anchor="start" style="font-size:13px;fill:var(--ink)">需要が増える → 物価 <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">P</tspan> ↑、GDP <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan> ↑</text><line x1="420.0" y1="264.0" x2="694.0" y2="264.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-pull)"/><line x1="420.0" y1="264.0" x2="420.0" y2="50.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-pull)"/><text x="694.0" y="284.0" text-anchor="end" style="font-size:13px;fill:var(--ink)"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">Y</tspan></text><text x="424.0" y="44.0" text-anchor="start" style="font-size:13px;fill:var(--ink)"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">P</tspan></text><text x="420.0" y="24.0" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600">コストプッシュ・インフレ</text><line x1="420.0" y1="84.0" x2="628.0" y2="224.0" stroke="var(--ink3)" stroke-width="2.5"/><text x="632.0" y="228.0" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600">AD</text><polyline points="420.0,244.0 423.1,243.8 426.2,243.5 429.4,243.1 432.5,242.5 435.6,241.9 438.7,241.2 441.8,240.4 445.0,239.5 448.1,238.6 451.2,237.6 454.3,236.6 457.4,235.4 460.6,234.3 463.7,233.0 466.8,231.8 469.9,230.4 473.0,229.1 476.2,227.6 479.3,226.1 482.4,224.6 485.5,223.0 488.6,221.4 491.8,219.8 494.9,218.1 498.0,216.3 501.1,214.5 504.2,212.7 507.4,210.8 510.5,208.9 513.6,206.9 516.7,204.9 519.8,202.9 523.0,200.8 526.1,198.7 529.2,196.5 532.3,194.4 535.4,192.1 538.6,189.9 541.7,187.6 544.8,185.2 547.9,182.9 551.0,180.5 554.2,178.0 557.3,175.6 560.4,173.1 563.5,170.5 566.6,167.9 569.8,165.3 572.9,162.7 576.0,160.0 579.1,157.3 582.2,154.6 585.4,151.8 588.5,149.0 591.6,146.2 594.7,143.3 597.8,140.4 601.0,137.5 604.1,134.6 607.2,131.6 610.3,128.6" fill="none" stroke="var(--ink3)" stroke-width="2.5"/><text x="620.4" y="128.0" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600">AS<tspan dy="4" style="font-size:10px">1</tspan><tspan dy="-4"> </tspan></text><polyline points="420.0,204.0 422.6,203.8 425.2,203.5 427.8,203.1 430.4,202.6 433.0,202.0 435.6,201.3 438.2,200.6 440.8,199.8 443.4,198.9 446.0,198.0 448.6,197.0 451.2,196.0 453.8,194.9 456.4,193.7 459.0,192.5 461.6,191.3 464.2,190.0 466.8,188.6 469.4,187.2 472.0,185.8 474.6,184.3 477.2,182.8 479.8,181.2 482.4,179.6 485.0,178.0 487.6,176.3 490.2,174.6 492.8,172.8 495.4,171.0 498.0,169.2 500.6,167.3 503.2,165.4 505.8,163.4 508.4,161.5 511.0,159.4 513.6,157.4 516.2,155.3 518.8,153.2 521.4,151.0 524.0,148.8 526.6,146.6 529.2,144.3 531.8,142.0 534.4,139.7 537.0,137.4 539.6,135.0 542.2,132.6 544.8,130.1 547.4,127.6 550.0,125.1 552.6,122.6 555.2,120.0 557.8,117.4 560.4,114.8 563.0,112.1 565.6,109.5" fill="none" stroke="var(--ink)" stroke-width="2.5"/><text x="559.6" y="88.0" text-anchor="end" style="font-size:13px;fill:var(--ink);font-weight:600">AS<tspan dy="4" style="font-size:10px">2</tspan><tspan dy="-4"> </tspan></text><rect x="532.6" y="165.0" width="14" height="14" transform="rotate(45 539.6 172.0)" fill="var(--panel2)" stroke="var(--ink)" stroke-width="1.5"/><rect x="504.0" y="141.0" width="14" height="14" transform="rotate(45 511.0 148.0)" fill="var(--panel2)" stroke="var(--ink)" stroke-width="1.5"/><text x="551.6" y="188.0" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">E</tspan><tspan dy="4" style="font-size:10px">1</tspan><tspan dy="-4"> </tspan></text><text x="499.0" y="142.0" text-anchor="end" style="font-size:13px;fill:var(--ink);font-weight:600"><tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">E</tspan><tspan dy="4" style="font-size:10px">2</tspan><tspan dy="-4"> </tspan></text><text x="420.0" y="304.0" text-anchor="start" style="font-size:13px;fill:var(--ink)">費用が増える → 物価 ↑、GDP ↓</text><text x="420.0" y="322.0" text-anchor="start" style="font-size:13px;fill:var(--ink2)">（スタグフレーション）</text></svg>
+<figcaption>左：需要が増えて AD 曲線が右へ動く（<i>E</i><sub>1</sub> → <i>E</i><sub>2</sub>）と、物価も GDP も上がる。右：費用（原材料価格や賃金）が増えて AS 曲線が左へ動くと、物価は上がるが GDP は下がる。横軸は <i>Y</i>、縦軸は <i>P</i>。</figcaption>
+</figure>
+<div class="scroll"><table>
+<thead><tr><th>名前</th><th>原因</th><th>曲線の動き</th><th><i>P</i></th><th><i>Y</i></th></tr></thead>
+<tbody>
+<tr><td><span data-term="ディマンドプル・インフレ">ディマンドプル・インフレ</span></td><td>総需要の増加（需要が物価を引っ張る）</td><td>AD が右へ</td><td>上がる</td><td>増える</td></tr>
+<tr><td><span data-term="コストプッシュ・インフレ">コストプッシュ・インフレ</span></td><td>費用の増加（費用が物価を押し上げる）</td><td>AS が左へ</td><td>上がる</td><td>減る</td></tr>
+</tbody></table></div>
+<p>コストプッシュ・インフレのように、物価が上がるのに GDP が減り失業が増える状況を<span data-term="スタグフレーション">スタグフレーション</span>（景気停滞 stagnation とインフレ inflation の合成語）と呼びます。</p>
+<p>マネタリストは、インフレは長期には貨幣供給量が増えすぎることが原因だと考えました（貨幣数量説。<a href="#c8-3">第8週</a>）。政府や中央銀行が貨幣を発行して支出を賄うと、貨幣の価値が下がって物価が上がります。これは貨幣を持つ人すべてに負担がかかるので<span data-term="インフレ税">インフレ税</span>と呼ばれます。また、人々が将来の物価上昇を予想する<span data-term="インフレ期待">インフレ期待</span>が、賃金や価格の設定を通じて実際の物価上昇を生むこともあります。中央銀行は将来の政策方針を事前に示して期待に働きかけることがあり、これを<span data-term="フォワード・ガイダンス">フォワード・ガイダンス</span>と呼びます。</p>
+
+<h4 id="c9-2">2. 名目金利と実質金利：フィッシャー方程式</h4>
+<p>銀行に預けて表示される利率は<span data-term="名目金利">名目金利</span> <i>i</i> です。物価も上がると、貨幣の価値が目減りするので、実際に増える購買力は小さくなります。物価上昇分を引いた利率を<span data-term="実質金利">実質金利</span> <i>r</i> と呼びます。</p>
+<figure class="fig" id="fv-fisher">
+<svg viewBox="0 0 720 230" role="img" aria-label="名目金利3%、期待インフレ率1%のとき、100万円の運用で財の個数は約2%しか増えない"><defs><marker id="ar-fisher" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--ink)"/></marker></defs><rect x="6.0" y="40.0" width="204" height="100" rx="8" fill="none" stroke="var(--ink)" stroke-width="1.5"/><text x="108.0" y="66.0" text-anchor="middle" style="font-size:13px;fill:var(--ink);font-weight:600">今年</text><text x="108.0" y="90.0" text-anchor="middle" style="font-size:13px;fill:var(--ink)">資産 100万円</text><text x="108.0" y="112.0" text-anchor="middle" style="font-size:13px;fill:var(--ink2)">財 1個 100円 → 10,000個</text><rect x="290.0" y="40.0" width="204" height="100" rx="8" fill="none" stroke="var(--ink)" stroke-width="1.5"/><text x="392.0" y="66.0" text-anchor="middle" style="font-size:13px;fill:var(--ink);font-weight:600">来年（名目）</text><text x="392.0" y="90.0" text-anchor="middle" style="font-size:13px;fill:var(--ink)">100万 × (1+0.03)</text><text x="392.0" y="112.0" text-anchor="middle" style="font-size:13px;fill:var(--ink2)">= 103万円（名目で +3%）</text><rect x="510.0" y="40.0" width="204" height="100" rx="8" fill="var(--panel2)" stroke="var(--ink)" stroke-width="2"/><text x="612.0" y="66.0" text-anchor="middle" style="font-size:13px;fill:var(--ink);font-weight:600">来年（実質）</text><text x="612.0" y="90.0" text-anchor="middle" style="font-size:13px;fill:var(--ink)">103万円 ÷ 101円</text><text x="612.0" y="112.0" text-anchor="middle" style="font-size:13px;fill:var(--ink2)">≈ 10,198個（+約2%）</text><line x1="210.0" y1="90.0" x2="288.0" y2="90.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-fisher)"/><line x1="494.0" y1="90.0" x2="508.0" y2="90.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-fisher)"/><text x="250.0" y="76.0" text-anchor="middle" style="font-size:13px;fill:var(--ink)">名目金利 3%</text><text x="250.0" y="112.0" text-anchor="middle" style="font-size:13px;fill:var(--ink2)">で運用</text><text x="360.0" y="168.0" text-anchor="middle" style="font-size:13px;fill:var(--ink2)">← 物価が 100円→101円（+1%）に上がった後の財の個数で測る →</text><text x="360.0" y="198.0" text-anchor="middle" style="font-size:13px;fill:var(--ink);font-weight:600">実質金利 <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">r</tspan> ≈ 名目金利 <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">i</tspan> − 期待インフレ率 <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">π</tspan><tspan dy="4" style="font-size:10px;font-family:'Source Serif 4',Georgia,serif;font-style:italic">e</tspan><tspan dy="-4"> </tspan> = 3% − 1% = 2%</text></svg>
+<figcaption>100万円を名目金利 3% で運用。物価が 1% 上がると見込むとき、来年の 103万円で買える財は約 10,198 個で、今年の 10,000 個から約 2% しか増えない。実質金利 ≈ 3% − 1% = 2%。</figcaption>
+</figure>
+<div class="eq"><i>r</i> ≈ <i>i</i> − <i>π</i><sup>e</sup>　（正確には 1 + <i>r</i> = (1 + <i>i</i>)/(1 + <i>π</i><sup>e</sup>)）<span class="rd"><i>r</i>：実質金利。<i>i</i>：名目金利。<i>π</i><sup>e</sup>：期待インフレ率（予想する物価上昇率）。この関係を<span data-term="フィッシャー方程式">フィッシャー方程式</span>と呼びます。<br>例：<i>i</i> = 3%、<i>π</i><sup>e</sup> = 1% → 近似で <i>r</i> = 2%。正確には 1.03/1.01 = 1.0198 → 1.98%。</span></div>
+<p>書き換えると <i>i</i> ≈ <i>r</i> + <i>π</i><sup>e</sup>。期待インフレ率が 1 上がると、実質金利が同じなら名目金利も 1 上がります。これを<span data-term="フィッシャー効果">フィッシャー効果</span>と呼びます。投資の判断で効くのは実質金利です。</p>
+
+<h4 id="c9-3">3. インフレ・デフレのコスト</h4>
+<div class="scroll"><table>
+<thead><tr><th>用語</th><th>何が起きるか</th></tr></thead>
+<tbody>
+<tr><td><span data-term="靴底コスト">靴底コスト</span></td><td>インフレで現金の価値が減るので、現金を持ち歩かず銀行へ何度も行く（靴底がすり減る）手間が増える</td></tr>
+<tr><td><span data-term="メニューコスト">メニューコスト</span></td><td>値札やメニューを書き換える費用がかかる</td></tr>
+<tr><td><span data-term="相対価格の歪み">相対価格の歪み</span></td><td>値上げの時期が店ごとに違い、物の価格の比が一時的に乱れて、資源配分が歪む</td></tr>
+<tr><td>税制の歪み</td><td>名目の所得や利子に課税するため、インフレで実質の負担が重くなる</td></tr>
+<tr><td>予期せぬ再分配</td><td>予想外のインフレは債権者（貸した側）から債務者（借りた側）へ、実質の価値を移す。デフレはその逆</td></tr>
+<tr><td><span data-term="ハイパーインフレ">ハイパーインフレ</span></td><td>物価が短期間に急激に上がり続け、貨幣が信用されなくなる</td></tr>
+<tr><td><span data-term="デフレ・スパイラル">デフレ・スパイラル</span></td><td>物価下落 → 企業の収益減 → 賃金・雇用減 → 需要減 → さらに物価下落、の悪循環</td></tr>
+<tr><td><span data-term="負債デフレ">負債デフレ</span>（フィッシャー）</td><td>デフレで借金の実質の重さが増し、返済に追われて支出が減り、さらに物価が下がる</td></tr>
+</tbody></table></div>
+<p>中央銀行が一定のインフレ率を目標に定める政策が<span data-term="インフレ・ターゲット">インフレ・ターゲット</span>、インフレ率が下がっていく（ただしプラスは保つ）ことが<span data-term="ディスインフレ">ディスインフレ</span>です。</p>
+
+<h4 id="c9-4">4. フィリップス曲線とオークンの法則</h4>
+<p>失業率 <i>u</i> が低いほど、労働市場が逼迫して賃金と物価が上がりやすく、インフレ率 <i>π</i> が高くなる関係が、<span data-term="フィリップス曲線">フィリップス曲線</span>です。</p>
+<figure class="fig" id="fv-phillips">
+<svg viewBox="0 0 720 320" role="img" aria-label="フィリップス曲線：失業率を横軸、インフレ率を縦軸にとると右下がり。インフレ率0のときの失業率が自然失業率"><defs><marker id="ar-phillips" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--ink)"/></marker></defs><line x1="80.0" y1="280.0" x2="80.0" y2="20.0" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-phillips)"/><line x1="80.0" y1="208.6" x2="574.0" y2="208.6" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar-phillips)"/><text x="84.0" y="10.0" text-anchor="start" style="font-size:13px;fill:var(--ink)">インフレ率 <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">π</tspan></text><text x="574.0" y="228.6" text-anchor="end" style="font-size:13px;fill:var(--ink)">失業率 <tspan style="font-family:'Source Serif 4',Georgia,serif;font-style:italic">u</tspan></text><polyline points="152.0,121.3 156.6,130.7 161.1,139.1 165.7,146.6 170.3,153.4 174.8,159.5 179.4,165.0 184.0,170.1 188.5,174.7 193.1,179.0 197.7,182.9 202.2,186.5 206.8,189.9 211.4,193.0 215.9,195.9 220.5,198.7 225.1,201.2 229.6,203.6 234.2,205.9 238.8,208.0 243.3,210.0 247.9,211.9 252.5,213.7 257.0,215.4 261.6,217.1 266.2,218.6 270.7,220.1 275.3,221.5 279.9,222.8 284.4,224.1 289.0,225.3 293.6,226.5 298.1,227.6 302.7,228.7 307.3,229.7 311.8,230.7 316.4,231.7 321.0,232.6 325.5,233.5 330.1,234.3 334.7,235.1 339.2,235.9 343.8,236.7 348.4,237.4 352.9,238.1 357.5,238.8 362.1,239.5 366.6,240.1 371.2,240.8 375.8,241.4 380.3,241.9 384.9,242.5 389.5,243.1 394.0,243.6 398.6,244.1 403.2,244.6 407.7,245.1 412.3,245.6 416.9,246.1 421.4,246.5 426.0,247.0 430.6,247.4 435.1,247.8 439.7,248.2 444.3,248.6 448.8,249.0 453.4,249.4 458.0,249.8 462.5,250.1 467.1,250.5 471.7,250.8 476.2,251.2 480.8,251.5 485.4,251.8 489.9,252.1 494.5,252.4 499.1,252.7 503.6,253.0 508.2,253.3 512.8,253.6 517.3,253.9" fill="none" stroke="var(--ink)" stroke-width="3"/><text x="314.7" y="115.7" text-anchor="start" style="font-size:13px;fill:var(--ink);font-weight:600">フィリップス曲線</text><text x="314.7" y="133.7" text-anchor="start" style="font-size:13px;fill:var(--ink2)">失業率が低いほどインフレ率が高い</text><line x1="240.0" y1="208.6" x2="240.0" y2="255.0" stroke="var(--ink3)" stroke-width="1" stroke-dasharray="4 4"/><circle cx="240.0" cy="208.6" r="5" fill="var(--panel2)" stroke="var(--ink)" stroke-width="1.5"/><text x="240.0" y="273.0" text-anchor="middle" style="font-size:13px;fill:var(--ink);font-weight:600">自然失業率（物価変動がないときの失業率）</text></svg>
+<figcaption>横軸：失業率 <i>u</i>、縦軸：インフレ率 <i>π</i>。右下がり。インフレ率が 0 のときの失業率が自然失業率。</figcaption>
+</figure>
+<p><span data-term="自然失業率">自然失業率</span>は、物価が安定している（インフレ率 0）ときの失業率です。景気が良く失業率が自然失業率を下回ると、インフレ圧力が強まります。</p>
+<p><span data-term="オークンの法則">オークンの法則</span>は、GDP と失業率の関係です。GDP が完全雇用GDP から下がると、失業率が自然失業率から上がる、という負の関係があります。</p>
+<aside class="col"><svg class="ic"><use href="#i-bulb"/></svg><div><b class="ct">3つの関係をつなげて覚える</b><p>需要 ↑ → GDP ↑（オークン：失業率 ↓）→ 失業率 ↓（フィリップス：インフレ率 ↑）→ 物価 ↑（ディマンドプル）。需要の変化が、GDP・失業・物価に同じ向きの変化として出ます。</p></div></aside>
+
+<h3><svg class="ic"><use href="#i-pen"/></svg>例題</h3>
+<div class="ex">
+<div class="lab"><svg class="ic"><use href="#i-pen"/></svg>例題9-1　実質金利</div>
+<div class="given">名目金利が 5%、期待インフレ率が 2% のとき、実質金利を近似式と正確な式で求めよ。</div>
+<div class="step"><b class="k">1</b><p>近似：<i>r</i> ≈ 5% − 2% = <span class="str">3%</span>。</p></div>
+<div class="step"><b class="k">2</b><p>正確：1 + <i>r</i> = 1.05/1.02 = 1.02941… → <i>r</i> ≈ <span class="str">2.94%</span>。近似との差は小さい。</p></div>
+</div>
+
+<h3><svg class="ic"><use href="#i-target"/></svg>練習</h3>
+<div class="pr">
+<span class="lab">練習9-1　名目金利・実質金利・インフレ率</span>
+<div class="given">(1) 実質金利を 1%、期待インフレ率を 2% とする。名目金利はいくらか。(2) 物価指数が去年 125、今年 130 のとき、インフレ率は何% か。(3) 名目金利 1%、インフレ率が 3% と予想されるとき、実質金利は（近似で）何% か。</div>
+<details><summary>答えと解き方</summary><div class="ans">
+<p>(1) <i>i</i> ≈ <i>r</i> + <i>π</i><sup>e</sup> = 1% + 2% = <span class="str">3%</span>。</p>
+<p>(2) (130 − 125)/125 = 0.04 → <span class="str">4%</span>。</p>
+<p>(3) <i>r</i> ≈ 1% − 3% = <span class="str">−2%</span>。実質金利がマイナス：預金しても購買力が減る状態。</p>
+</div></details>
+</div>
+<button class="donebtn" data-done="ch9" aria-pressed="false"><svg class="ic"><use href="#i-check"/></svg><span>この章を完了にする</span></button>
+</section>
+
+<!-- ===================== まとめ ===================== -->
+<section class="ch" id="sheet">
+<span class="num">まとめ</span>
+<h2>公式・手順の一枚まとめ</h2>
+<div class="scroll"><table>
+<thead><tr><th>何を求める</th><th>式・要点</th><th>どこで使う</th></tr></thead>
+<tbody>
+<tr><td>債務の推移</td><td><i>B</i><sub><i>t</i></sub> = (1 + <i>i</i>)<i>B</i><sub><i>t</i>−1</sub> − <i>PB</i></td><td><a href="#c5-4">第5回</a></td></tr>
+<tr><td>ドーマー条件</td><td>債務GDP比率が発散しない条件：<i>i</i> ≦ <i>g</i>（基礎的財政収支が均衡のとき）</td><td><a href="#c5-5">第5回</a></td></tr>
+<tr><td>均衡GDP</td><td><i>Y</i><sup>*</sup> = (<i>a</i> + <i>I</i> + <i>G</i>)/(1 − <i>c</i>)　税ありは (<i>a</i> + <i>I</i> + <i>G</i> − <i>cT</i>)/(1 − <i>c</i>)</td><td><a href="#c6-3">第6〜7週</a></td></tr>
+<tr><td>乗数</td><td>政府支出・投資 1/(1 − <i>c</i>)、租税 −<i>c</i>/(1 − <i>c</i>)</td><td><a href="#c6-4">第6〜7週</a></td></tr>
+<tr><td>金利決定→GDP</td><td><i>M</i> = <i>L</i>(<i>r</i>) → <i>r</i><sup>*</sup> → <i>I</i> = <i>b</i> − <i>dr</i><sup>*</sup> → <i>Y</i><sup>*</sup></td><td><a href="#c7-3">貨幣市場</a></td></tr>
+<tr><td>IS-LM</td><td>IS・LM を各々 <i>r</i> = の形に → 右辺を等しいとおく → <i>Y</i><sup>*</sup> → <i>r</i><sup>*</sup></td><td><a href="#c7-4">IS-LM</a></td></tr>
+<tr><td>AD 曲線</td><td><i>M</i>/<i>P</i> = <i>l</i>(<i>r</i>) の <i>r</i> を IS に代入して <i>r</i> を消す</td><td><a href="#c8-1">第8週</a></td></tr>
+<tr><td>AD-AS 均衡</td><td>AS の <i>Y</i> を AD に代入して <i>P</i><sup>*</sup>、続いて <i>Y</i><sup>*</sup></td><td><a href="#c8-2">第8週</a></td></tr>
+<tr><td>完全雇用</td><td><i>Y</i> = <i>Y</i><sub>F</sub> を IS に入れて <i>r</i>、貨幣市場の式から <i>P</i></td><td><a href="#c8-3">第8週</a></td></tr>
+<tr><td>実質金利</td><td><i>r</i> ≈ <i>i</i> − <i>π</i><sup>e</sup></td><td><a href="#c9-2">第9週</a></td></tr>
+</tbody></table></div>
+</section>
+
+<!-- ===================== ひっかけ一覧 ===================== -->
+<section class="ch" id="traps">
+<span class="num">ひっかけ</span>
+<h2>よく出る誤りの選択肢</h2>
+<div class="scroll"><table>
+<thead><tr><th>誤りの言い方</th><th>どこが違う</th><th>正しくは</th></tr></thead>
+<tbody>
+<tr><td>政府支出を増やすと、金利は下がる</td><td>GDP が増えて貨幣の取引需要が増える</td><td>金利は上がる（クラウディング・アウト）</td></tr>
+<tr><td>貨幣供給を増やすと、IS 曲線が動く</td><td>貨幣は貨幣市場の話</td><td>LM 曲線が右へ動く</td></tr>
+<tr><td>物価が上がると AD 曲線が左に動く</td><td>物価の変化は曲線上の移動</td><td>AD 曲線は右下がりで、物価上昇は曲線上を左へ動くだけ</td></tr>
+<tr><td>租税乗数は 1/(1 − <i>c</i>)</td><td>減税は消費を通じて一部のみ効く</td><td>−<i>c</i>/(1 − <i>c</i>)（絶対値は支出乗数より 1 小さい）</td></tr>
+<tr><td>完全雇用で <i>G</i> を増やすと GDP が増える</td><td>AS が垂直なので産出量は増やせない</td><td>物価だけが上がる</td></tr>
+<tr><td>コストプッシュで GDP は増える</td><td>AS が左へ動く</td><td>物価は上がり、GDP は減る（スタグフレーション）</td></tr>
+<tr><td>実質金利 = 名目金利 + インフレ率</td><td>符号が逆</td><td><i>r</i> ≈ <i>i</i> − <i>π</i><sup>e</sup></td></tr>
+<tr><td>金利が高いと投資が増える</td><td>金利は借入費用</td><td>投資は金利の減少関数</td></tr>
+</tbody></table></div>
+</section>
+
+<!-- ===================== 演習 ===================== -->
+<section class="ch" id="drill">
+<div class="chh"><div><span class="num">演習</span><h2>配布の演習問題を解く</h2></div></div>
+<div class="goal"><b>進め方</b>　まず紙に自分で解く。止まったら「思い出す」で前提を確認し、それでも進まなければ「ヒント」、最後に「答えと解き方」で答え合わせ。補足資料の問1〜5には配布の解答がないので、ここでは解答を作りました（検算済み）。</div>
+<nav class="drillnav" aria-label="演習の問題一覧"><a href="#dh-1">補足 問1 45度線</a><a href="#dh-2">補足 問2 IS</a><a href="#dh-3">補足 問3 LM</a><a href="#dh-4">補足 問4 IS-LM</a><a href="#dh-5">補足 問5 AD</a><a href="#d67-1">練習① 貨幣供給</a><a href="#d67-2">練習② IS-LM</a><a href="#d67-3">練習③ 貨幣需要 Y/r</a><a href="#d8-0">第8週 確認問題</a><a href="#d8-1">第8週 練習①</a><a href="#d8-2">第8週 練習②</a></nav>
+
+<div class="pr" id="dh-1">
+<span class="lab">補足 問1　45度線モデルの均衡GDP</span>
+<div class="given">消費関数 <i>C</i> = 0.5(<i>Y</i> − <i>T</i>) + 30、投資 <i>I</i> = 20、租税 <i>T</i> = 10、政府支出 <i>G</i> = 30 の経済（このとき <i>D</i> = 0.5<i>Y</i> + 75、<i>Y</i><sup>*</sup> = 150）。(1) <i>G</i> を 10 に変えたときの均衡GDP。(2) <i>T</i> を 0 に変えたときの均衡GDP。</div>
+<div class="tv"><b>この問題で使う値</b><i>c</i> = 0.5、<i>a</i> = 30、<i>I</i> = 20。均衡条件 <i>Y</i> = <i>C</i> + <i>I</i> + <i>G</i>。</div>
+<details class="recall"><summary><span aria-hidden="true">↩</span> 思い出す：税ありの均衡GDP</summary><div><p><i>Y</i><sup>*</sup> = (<i>a</i> + <i>I</i> + <i>G</i> − <i>cT</i>)/(1 − <i>c</i>)。</p><p class="go"><a class="jump" href="#c6-3">均衡GDP の節へ移動する →</a></p></div></details>
+<details class="hint"><summary>ヒント</summary><div class="ans"><p>変わるのは <i>G</i> だけ（(2) は <i>T</i> だけ）。公式の該当する数字だけを入れ替える。</p></div></details>
+<details><summary>答えと解き方</summary><div class="ans">
+<p class="why"><b>この問題の全体像</b>　公式に当てはめ直すだけの問題。元の経済の均衡は 150。</p>
+<p>(1) <i>Y</i> = 0.5(<i>Y</i> − 10) + 30 + 20 + 10 = 0.5<i>Y</i> + 55。0.5<i>Y</i> = 55 → <i>Y</i><sup>*</sup> = <span class="str">110</span>。<span class="dim">確かめ：乗数 2 × (−20) = −40、150 − 40 = 110。</span></p>
+<p>(2) <i>Y</i> = 0.5<i>Y</i> + 30 + 20 + 30 = 0.5<i>Y</i> + 80 → <i>Y</i><sup>*</sup> = <span class="str">160</span>。<span class="dim">確かめ：租税乗数 −1 × (−10) = +10、150 + 10 = 160。</span></p>
+<p class="why"><b>答えの意味</b>　支出を 20 減らすと GDP は 40 減る（乗数 2）。税を 10 減らすと GDP は 10 しか増えない（租税乗数 −1）。</p>
+</div></details>
+</div>
+
+<div class="pr" id="dh-2">
+<span class="lab">補足 問2　IS 曲線を求める</span>
+<div class="given">(1) <i>C</i> = 0.3<i>Y</i> − <i>r</i>、<i>I</i> = 4 − 5<i>r</i>、<i>G</i> = 5 のときの IS 曲線。(2) <i>C</i> = 0.5<i>Y</i> + 1、<i>I</i> = 10 − 2<i>r</i>、<i>G</i> = 5 のときの IS 曲線。（<i>r</i> = の形で答える）</div>
+<div class="tv"><b>この問題で使う式</b>財市場の均衡 <i>Y</i> = <i>C</i> + <i>I</i> + <i>G</i>。</div>
+<details class="recall"><summary><span aria-hidden="true">↩</span> 思い出す：IS の導き方</summary><div><p>例題7-2 と同じ。<i>C</i>、<i>I</i>、<i>G</i> を足して <i>Y</i> と等しいとおき、<i>r</i> について解く。</p><p class="go"><a class="jump" href="#c7-4">IS-LM の節へ移動する →</a></p></div></details>
+<details class="hint"><summary>ヒント</summary><div class="ans"><p>(1) は消費の中にも <i>r</i> があるので、<i>r</i> の項は 2 つ。まとめてから割る。</p></div></details>
+<details><summary>答えと解き方</summary><div class="ans">
+<p class="why"><b>この問題の全体像</b>　代入 → <i>Y</i> の項を左へ → <i>r</i> の係数で割る。</p>
+<p>(1) <i>Y</i> = 0.3<i>Y</i> − <i>r</i> + 4 − 5<i>r</i> + 5 = 0.3<i>Y</i> + 9 − 6<i>r</i>。0.7<i>Y</i> = 9 − 6<i>r</i>、6<i>r</i> = 9 − 0.7<i>Y</i>、<span class="str"><i>r</i> = 1.5 − (7/60)<i>Y</i></span>。</p>
+<p>(2) <i>Y</i> = 0.5<i>Y</i> + 1 + 10 − 2<i>r</i> + 5 = 0.5<i>Y</i> + 16 − 2<i>r</i>。0.5<i>Y</i> = 16 − 2<i>r</i>、<span class="str"><i>r</i> = 8 − 0.25<i>Y</i></span>。</p>
+<p class="why"><b>答えの意味</b>　どちらも <i>Y</i> の係数が負 → 右下がり。(1) の 7/60 は 0.7÷6。</p>
+</div></details>
+</div>
+
+<div class="pr" id="dh-3">
+<span class="lab">補足 問3　LM 曲線を求める</span>
+<div class="given">(1) 貨幣需要 <i>L</i> = 2.4<i>Y</i> − 3<i>r</i>、貨幣供給 <i>M</i> = 5。(2) <i>L</i> = 0.5<i>Y</i> − 5<i>r</i>、<i>M</i> = 15。それぞれの LM 曲線を <i>r</i> = の形で求めよ。</div>
+<div class="tv"><b>この問題で使う式</b>貨幣市場の均衡 <i>M</i> = <i>L</i>。</div>
+<details class="hint"><summary>ヒント</summary><div class="ans"><p><i>r</i> の項を右辺に、定数を左辺に動かしてから割る。</p></div></details>
+<details><summary>答えと解き方</summary><div class="ans">
+<p class="why"><b>この問題の全体像</b>　<i>M</i> = <i>L</i> を立てて <i>r</i> について解くだけ。</p>
+<p>(1) 5 = 2.4<i>Y</i> − 3<i>r</i> → 3<i>r</i> = 2.4<i>Y</i> − 5 → <span class="str"><i>r</i> = 0.8<i>Y</i> − 5/3</span>。</p>
+<p>(2) 15 = 0.5<i>Y</i> − 5<i>r</i> → 5<i>r</i> = 0.5<i>Y</i> − 15 → <span class="str"><i>r</i> = 0.1<i>Y</i> − 3</span>。</p>
+<p class="why"><b>答えの意味</b>　<i>M</i> が 5 → 15 のように大きいと、同じ <i>Y</i> での <i>r</i> は低い（切片が下がる＝LM が下へ・右へ動く）。</p>
+</div></details>
+</div>
+
+<div class="pr" id="dh-4">
+<span class="lab">補足 問4　IS-LM の交点</span>
+<div class="given"><i>C</i> = 0.2<i>Y</i> + 11、<i>I</i> = 4 − 10<i>r</i>、<i>G</i> = 5、<i>L</i> = 0.5<i>Y</i> − 5<i>r</i>、<i>M</i> = 20 のとき、IS 曲線、LM 曲線、<i>Y</i><sup>*</sup>、<i>r</i><sup>*</sup> を求めよ。</div>
+<div class="tv"><b>この問題で使う式</b><i>Y</i> = <i>C</i> + <i>I</i> + <i>G</i>、<i>M</i> = <i>L</i>。</div>
+<details class="recall"><summary><span aria-hidden="true">↩</span> 思い出す：IS-LM を解く手順</summary><div><p class="go"><a class="jump" href="#c7-4">手順の枠へ移動する →</a></p></div></details>
+<details class="hint"><summary>ヒント</summary><div class="ans"><p>IS と LM を別々に <i>r</i> = の形にして、右辺を等しいとおく。</p></div></details>
+<details><summary>答えと解き方</summary><div class="ans">
+<p class="why"><b>この問題の全体像</b>　例題7-3 と同じ型。数字だけ違う。</p>
+<p>IS：<i>Y</i> = 0.2<i>Y</i> + 11 + 4 − 10<i>r</i> + 5 = 0.2<i>Y</i> + 20 − 10<i>r</i> → 0.8<i>Y</i> = 20 − 10<i>r</i> → <span class="str"><i>r</i> = 2 − 0.08<i>Y</i></span>。</p>
+<p>LM：0.5<i>Y</i> − 5<i>r</i> = 20 → <span class="str"><i>r</i> = 0.1<i>Y</i> − 4</span>。</p>
+<p>2 − 0.08<i>Y</i> = 0.1<i>Y</i> − 4 → 6 = 0.18<i>Y</i> → <i>Y</i><sup>*</sup> = <span class="str">100/3 ≈ 33.3</span>。<i>r</i><sup>*</sup> = 10/3 − 4 = <span class="str">−2/3 ≈ −0.67</span>。検算（IS）：2 − 0.08 × 100/3 = 2 − 8/3 = −2/3。</p>
+<p class="why"><b>答えの意味</b>　金利が負になった。式どおりの答えで正解。現実には金利を 0 より下げにくい（<a href="#c7-3">ゼロ金利制約・流動性の罠</a>）ので、この経済は金融緩和が効かない状態を表しているとも読める。</p>
+</div></details>
+</div>
+
+<div class="pr" id="dh-5">
+<span class="lab">補足 問5　AD 曲線を求める</span>
+<div class="given"><i>L</i> = <i>P</i>(0.4<i>Y</i> − 100<i>r</i>)、<i>C</i> = 0.5<i>Y</i>、<i>I</i> = 30 − 50<i>r</i>、<i>M</i> = 500、<i>G</i> = 10 のとき、AD 曲線を <i>P</i> = の形で求めよ。</div>
+<div class="tv"><b>この問題で使う式</b>IS：<i>Y</i> = <i>C</i> + <i>I</i> + <i>G</i>。LM：<i>M</i> = <i>L</i>。</div>
+<details class="recall"><summary><span aria-hidden="true">↩</span> 思い出す：AD の導き方</summary><div><p class="go"><a class="jump" href="#c8-1">AD 曲線の節へ移動する →</a></p></div></details>
+<details class="hint"><summary>ヒント</summary><div class="ans"><p>IS から「100<i>r</i> = …」、LM から「100<i>r</i> = …」の形を作ると、<i>r</i> を消しやすい。</p></div></details>
+<details><summary>答えと解き方</summary><div class="ans">
+<p class="why"><b>この問題の全体像</b>　IS を作る → LM を作る → <i>r</i> を消して <i>Y</i> と <i>P</i> だけにする。</p>
+<p>IS：<i>Y</i> = 0.5<i>Y</i> + 30 − 50<i>r</i> + 10 → 0.5<i>Y</i> = 40 − 50<i>r</i> → 100<i>r</i> = 80 − <i>Y</i>。</p>
+<p>LM：500 = <i>P</i>(0.4<i>Y</i> − 100<i>r</i>)。100<i>r</i> を代入：500 = <i>P</i>(0.4<i>Y</i> − 80 + <i>Y</i>) = <i>P</i>(1.4<i>Y</i> − 80)。</p>
+<p>よって <span class="str"><i>P</i> = 500/(1.4<i>Y</i> − 80)</span>（= 2500/(7<i>Y</i> − 400)）。</p>
+<p class="why"><b>答えの意味</b>　<i>Y</i> が大きいほど分母が大きく <i>P</i> は小さい → 右下がり。1.4<i>Y</i> − 80 ＞ 0 でないと意味がない（<i>Y</i> ＞ 約 57）。</p>
+</div></details>
+</div>
+
+<div class="pr" id="d67-1">
+<span class="lab">第6〜7週 練習①　貨幣供給と GDP</span>
+<div class="given"><i>C</i> = 0.8<i>Y</i> + 15、<i>I</i> = 10 − 15<i>r</i>、<i>L</i> = 40 − 50<i>r</i>、<i>M</i> = 30、<i>G</i> = 5。(1) 均衡金利と均衡GDP。(2) <i>M</i> を 40 に増やしたとき、<i>M</i> を 20 に減らしたとき、それぞれ均衡GDP はいくら変わるか。</div>
+<div class="tv"><b>この問題で使う式</b><i>M</i> = <i>L</i>(<i>r</i>) → <i>I</i> = 10 − 15<i>r</i> → <i>Y</i> = <i>C</i> + <i>I</i> + <i>G</i>。</div>
+<details class="recall"><summary><span aria-hidden="true">↩</span> 思い出す：金利 → 投資 → GDP</summary><div><p class="go"><a class="jump" href="#fv-three">3つの図を見る →</a>　<a class="jump" href="#c7-3">節へ移動する →</a></p></div></details>
+<details class="hint"><summary>ヒント</summary><div class="ans"><p>まず貨幣市場だけで <i>r</i> を決める。<i>Y</i> は使わない。</p></div></details>
+<details><summary>答えと解き方</summary><div class="ans">
+<p class="why"><b>この問題の全体像</b>　貨幣市場 → 投資 → 財市場の順に 1 つずつ解く。</p>
+<p>(1) 30 = 40 − 50<i>r</i> → <i>r</i><sup>*</sup> = <span class="str">0.2</span>。<i>I</i> = 10 − 3 = 7。<i>Y</i> = 0.8<i>Y</i> + 15 + 7 + 5 → 0.2<i>Y</i> = 27 → <i>Y</i><sup>*</sup> = <span class="str">135</span>。</p>
+<p>(2) <i>M</i> = 40：<i>r</i> = 0、<i>I</i> = 10、0.2<i>Y</i> = 30 → <i>Y</i> = 150。変化 <span class="str">+15</span>。<i>M</i> = 20：<i>r</i> = 0.4、<i>I</i> = 4、0.2<i>Y</i> = 24 → <i>Y</i> = 120。変化 <span class="str">−15</span>。</p>
+<p class="why"><b>答えの意味</b>　乗数は 1/0.2 = 5。<i>M</i> が 10 増えると <i>I</i> が 3 増え、3 × 5 = 15 の GDP 増。</p>
+</div></details>
+</div>
+
+<div class="pr" id="d67-2">
+<span class="lab">第6〜7週 練習②　IS-LM と政策</span>
+<div class="given"><i>C</i> = 0.5<i>Y</i>、<i>I</i> = 4 − 10<i>r</i>、<i>G</i> = 0、<i>L</i> = 0.5<i>Y</i> − 10<i>r</i>、<i>M</i> = 2。(1) IS 曲線と LM 曲線。(2) <i>Y</i><sup>*</sup>, <i>r</i><sup>*</sup>。(3) <i>G</i> を 1 にしたとき。(4) <i>G</i> = 0 に戻し <i>M</i> を 3 にしたとき。</div>
+<div class="tv"><b>この問題で使う式</b>IS：<i>Y</i> = <i>C</i> + <i>I</i> + <i>G</i>。LM：<i>M</i> = <i>L</i>。</div>
+<details class="recall"><summary><span aria-hidden="true">↩</span> 思い出す：政策と曲線の動き</summary><div><p class="go"><a class="jump" href="#fv-policy">政策の図を見る →</a></p></div></details>
+<details class="hint"><summary>ヒント</summary><div class="ans"><p>(3) は IS の定数だけ、(4) は LM の定数だけが変わる。</p></div></details>
+<details><summary>答えと解き方</summary><div class="ans">
+<p class="why"><b>この問題の全体像</b>　手順カードどおり。(3)(4) は変更部分だけ作り直す。</p>
+<p>(1) IS：0.5<i>Y</i> = 4 − 10<i>r</i> → <span class="str"><i>r</i> = 0.4 − 0.05<i>Y</i></span>。LM：10<i>r</i> = 0.5<i>Y</i> − 2 → <span class="str"><i>r</i> = 0.05<i>Y</i> − 0.2</span>。</p>
+<p>(2) 0.4 − 0.05<i>Y</i> = 0.05<i>Y</i> − 0.2 → 0.6 = 0.1<i>Y</i> → <i>Y</i><sup>*</sup> = <span class="str">6</span>、<i>r</i><sup>*</sup> = <span class="str">0.1</span>。</p>
+<p>(3) IS：0.5<i>Y</i> = 5 − 10<i>r</i> → <i>r</i> = 0.5 − 0.05<i>Y</i>。0.5 − 0.05<i>Y</i> = 0.05<i>Y</i> − 0.2 → <i>Y</i><sup>*</sup> = <span class="str">7</span>、<i>r</i><sup>*</sup> = <span class="str">0.15</span>。</p>
+<p>(4) LM：10<i>r</i> = 0.5<i>Y</i> − 3 → <i>r</i> = 0.05<i>Y</i> − 0.3。0.4 − 0.05<i>Y</i> = 0.05<i>Y</i> − 0.3 → <i>Y</i><sup>*</sup> = <span class="str">7</span>、<i>r</i><sup>*</sup> = <span class="str">0.05</span>。</p>
+<p class="why"><b>答えの意味</b>　どちらも GDP は 6 → 7。ただし財政支出は金利を上げ（0.1 → 0.15）、金融緩和は金利を下げる（0.1 → 0.05）。<a href="#fv-policy">図</a>の 2 つのパネルに対応。</p>
+</div></details>
+</div>
+
+<div class="pr" id="d67-3">
+<span class="lab">第6〜7週 練習③　貨幣需要が <i>Y</i>/<i>r</i> の形</span>
+<div class="given"><i>T</i> = 3、<i>G</i> = 5、<i>M</i> = 2、<i>C</i> = 5 + 0.8(<i>Y</i> − <i>T</i>)、<i>I</i> = 5 − <i>r</i>、貨幣需要 <i>L</i> = <i>Y</i>/<i>r</i>。<i>Y</i><sup>*</sup>, <i>r</i><sup>*</sup> を求めよ。（授業資料の式は画像から読み取ったため、原本で確認してください。）</div>
+<div class="tv"><b>この問題で使う式</b>IS：<i>Y</i> = <i>C</i> + <i>I</i> + <i>G</i>。LM：<i>M</i> = <i>Y</i>/<i>r</i>。</div>
+<details class="hint"><summary>ヒント</summary><div class="ans"><p>LM は <i>r</i> を左辺に出すと <i>r</i> = <i>Y</i>/<i>M</i> で、とても簡単な形になる。</p></div></details>
+<details><summary>答えと解き方</summary><div class="ans">
+<p class="why"><b>この問題の全体像</b>　LM が <i>Y</i>/<i>r</i> の形でも、<i>r</i> = の形に直せば同じ手順。</p>
+<p>IS：<i>Y</i> = 5 + 0.8<i>Y</i> − 2.4 + 5 − <i>r</i> + 5 = 0.8<i>Y</i> + 12.6 − <i>r</i> → <span class="str"><i>r</i> = 12.6 − 0.2<i>Y</i></span>。LM：2 = <i>Y</i>/<i>r</i> → <span class="str"><i>r</i> = <i>Y</i>/2</span>。</p>
+<p><i>Y</i>/2 = 12.6 − 0.2<i>Y</i> → 0.7<i>Y</i> = 12.6 → <i>Y</i><sup>*</sup> = <span class="str">18</span>、<i>r</i><sup>*</sup> = <span class="str">9</span>。</p>
+<p class="why"><b>答えの意味</b>　<i>I</i> = 5 − 9 = −4 は現実には負にならない値で、数字を機械的に解いた結果。式どおりに答えれば正解。</p>
+</div></details>
+</div>
+
+<div class="pr" id="d8-0">
+<span class="lab">第8週 確認問題　AD 曲線</span>
+<div class="given">IS 曲線が <i>r</i> = 0.5 − <i>Y</i>/40、貨幣需要 <i>L</i> = <i>P</i>/<i>r</i>、貨幣供給 <i>M</i> = 10。AD 曲線を求め、<i>P</i> = 2、<i>P</i> = 4 のときの <i>Y</i> を求めよ。</div>
+<div class="tv"><b>この問題で使う式</b>LM：<i>M</i> = <i>L</i>。</div>
+<details class="recall"><summary><span aria-hidden="true">↩</span> 思い出す：AD の導出</summary><div><p class="go"><a class="jump" href="#fv-adderive">図を見る →</a></p></div></details>
+<details class="hint"><summary>ヒント</summary><div class="ans"><p>10 = <i>P</i>/<i>r</i> から <i>r</i> を <i>P</i> で表す。</p></div></details>
+<details><summary>答えと解き方</summary><div class="ans">
+<p class="why"><b>この問題の全体像</b>　貨幣市場から <i>r</i> = <i>P</i>/10 → IS に代入。</p>
+<p>0.5 − <i>Y</i>/40 = <i>P</i>/10 → <span class="str"><i>P</i> = 5 − <i>Y</i>/4</span>（<i>Y</i> = 20 − 4<i>P</i>）。<i>P</i> = 2：<i>Y</i> = <span class="str">12</span>（<i>r</i> = 0.2）。<i>P</i> = 4：<i>Y</i> = <span class="str">4</span>（<i>r</i> = 0.4）。</p>
+<p class="why"><b>答えの意味</b>　物価が 2 倍になると金利も 2 倍、GDP は 12 → 4。右下がりの AD。</p>
+</div></details>
+</div>
+
+<div class="pr" id="d8-1">
+<span class="lab">第8週 練習①　AD-AS と政策</span>
+<div class="given"><i>L</i> = 10<i>P</i>/<i>r</i>、<i>C</i> = 5 + 0.5<i>Y</i>、<i>I</i> = 20 − 100<i>r</i>、<i>M</i> = 1000、<i>G</i> = 5、AS 曲線 <i>Y</i> = 10<i>P</i>。(1) AD 曲線。(2) <i>P</i><sup>*</sup>, <i>Y</i><sup>*</sup>。(3) <i>G</i> を 18 増やしたときの変化。(4) <i>M</i> を 300 増やしたときの変化。</div>
+<div class="tv"><b>この問題で使う式</b>LM：1000 = 10<i>P</i>/<i>r</i>。IS：<i>Y</i> = <i>C</i> + <i>I</i> + <i>G</i>。</div>
+<details class="recall"><summary><span aria-hidden="true">↩</span> 思い出す：AD-AS の図</summary><div><p class="go"><a class="jump" href="#fv-adas">図を見る →</a></p></div></details>
+<details class="hint"><summary>ヒント</summary><div class="ans"><p>LM から <i>r</i> = <i>P</i>/100。IS は 0.5<i>Y</i> = 30 − 100<i>r</i>。</p></div></details>
+<details><summary>答えと解き方</summary><div class="ans">
+<p class="why"><b>この問題の全体像</b>　AD を作り、AS と連立。政策は AD の定数の変化。</p>
+<p>(1) LM：<i>r</i> = <i>P</i>/100。IS：0.5<i>Y</i> = 30 − 100<i>r</i> → <i>r</i> = 0.3 − <i>Y</i>/200。等しいとおくと <span class="str"><i>P</i> = 30 − <i>Y</i>/2</span>。</p>
+<p>(2) <i>Y</i> = 10<i>P</i> を代入：<i>P</i> = 30 − 5<i>P</i> → <i>P</i><sup>*</sup> = <span class="str">5</span>、<i>Y</i><sup>*</sup> = <span class="str">50</span>（<i>r</i> = 0.05）。</p>
+<p>(3) <i>G</i> = 23：0.5<i>Y</i> = 48 − 100<i>r</i> → <i>P</i> = 48 − <i>Y</i>/2。<i>P</i> = 48 − 5<i>P</i> → <i>P</i> = <span class="str">8</span>、<i>Y</i> = <span class="str">80</span>（<i>ΔY</i> = +30）。</p>
+<p>(4) <i>M</i> = 1300：<i>r</i> = <i>P</i>/130。<i>P</i>/130 = 0.3 − <i>Y</i>/200 → <i>P</i> = 39 − 0.65<i>Y</i>。<i>P</i> = 39 − 6.5<i>P</i> → <i>P</i> = <span class="str">5.2</span>、<i>Y</i> = <span class="str">52</span>（<i>ΔY</i> = +2）。</p>
+<p class="why"><b>答えの意味</b>　AS が右上がりなので、AD が右に動くと物価も上がり、その分 GDP の増え方が小さくなる。この数字では財政政策（+30）のほうが金融政策（+2）より効く。</p>
+</div></details>
+</div>
+
+<div class="pr" id="d8-2">
+<span class="lab">第8週 練習②　完全雇用のとき</span>
+<div class="given"><i>L</i> = <i>P</i>(70 − 200<i>r</i>)、<i>C</i> = 0.6<i>Y</i> + 40、<i>I</i> = 30 − 100<i>r</i>、<i>M</i> = 600、<i>G</i> = 20、完全雇用GDP <i>Y</i><sub>F</sub> = 200。(1) 均衡の <i>r</i>, <i>P</i>。(2) <i>G</i> を 10 増やしたときの <i>r</i>, <i>P</i>。(3) <i>M</i> を 300 増やしたときの <i>P</i>。</div>
+<div class="tv"><b>この問題で使う式</b><i>Y</i> = <i>Y</i><sub>F</sub> = 200 で固定。IS で <i>r</i>、LM（<i>M</i> = <i>L</i>）で <i>P</i>。</div>
+<details class="recall"><summary><span aria-hidden="true">↩</span> 思い出す：完全雇用のとき</summary><div><p class="go"><a class="jump" href="#fv-fullemp">図を見る →</a></p></div></details>
+<details class="hint"><summary>ヒント</summary><div class="ans"><p><i>Y</i> = 200 を IS に代入して <i>r</i> を出す。</p></div></details>
+<details><summary>答えと解き方</summary><div class="ans">
+<p class="why"><b>この問題の全体像</b>　<i>Y</i> は既知。IS から <i>r</i>、LM から <i>P</i> を順に出す。</p>
+<p>(1) IS：200 = 0.6 × 200 + 40 + 30 − 100<i>r</i> + 20 = 210 − 100<i>r</i> → <i>r</i> = <span class="str">0.1</span>。LM：600 = <i>P</i>(70 − 20) = 50<i>P</i> → <i>P</i> = <span class="str">12</span>。</p>
+<p>(2) <i>G</i> = 30：200 = 220 − 100<i>r</i> → <i>r</i> = <span class="str">0.2</span>。600 = <i>P</i>(70 − 40) = 30<i>P</i> → <i>P</i> = <span class="str">20</span>（+8）。</p>
+<p>(3) <i>r</i> = 0.1 のまま。900 = 50<i>P</i> → <i>P</i> = <span class="str">18</span>（+6）。</p>
+<p class="why"><b>答えの意味</b>　どの政策でも <i>Y</i> は 200 のまま。<i>G</i> の増加は金利も物価も上げ、<i>M</i> の増加は物価だけを上げる（貨幣数量説の方向）。</p>
+</div></details>
+</div>
+<p class="dim">出典：マクロ経済学Ⅰ 第6〜7週・第8週の練習問題・確認問題、および補足資料「短期の経済分析」の問1〜5（担当教員作成）。問題文は配布資料のとおり（一部、問題が自己完結するよう条件を補った）。解答は問1〜5を除き配布の解答をもとに、途中の式と説明を補っています。</p>
+</section>
+
+<section class="ch" id="test">
+<div class="chh"><div><span class="num">本番</span><h2>確認テスト（当サイトの作問）</h2></div></div>
+<p>各問、正しいものをすべて選んで「採点」。採点後に全選択肢の解説が出ます。実際の試験問題ではなく、当サイトが作った練習用です。</p>
+<p class="score" id="totalScore">採点済み 0 問</p>
+<div class="qz" data-q="1">
+<h3>問1</h3>
+<div class="given">IS-LM モデル（<i>P</i> 一定）で、政府支出 <i>G</i> を増やしたときの変化として、正しいものをすべて選べ。</div>
+<ul class="opts">
+<li data-ok><label><input type="checkbox"><span class="k">ア</span><span>IS 曲線が右へ動く</span><span class="exp"><span class="verd">正しい</span>IS は財市場の均衡。<i>G</i> が増えると同じ金利での均衡GDP が増える → <a href="#c7-5">政策分析</a></span></label></li>
+<li data-ok><label><input type="checkbox"><span class="k">イ</span><span>均衡GDP が増える</span><span class="exp"><span class="verd">正しい</span>IS が右へ動くので増える。</span></label></li>
+<li data-ok><label><input type="checkbox"><span class="k">ウ</span><span>均衡金利が上がる</span><span class="exp"><span class="verd">正しい</span>GDP が増え取引需要が増えるので、LM に沿って金利が上がる。</span></label></li>
+<li><label><input type="checkbox"><span class="k">エ</span><span>LM 曲線が右へ動く</span><span class="exp"><span class="verd">誤り</span>LM は貨幣市場の関係で、<i>G</i> では動かない（動くのは <i>M</i> が変わるとき）。</span></label></li>
+<li><label><input type="checkbox"><span class="k">オ</span><span>民間投資が増える</span><span class="exp"><span class="verd">誤り</span>金利が上がって減る（クラウディング・アウト）。</span></label></li>
+</ul>
+<div class="qbar"><button type="button" class="grade">採点</button><button type="button" class="sub reset">やり直す</button><span class="res" aria-live="polite"></span></div>
+</div>
+<div class="qz" data-q="2">
+<h3>問2</h3>
+<div class="given">貨幣供給 <i>M</i> を増やす金融緩和の効果として、正しいものをすべて選べ。</div>
+<ul class="opts">
+<li data-ok><label><input type="checkbox"><span class="k">ア</span><span>LM 曲線が右（下）へ動く</span><span class="exp"><span class="verd">正しい</span>同じ <i>Y</i> でも金利が下がるため。</span></label></li>
+<li data-ok><label><input type="checkbox"><span class="k">イ</span><span>均衡金利が下がる</span><span class="exp"><span class="verd">正しい</span>貨幣が余るので金利が下がる。</span></label></li>
+<li data-ok><label><input type="checkbox"><span class="k">ウ</span><span>投資が増え、均衡GDP が増える</span><span class="exp"><span class="verd">正しい</span>金利低下 → 投資増 → 乗数効果。</span></label></li>
+<li><label><input type="checkbox"><span class="k">エ</span><span>IS 曲線が左へ動く</span><span class="exp"><span class="verd">誤り</span>IS は財市場の関係で、<i>M</i> では動かない。</span></label></li>
+<li><label><input type="checkbox"><span class="k">オ</span><span>金利が下がらなくても必ず GDP が増える</span><span class="exp"><span class="verd">誤り</span>金利が 0 に近い流動性の罠では効きにくい → <a href="#c7-3">流動性の罠</a></span></label></li>
+</ul>
+<div class="qbar"><button type="button" class="grade">採点</button><button type="button" class="sub reset">やり直す</button><span class="res" aria-live="polite"></span></div>
+</div>
+<div class="qz" data-q="3">
+<h3>問3</h3>
+<div class="given"><i>C</i> = 0.5<i>Y</i> + 1、<i>I</i> = 4 − 5<i>r</i>、<i>G</i> = 5 のとき、IS 曲線として正しいものを選べ。</div>
+<ul class="opts">
+<li data-ok><label><input type="checkbox"><span class="k">ア</span><span><i>r</i> = 2 − 0.1<i>Y</i></span><span class="exp"><span class="verd">正しい</span><i>Y</i> = 0.5<i>Y</i> + 10 − 5<i>r</i> → 5<i>r</i> = 10 − 0.5<i>Y</i>。</span></label></li>
+<li><label><input type="checkbox"><span class="k">イ</span><span><i>r</i> = 2 + 0.1<i>Y</i></span><span class="exp"><span class="verd">誤り</span>符号が逆。IS は右下がり。</span></label></li>
+<li><label><input type="checkbox"><span class="k">ウ</span><span><i>r</i> = 10 − 0.5<i>Y</i></span><span class="exp"><span class="verd">誤り</span>5 で割り忘れ。</span></label></li>
+<li><label><input type="checkbox"><span class="k">エ</span><span><i>r</i> = 0.1<i>Y</i> − 1</span><span class="exp"><span class="verd">誤り</span>これは LM 曲線（<i>L</i> = 0.5<i>Y</i> − 5<i>r</i>、<i>M</i> = 5）の式。</span></label></li>
+<li><label><input type="checkbox"><span class="k">オ</span><span><i>r</i> = 2.5 − 0.1<i>Y</i></span><span class="exp"><span class="verd">誤り</span>定数の足し間違い。1 + 4 + 5 = 10 → 10/5 = 2。</span></label></li>
+</ul>
+<div class="qbar"><button type="button" class="grade">採点</button><button type="button" class="sub reset">やり直す</button><span class="res" aria-live="polite"></span></div>
+</div>
+<div class="qz" data-q="4">
+<h3>問4</h3>
+<div class="given">AD-AS モデルについて、正しいものをすべて選べ。</div>
+<ul class="opts">
+<li data-ok><label><input type="checkbox"><span class="k">ア</span><span>物価が上がると実質貨幣供給 <i>M</i>/<i>P</i> が減る</span><span class="exp"><span class="verd">正しい</span><i>M</i> が一定で <i>P</i> が増えるので。→ <a href="#c8-1">AD 曲線</a></span></label></li>
+<li data-ok><label><input type="checkbox"><span class="k">イ</span><span>AD 曲線は右下がりである</span><span class="exp"><span class="verd">正しい</span><i>P</i> ↑ → <i>r</i> ↑ → <i>I</i> ↓ → <i>Y</i> ↓。</span></label></li>
+<li data-ok><label><input type="checkbox"><span class="k">ウ</span><span>完全雇用では AS 曲線が垂直になる</span><span class="exp"><span class="verd">正しい</span>産出量は <i>Y</i><sub>F</sub> 以上に増やせないため。</span></label></li>
+<li><label><input type="checkbox"><span class="k">エ</span><span>完全雇用のとき、<i>G</i> を増やすと GDP が増える</span><span class="exp"><span class="verd">誤り</span>AD が右へ動くだけで、<i>Y</i> は <i>Y</i><sub>F</sub> のまま、物価だけ上がる。</span></label></li>
+<li><label><input type="checkbox"><span class="k">オ</span><span>物価が上がると AD 曲線が左へ動く</span><span class="exp"><span class="verd">誤り</span>物価の変化は曲線上の動き。曲線は動かない。</span></label></li>
+</ul>
+<div class="qbar"><button type="button" class="grade">採点</button><button type="button" class="sub reset">やり直す</button><span class="res" aria-live="polite"></span></div>
+</div>
+<div class="qz" data-q="5">
+<h3>問5</h3>
+<div class="given">インフレ・デフレについて、正しいものをすべて選べ。</div>
+<ul class="opts">
+<li data-ok><label><input type="checkbox"><span class="k">ア</span><span>名目金利 4%、期待インフレ率 1% のとき、実質金利は約 3%</span><span class="exp"><span class="verd">正しい</span><i>r</i> ≈ <i>i</i> − <i>π</i><sup>e</sup>。→ <a href="#c9-2">フィッシャー方程式</a></span></label></li>
+<li data-ok><label><input type="checkbox"><span class="k">イ</span><span>コストプッシュ・インフレでは、物価が上がり GDP は減る</span><span class="exp"><span class="verd">正しい</span>AS が左へ動く → スタグフレーション。</span></label></li>
+<li data-ok><label><input type="checkbox"><span class="k">ウ</span><span>予想外のデフレは債務者に不利である</span><span class="exp"><span class="verd">正しい</span>借金の実質の重さが増すため。</span></label></li>
+<li><label><input type="checkbox"><span class="k">エ</span><span>ディマンドプル・インフレでは AS 曲線が左へ動く</span><span class="exp"><span class="verd">誤り</span>動くのは AD 曲線（右へ）。</span></label></li>
+<li><label><input type="checkbox"><span class="k">オ</span><span>実質金利は名目金利にインフレ率を足したものである</span><span class="exp"><span class="verd">誤り</span>引く。<i>r</i> ≈ <i>i</i> − <i>π</i><sup>e</sup>。</span></label></li>
+</ul>
+<div class="qbar"><button type="button" class="grade">採点</button><button type="button" class="sub reset">やり直す</button><span class="res" aria-live="polite"></span></div>
+</div>
+<div class="qz" data-q="6">
+<h3>問6</h3>
+<div class="given">財政・債務について、正しいものをすべて選べ。</div>
+<ul class="opts">
+<li data-ok><label><input type="checkbox"><span class="k">ア</span><span>基礎的財政収支（プライマリーバランス）は、公債金収入と国債費を除いた収支である</span><span class="exp"><span class="verd">正しい</span>借金に関わる収入と支出を除く。→ <a href="#c5-4">第5回</a></span></label></li>
+<li data-ok><label><input type="checkbox"><span class="k">イ</span><span>ドーマー条件は、基礎的財政収支が均衡のとき <i>i</i> ≦ <i>g</i> なら債務GDP比率が発散しないことを示す</span><span class="exp"><span class="verd">正しい</span>金利が成長率以下なら比率は増え続けない。</span></label></li>
+<li><label><input type="checkbox"><span class="k">ウ</span><span>赤字国債は公共事業の財源として発行される</span><span class="exp"><span class="verd">誤り</span>公共事業の財源は建設国債。赤字国債は歳出の不足を埋めるもの。</span></label></li>
+<li><label><input type="checkbox"><span class="k">エ</span><span>国民負担率は租税負担率より必ず小さい</span><span class="exp"><span class="verd">誤り</span>社会保障負担も含むので、通常は大きい。</span></label></li>
+<li><label><input type="checkbox"><span class="k">オ</span><span>累進課税は、所得にかかわらず同じ税率をかける</span><span class="exp"><span class="verd">誤り</span>所得が増えると税率が上がる仕組み。</span></label></li>
+</ul>
+<div class="qbar"><button type="button" class="grade">採点</button><button type="button" class="sub reset">やり直す</button><span class="res" aria-live="polite"></span></div>
+</div>
+</section>
+<section class="ch" id="qa" style="border-bottom:0">
+<span class="num">掲示板</span>
+<h2>この巻の質問・相談</h2>
+<p>この巻の内容で分からなかった所、間違えた理由、ほかの人への回答などを自由に書いてください。ニックネームで投稿できます。科目や巻に関係ない話は<a href="/board/">全体の掲示板</a>へどうぞ。</p>
+<section class="board" data-board="macroeconomics-vol2"></section>
+</section>
+</main>
+</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5A2.5 2.5 0 0 1 4 20.5z"/></symbol>
+<symbol id="i-pen" viewBox="0 0 24 24"><path d="M14 4l6 6L9 21H3v-6z"/><path d="M12 6l6 6"/></symbol>
+<symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3l10 18H2z"/><path d="M12 10v5"/><path d="M12 18v.5"/></symbol>
+<symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></symbol>
+<symbol id="i-calc" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8"/><path d="M8 12h.5M12 12h.5M16 12h.5M8 16h.5M12 16h.5M16 16h.5"/></symbol>
+<symbol id="i-question" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6v.6"/><path d="M12 17v.5"/></symbol>
+<symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></symbol>
+<symbol id="i-hash" viewBox="0 0 24 24"><path d="M5 9h15M4 15h15M10 3L8 21M16 3l-2 18"/></symbol>
+</svg>
+
+<script src="../../assets/volume.js"></script>
+<script src="../../assets/board.js"></script>
+<script src="glossary-data.js"></script>
+<script src="../../assets/glossary.js"></script>
+</body>
+</html>
+

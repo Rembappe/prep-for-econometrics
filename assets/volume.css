@@ -186,3 +186,5 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 details.hint summary{border-color:var(--line);font-weight:400}
 details.hint[open] summary{background:var(--panel);color:var(--ink);border-color:var(--ink)}
 #drill .pr{scroll-margin-top:24px}
+.why{margin:16px 0;padding:8px 0 8px 16px;border-left:2px solid var(--line);color:var(--ink2)}
+.why b{color:var(--ink)}
