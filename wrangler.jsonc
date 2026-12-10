@@ -1,6 +1,6 @@
 // Cloudflare Workers の設定（静的サイト＋掲示板の API）
 {
-  "name": "prep-for-tests",
+  "name": "prep-for-econometrics",
   "main": "worker/index.js",
   "compatibility_date": "2026-12-01",
   "compatibility_flags": ["nodejs_compat"],
