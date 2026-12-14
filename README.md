@@ -8,7 +8,7 @@
 index.html                 トップ（科目の一覧）
 assets/style.css           トップと科目ページの共通デザイン
 econometrics/index.html    計量経済学I の巻の一覧
-econometrics/vol1/         vol.1（第5〜9回）
+econometrics/vol2/         vol.2（第5〜9回）
 ```
 
 ## 新しい教材を作るとき
