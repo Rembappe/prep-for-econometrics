@@ -7,7 +7,7 @@
 ## 授業資料を渡されて「教材を作って」と言われたら
 
 **必ず最初に `docs/教材づくり指示書.md` を全部読み、その手順・ルールどおりに作る。**
-完成見本は `econometrics/vol1/index.html`。ひな形は `templates/volume.html` と `templates/glossary-data.js`。
+完成見本は `econometrics/vol2/index.html`。ひな形は `templates/volume.html` と `templates/glossary-data.js`。
 
 ## いつも守ること
 

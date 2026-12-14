@@ -6,7 +6,7 @@
 
 使い方（リポジトリの一番上で）：
   pip install playwright --break-system-packages && python3 -m playwright install chromium   # 初回だけ
-  python3 tools/check.py econometrics/vol1/ fv-beta2 d9-1
+  python3 tools/check.py econometrics/vol2/ fv-beta2 d9-1
 """
 import asyncio, sys, os, subprocess, time
 from playwright.async_api import async_playwright
