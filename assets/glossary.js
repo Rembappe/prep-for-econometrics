@@ -65,7 +65,7 @@ const BUILTIN = {
   'PX':     ['P_X(Z)', 'ピー・エックス', 'X を定数と Z で直線予測した値（補助回帰）。「その事前得点ならだいたいこのくらい」。', 'c9-5'],
   'PY':     ['P_Y(Z)', 'ピー・ワイ', 'Y を定数と Z で直線予測した値（補助回帰）。', 'c9-5'],
 };
-const BUILTIN_ALIAS = { 'F_98':'F_ν','F_18':'F_ν','F_3':'F_ν','Fν':'F_ν','Y_1':'Y_i','Y_2':'Y_i','Y_5':'Y_i','Y_16':'Y_i','Y_25':'Y_i','Y_36':'Y_i','Y_n':'Y_i','X_1':'X_i','X_n':'X_i','U_1':'U_i','U_3':'U_i','sY':'s_Y','sU':'s_U','Yi':'Y_i','Xi':'X_i','yi':'y_i','Ui':'U_i','êi':'ê_i','Ŷi':'Ŷ_i','Ei':'E_i','Yn':'Y_i' };
+const BUILTIN_ALIAS = { 'F_98':'F_ν','F_18':'F_ν','F_3':'F_ν','F_10':'F_ν','Fν':'F_ν','Y_1':'Y_i','Y_2':'Y_i','Y_5':'Y_i','Y_16':'Y_i','Y_25':'Y_i','Y_9':'Y_i','Y_36':'Y_i','Y_n':'Y_i','X_1':'X_i','X_n':'X_i','U_1':'U_i','U_3':'U_i','sY':'s_Y','sU':'s_U','Yi':'Y_i','Xi':'X_i','yi':'y_i','Ui':'U_i','êi':'ê_i','Ŷi':'Ŷ_i','Ei':'E_i','Yn':'Y_i' };
 const BUILTIN_CTX = [['Z', '#ch9, [data-ctx="z9"], .qz[data-q="6"]', 'Z9']];
 const G = window.PFT_GLOSSARY || BUILTIN;
 const ALIAS = window.PFT_GLOSSARY ? (window.PFT_ALIAS || {}) : BUILTIN_ALIAS;
