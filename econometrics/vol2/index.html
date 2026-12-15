@@ -112,7 +112,7 @@ a.jump{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
 <div class="st" data-ch="ch5"><a href="#ch5"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">第5回</span><span class="t">標本平均のぶれ</span><span class="qq">問1〜4の土台</span></a></div>
 <div class="st" data-ch="ch6"><a href="#ch6"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">第6回</span><span class="t">仮説検定</span><span class="qq">問1・問2</span></a></div>
 <div class="st" data-ch="ch7"><a href="#ch7"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">第7回</span><span class="t">傾きの検定と信頼区間</span><span class="qq">問3・問4</span></a></div>
-<div class="st" data-ch="ch8"><a href="#ch8"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">第8回</span><span class="t">推論の使い方</span><span class="qq">小テストの出題なし。計算は例題で</span></a></div>
+<div class="st soft" data-ch="ch8"><a href="#ch8"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">第8回</span><span class="t">推論の使い方</span><span class="qq">出題なし。概要のみ</span></a></div>
 <div class="st" data-ch="ch9"><a href="#ch9"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">第9回</span><span class="t">重回帰</span><span class="qq">問5・問6</span></a></div>
 <div class="st" data-ch="test"><a href="#test"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">本番</span><span class="t">小テスト演習 6問</span><span class="qq">全問自力で</span></a></div>
 </nav>
@@ -817,21 +817,13 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 <span class="num">第8回　統計的推論とモデルの活用</span>
 <h2>区間を判断に使う／曲がった関係でも推論できる／モデルの複雑さ</h2>
 <div class="tags"><span class="tag">小テストの出題なし</span><span class="tag">第9回「線形射影」の前提</span><span class="tag">目安 15分</span></div>
-<div class="must">
-<h4><svg class="ic"><use href="#i-pen"/></svg>手で計算できるようにする</h4>
-<ol>
-<li>信頼区間を判断の基準と比べる：区間全体が基準より上 → 基準を超えると言える。区間が基準をまたぐ → まだ言えない。</li>
-<li>費用を回収する条件：<i>p</i><i>β</i><sub>1</sub> &gt; <i>c</i> ⇔ <i>β</i><sub>1</sub> &gt; <i>c</i>/<i>p</i>（<i>p</i>：1単位あたりの価格、<i>c</i>：追加費用）。</li>
-<li>大きい標本での正規近似：<span class="h"><i>β</i></span><sub>1</sub> ± 1.96 × se(<span class="h"><i>β</i></span><sub>1</sub>) で約95%の区間。</li>
-<li>言葉：条件付き期待値、線形射影、過学習（バイアスとバリアンス）。</li>
-</ol>
-<p class="dim">担当教員の補足資料によると、この回は小テストの出題向きではないため演習問題はありません。ただ、第9回の「線形射影」の前提で、計算も短いので、例題と練習で一通り手を動かしておきます。</p>
+<div class="over">
+<h4><svg class="ic"><use href="#i-eye"/></svg>この回は全体が「概要だけでよい」</h4>
+<p>3つの話の結論だけ押さえれば十分です。2つ目の「線形射影」は第9回で使う言葉なので、意味だけは確認してください。</p>
 </div>
 
 <h4>1. 信頼区間を「行動の基準」と比べる</h4>
 <p>少人数学級の実験では、少人数学級の平均点は通常学級より 5.82点高く、95%信頼区間は [2.19, 9.44] でした。導入するのに「最低2点は上がってほしい」なら区間全体が基準より上なので導入してよさそう。「8点は欲しい」なら区間が基準をまたぐので、まだ判断できません。推定値1つではなく、区間全体を基準と比べるのがポイントです。</p>
-<p class="why"><b>なぜ区間全体と比べる？</b>　区間は「5%で棄却されなかった候補の集まり」でした（第7回 解説3）。区間の下端 2.19 が基準 2 より上なら、「本当の差は 2 以下」という候補はどれも棄却されている、つまり「2 を超える」と言えます。区間が 8 をまたぐなら「本当の差が 8 以下」の候補が棄却されずに残っているので、8 を超えるとはまだ言えません。</p>
-<p><b>費用と比べる形。</b>肥料を1単位増やすと収穫が <i>β</i><sub>1</sub> 増え、売値が1単位 <i>p</i> 円、追加費用が <i>c</i> 円なら、元が取れるのは <i>p</i><i>β</i><sub>1</sub> &gt; <i>c</i>、両辺を <i>p</i>（正）で割って <i>β</i><sub>1</sub> &gt; <i>c</i>/<i>p</i> のとき。<i>c</i>/<i>p</i> を基準にして、上と同じように区間と比べます。</p>
 
 <h4 id="c8-2">2. 曲がった関係でも、大きい標本なら同じ式で推論できる</h4>
 <p>ここで2つの言葉を確認します。</p>
@@ -851,36 +843,12 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 <h4>3. 柔軟なモデルほど当たり外れが大きい</h4>
 <p>推定の誤差は「平均的なずれ（バイアス）」と「標本ごとのぶれ（バリアンス）」に分かれます（平均二乗誤差 = バイアス² + バリアンス）。直線は少しずれるがぶれが小さく、三次曲線はずれがないがぶれが大きい。手元のデータの偶然の凸凹にまで合わせてしまい、新しいデータで外すことを<span class="str">過学習</span>といいます。</p>
 
-<h3><svg class="ic"><use href="#i-pen"/></svg>例題</h3>
-<div class="ex">
-<div class="lab"><svg class="ic"><use href="#i-pen"/></svg>例題8-1　正規近似の区間で判断する</div>
-<div class="given">ある商品の広告費を1万円増やすと売上が何個増えるかを、<i>n</i> = 400 の店舗データで回帰した。<span class="h"><i>β</i></span><sub>1</sub> = 3.2（個）、se(<span class="h"><i>β</i></span><sub>1</sub>) = 0.5。商品1個の利益は 2000円、広告費の追加は 1万円。<i>n</i> が大きいので正規近似（1.96）を使う。</div>
-<div class="step"><b class="k">1</b><p><b>区間。</b>3.2 ± 1.96 × 0.5 = 3.2 ± 0.98 → <span class="str">[2.22, 4.18]</span>。</p></div>
-<div class="step"><b class="k">2</b><p><b>基準。</b>元が取れるのは 2000 × <i>β</i><sub>1</sub> &gt; 10000 ⇔ <i>β</i><sub>1</sub> &gt; <span class="str">5</span>。</p></div>
-<div class="step"><b class="k">3</b><p><b>比べる。</b>区間の上端 4.18 も 5 より下なので、「元が取れない」側に区間全体がある。推定値 3.2 だけでなく、区間で見ても広告の追加は割に合わない、と判断できる。</p></div>
-</div>
-
-<h3><svg class="ic"><use href="#i-target"/></svg>練習</h3>
 <div class="pr">
 <div class="lab"><svg class="ic"><use href="#i-target"/></svg>練習8-1</div>
 <div class="given">窒素肥料1kgあたりの増収量（穀物kg）の95%信頼区間は [10.73, 15.58]。穀物の価格 40円/kg、窒素1kgの追加費用 480円。</div>
 <ol><li>費用を回収するのに必要な増収量はいくつか。区間と比べて何が言えるか。</li></ol>
 <details><summary>答えと解き方</summary><div class="ans">
 <p>増収量 × 40 &gt; 480 ⇔ 増収量 &gt; <span class="str">12kg</span>。区間 [10.73, 15.58] は 12 をまたぐので、推定値が12を超えていても、費用を回収できるかには不確実性が残る。</p>
-</div></details>
-</div>
-<div class="pr">
-<div class="lab"><svg class="ic"><use href="#i-target"/></svg>練習8-2</div>
-<div class="given">大きな標本（<i>n</i> = 900）で、補習1時間あたりの得点の伸びを回帰した。<span class="h"><i>β</i></span><sub>1</sub> = 2.4、se(<span class="h"><i>β</i></span><sub>1</sub>) = 0.3。本当の関係は曲線かもしれないが、<i>n</i> が大きいので正規近似（1.96）を使う。</div>
-<ol>
-<li>約95%信頼区間を求めよ。</li>
-<li>この区間は、何の値を約95%の確率で含むように作ったものか。「条件付き期待値」「線形射影」のどちらかの言葉を使って答えよ。</li>
-<li>学校が「1時間で最低2点伸びるなら補習を続ける」と決めているとき、区間から何が言えるか。</li>
-</ol>
-<details><summary>答えと解き方</summary><div class="ans">
-<p>(1) 2.4 ± 1.96 × 0.3 = 2.4 ± 0.588 → <span class="str">[1.81, 2.99]</span>。</p>
-<p>(2) <span class="str">線形射影の傾き</span>。OLS が推定しているのは、曲線の条件付き期待値に一番よく当てた直線（線形射影）の係数なので、区間もその傾きを含むように作られている。</p>
-<p>(3) 区間 [1.81, 2.99] が基準 2 をまたぐので、「2点以上伸びる」とはまだ言えない（推定値 2.4 は 2 を超えていても）。</p>
 </div></details>
 </div>
 <button class="donebtn" data-done="ch8" aria-pressed="false"><svg class="ic"><use href="#i-check"/></svg><span>第8回を完了にする</span></button>
