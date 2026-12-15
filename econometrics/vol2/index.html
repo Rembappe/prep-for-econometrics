@@ -112,7 +112,7 @@ a.jump{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
 <div class="st" data-ch="ch5"><a href="#ch5"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">第5回</span><span class="t">標本平均のぶれ</span><span class="qq">問1〜4の土台</span></a></div>
 <div class="st" data-ch="ch6"><a href="#ch6"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">第6回</span><span class="t">仮説検定</span><span class="qq">問1・問2</span></a></div>
 <div class="st" data-ch="ch7"><a href="#ch7"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">第7回</span><span class="t">傾きの検定と信頼区間</span><span class="qq">問3・問4</span></a></div>
-<div class="st soft" data-ch="ch8"><a href="#ch8"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">第8回</span><span class="t">推論の使い方</span><span class="qq">出題なし。概要のみ</span></a></div>
+<div class="st" data-ch="ch8"><a href="#ch8"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">第8回</span><span class="t">推論の使い方</span><span class="qq">小テストの出題なし。計算は例題で</span></a></div>
 <div class="st" data-ch="ch9"><a href="#ch9"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">第9回</span><span class="t">重回帰</span><span class="qq">問5・問6</span></a></div>
 <div class="st" data-ch="test"><a href="#test"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">本番</span><span class="t">小テスト演習 6問</span><span class="qq">全問自力で</span></a></div>
 </nav>
@@ -465,11 +465,9 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 <li>有意水準 10% → 0.95 分位点、5% → 0.975、1% → 0.995。</li>
 <li><i>p</i> 値と判断：<i>p</i> &lt; 有意水準 ⇔ |統計量| &gt; 臨界値。</li>
 <li>不偏分散は <i>n</i> − 1 で割る。</li>
+<li>検出力：<i>δ</i> = (<i>μ</i><sub>1</sub> − <i>μ</i><sub>0</sub>)/(<i>σ</i>/√<i>n</i>) を出し、検出力 = Φ(<i>δ</i> − <i>c</i>) + Φ(−<i>δ</i> − <i>c</i>)。第二種の過誤の確率 = 1 − 検出力。</li>
+<li>必要な標本サイズ：<i>n</i> ≥ {(<i>c</i> + Φ<sup>−1</sup>(1 − <i>β</i>))<i>σ</i>/|<i>μ</i><sub>1</sub> − <i>μ</i><sub>0</sub>|}²。差を半分にすると必要な人数は4倍。</li>
 </ol>
-</div>
-<div class="over">
-<h4><svg class="ic"><use href="#i-eye"/></svg>概要だけでよい</h4>
-<p>検出力の計算式、必要な標本サイズの式、<i>t</i> 分布の式そのもの。小テストでは「有意水準を下げると第二種の過誤はどうなるか」の向きだけが問われます。</p>
 </div>
 
 <h3><svg class="ic"><use href="#i-book"/></svg>解説</h3>
@@ -542,6 +540,32 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 <aside class="col"><svg class="ic"><use href="#i-bulb"/></svg><div><b class="ct">簡単に言うと：火災報知器の感度</b><p>感度を下げれば誤報（第一種）は減るけれど、本物の火事の見逃し（第二種）が増える。両方減らすには、つまみではなく報知器そのもの（データの量）を良くするしかない、という関係です。</p></div></aside>
 <p class="dim">補足：<i>n</i> が大きいと小さな差でも有意になります。「有意」は「差があると言える根拠がある」であって「差が大きい」ではありません（第7・8回でつながります）。</p>
 
+<h4 id="c6-7">7. 検出力：本当に差があるとき、どのくらい棄却できるか</h4>
+<p class="goal"><b>この節でやること</b>6 の表の「<i>H</i><sub>0</sub> が誤り」の行を、数字で計算できるようにする。第二種の過誤の確率を出す問題（補足資料の演習 第6回 問1）は、この計算そのものです。</p>
+<details class="recall"><summary><span aria-hidden="true">↩</span> 思い出す：標準化と Φ（0-4）</summary><div><p><i>Z</i> ~ N(0, 1) のとき、Φ(<i>z</i>) は「<i>Z</i> が <i>z</i> より小さい確率」（左側の面積）。右側の面積は 1 − Φ(<i>z</i>) = Φ(−<i>z</i>)（左右対称だから）。</p><p class="go"><a class="jump" href="#s-norm">第0章 0-4へ移動する →</a></p></div></details>
+<p><span class="str">検出力</span>とは、<i>H</i><sub>0</sub> が本当は誤りのときに、ちゃんと棄却できる確率です。第二種の過誤（見逃し）の確率を <i>β</i>(<i>μ</i><sub>1</sub>) と書くと、検出力 = 1 − <i>β</i>(<i>μ</i><sub>1</sub>)。ここでの <i>β</i> は回帰の傾きとは別物で、「見逃しの確率」の記号です。</p>
+<p>考え方は「棄却域は <i>H</i><sub>0</sub> の世界で決め、棄却できる確率は本当の世界で測る」です。たとえば <i>σ</i> = 12、<i>n</i> = 36、<i>H</i><sub>0</sub>: <i>μ</i> = 60 を5%で検定するとします。sd(<i>Ȳ</i>) = 12/√36 = 2 なので、統計量は <i>Z</i> = (<i>Ȳ</i> − 60)/2 で、|<i>Z</i>| &gt; 1.960 なら棄却します。ところが本当の母平均は <i>μ</i><sub>1</sub> = 65 だったとします。</p>
+<div class="step"><b class="k">1</b><p><b>本当の世界での <i>Z</i> の分布。</b>65 を足して引くと<br><i>Z</i> = (<i>Ȳ</i> − 60)/2<br>　= (<i>Ȳ</i> − 65)/2 + (65 − 60)/2。<br>第1項は本当の平均 65 で標準化したものなので N(0, 1)。第2項は定数 2.5。だから <i>Z</i> ~ N(2.5, 1)：<span class="str">山が 2.5 だけ右にずれる</span>。</p></div>
+<div class="step"><b class="k">2</b><p><b>ずれの大きさに名前を付ける。</b>この 2.5 を <i>δ</i>（デルタ）と書きます。</p></div>
+<div class="eq"><i>δ</i> = <span class="fr"><span><i>μ</i><sub>1</sub> − <i>μ</i><sub>0</sub></span><span><i>σ</i>/√<i>n</i></span></span></div>
+<p class="rd">分子は「本当の平均と候補の差」、分母は「<i>Ȳ</i> のぶれ1個分」。全体で「本当の差は、ぶれ何個分か」。この例では (65 − 60)/2 = 2.5。</p>
+<div class="step"><b class="k">3</b><p><b>棄却域に入る確率を出す。</b>棄却域は <i>Z</i> &gt; <i>c</i> と <i>Z</i> &lt; −<i>c</i> の2つ（<i>c</i> は臨界値。5%なら 1.960）。<i>Z</i> − <i>δ</i> ~ N(0, 1) なので、両辺から <i>δ</i> を引いて標準化します。<br>右側：Pr(<i>Z</i> &gt; <i>c</i>) = Pr(<i>Z</i> − <i>δ</i> &gt; <i>c</i> − <i>δ</i>) = 1 − Φ(<i>c</i> − <i>δ</i>) = Φ(<i>δ</i> − <i>c</i>)<br>左側：Pr(<i>Z</i> &lt; −<i>c</i>) = Pr(<i>Z</i> − <i>δ</i> &lt; −<i>c</i> − <i>δ</i>) = Φ(−<i>δ</i> − <i>c</i>)</p></div>
+<div class="eq">検出力 = 1 − <i>β</i>(<i>μ</i><sub>1</sub>)<br>= Φ(<i>δ</i> − <i>c</i>) + Φ(−<i>δ</i> − <i>c</i>)</div>
+<p class="rd">第1項は右の裾に入る確率、第2項は左の裾に入る確率。<i>δ</i> が 2 以上なら第2項は 0.0001 未満なので、ほぼ第1項だけ見ればよい。この例では Φ(2.5 − 1.96) + Φ(−4.46) = Φ(0.54) + 0.0000 ≈ <span class="str">0.705</span>。見逃しの確率は 1 − 0.705 = 0.295。</p>
+<p class="why"><b>なぜ 1 − Φ(<i>c</i> − <i>δ</i>) = Φ(<i>δ</i> − <i>c</i>)？</b>　標準正規分布は左右対称なので、「<i>x</i> より右の面積」と「−<i>x</i> より左の面積」は同じ。<i>x</i> = <i>c</i> − <i>δ</i> とすれば −<i>x</i> = <i>δ</i> − <i>c</i> です。</p>
+<div class="scroll"><table>
+<thead><tr><th>何を変えるか</th><th>検出力はどうなるか</th><th>理由（式のどこが動くか）</th></tr></thead>
+<tbody>
+<tr><td>本当の平均が候補から離れる</td><td>上がる</td><td>分子 |<i>μ</i><sub>1</sub> − <i>μ</i><sub>0</sub>| が大きくなり <i>δ</i> が大きくなる</td></tr>
+<tr><td><i>n</i> を4倍にする</td><td>上がる</td><td>分母 <i>σ</i>/√<i>n</i> が半分になり <i>δ</i> が2倍（例：2.5 → 5）</td></tr>
+<tr><td>有意水準を 5% → 1%</td><td>下がる</td><td>臨界値 <i>c</i> が 1.960 → 2.576 に大きくなり、Φ(<i>δ</i> − <i>c</i>) が小さくなる（例：0.705 → 0.470）</td></tr>
+<tr><td>本当の平均が候補と同じ（<i>δ</i> = 0）</td><td>—</td><td>棄却する確率は有意水準 <i>α</i> そのもの。これは第一種の過誤で、検出力ではない</td></tr>
+</tbody></table></div>
+<p><b>必要な標本サイズ。</b>計画の段階で「この大きさの差なら、80%以上の確率で見つけたい」と決めて、<i>n</i> を逆算することもできます。左の裾（第2項）を無視すると、検出力 ≥ 1 − <i>β</i> は Φ(<i>δ</i> − <i>c</i>) ≥ 1 − <i>β</i>、つまり <i>δ</i> − <i>c</i> ≥ Φ<sup>−1</sup>(1 − <i>β</i>)。<i>δ</i> の式を入れて <i>n</i> について解くと</p>
+<div class="eq"><i>n</i> ≥ <span class="fr"><span>{(<i>c</i> + Φ<sup>−1</sup>(1 − <i>β</i>)) <i>σ</i>}²</span><span>(<i>μ</i><sub>1</sub> − <i>μ</i><sub>0</sub>)²</span></span></div>
+<p class="rd">5%の検定・検出力80%なら <i>c</i> + Φ<sup>−1</sup>(0.80) = 1.960 + 0.842 = 2.802。差 (<i>μ</i><sub>1</sub> − <i>μ</i><sub>0</sub>) が分母で二乗されているので、見つけたい差を半分にすると必要な人数は4倍になります。</p>
+<p class="why"><b>なぜ解くとこの形になる？</b>　<i>δ</i> = (<i>μ</i><sub>1</sub> − <i>μ</i><sub>0</sub>)√<i>n</i>/<i>σ</i> ≥ 2.802 の両辺に <i>σ</i>/(<i>μ</i><sub>1</sub> − <i>μ</i><sub>0</sub>) を掛けて √<i>n</i> ≥ 2.802<i>σ</i>/(<i>μ</i><sub>1</sub> − <i>μ</i><sub>0</sub>)、両辺を二乗すると上の式です（差は正として考えています）。</p>
+
 <h3><svg class="ic"><use href="#i-pen"/></svg>例題</h3>
 <div class="ex">
 <div class="lab"><svg class="ic"><use href="#i-pen"/></svg>例題6-1　<i>σ</i> が分かっている <i>z</i> 検定</div>
@@ -564,6 +588,16 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 <div class="step"><b class="k">1</b><p><i>ȳ</i> = 60/5 = 12。<i>s<sub>Y</sub></i>² = 26/(5 − 1) = 6.5、<i>s<sub>Y</sub></i> ≈ 2.550。<span class="dim">（<i>n</i> で割ると 5.2 で小さめ）</span></p></div>
 <div class="step"><b class="k">2</b><p>se(<i>Ȳ</i>) = 2.550/√5 ≈ 1.140。<i>t</i><sub>obs</sub> = (12 − 15)/1.140 ≈ −2.631。</p></div>
 <div class="step"><b class="k">3</b><p>自由度 5 − 1 = 4。5%：2.631 &lt; 2.776 で<span class="str">棄却しない</span>。10%：2.631 &gt; 2.132 で<span class="str">棄却する</span>。よって 0.05 &lt; <i>p</i> &lt; 0.10（正確には約 0.058）。</p></div>
+</div>
+
+<div class="ex">
+<div class="lab"><svg class="ic"><use href="#i-pen"/></svg>例題6-3　検出力と必要な標本サイズ</div>
+<div class="given"><i>Y</i><sub>1</sub>, …, <i>Y<sub>n</sub></i> は独立に N(<i>μ</i>, 12²)（<i>σ</i> = 12 は既知）。<i>H</i><sub>0</sub>: <i>μ</i> = 60 を有意水準5%の両側 <i>z</i> 検定で調べる（臨界値 1.960）。本当の母平均は <i>μ</i><sub>1</sub> = 64 とする。<br>Φ(0.04) = 0.5160、Φ(−3.96) ≈ 0.0000、Φ<sup>−1</sup>(0.80) = 0.842。</div>
+<ol><li><i>n</i> = 36 のときの検出力と、第二種の過誤の確率を求めよ。</li><li>検出力を80%以上にするには、何人以上必要か。</li></ol>
+<div class="step"><b class="k">1</b><p><b>ずれ <i>δ</i>。</b>sd(<i>Ȳ</i>) = 12/√36 = 2。本当の差 64 − 60 = 4 は、ぶれ 4/2 = 2 個分なので <i>δ</i> = 2。</p></div>
+<div class="step"><b class="k">2</b><p><b>検出力。</b>Φ(<i>δ</i> − <i>c</i>) + Φ(−<i>δ</i> − <i>c</i>) = Φ(2 − 1.96) + Φ(−2 − 1.96) = Φ(0.04) + Φ(−3.96) ≈ 0.5160 + 0.0000 = <span class="str">0.516</span>。第二種の過誤は 1 − 0.516 = <span class="str">0.484</span>。本当に4点違っても、36人ではほぼ半分の確率で見逃す、という意味です。</p></div>
+<div class="step"><b class="k">3</b><p><b>必要な人数。</b><i>n</i> ≥ {(1.960 + 0.842) × 12 / 4}² = (2.802 × 3)² = 8.406² ≈ 70.66。人数は整数なので <span class="str">71人以上</span>。</p></div>
+<p class="why"><b>なぜ 70.66 を切り上げる？</b>　「70.66 以上」を満たす最小の整数は 71。確かめると、<i>n</i> = 71 では <i>δ</i> = 4/(12/√71) ≈ 2.81 で検出力 Φ(0.85) ≈ 0.802、<i>n</i> = 70 では <i>δ</i> ≈ 2.79 で Φ(0.83) ≈ 0.797 と 0.80 にわずかに届きません。</p>
 </div>
 
 <h3><svg class="ic"><use href="#i-target"/></svg>練習</h3>
@@ -595,6 +629,22 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 <p>正解は <span class="str">(a)(c)(d)</span>。(a) 分散 12²/36 = 4。(b) × <i>p</i> 値は <i>H</i><sub>0</sub> の確率ではない。(c) 0.03 &gt; 0.01。(d) 12/√144 = 1。(e) × <i>p</i> 値は有意水準と無関係。</p>
 </div></details>
 </div>
+<div class="pr">
+<div class="lab"><svg class="ic"><use href="#i-target"/></svg>練習6-3　検出力</div>
+<div class="given"><i>Y</i><sub>1</sub>, …, <i>Y<sub>n</sub></i> は独立に N(<i>μ</i>, 8²)（<i>σ</i> = 8 は既知）。<i>H</i><sub>0</sub>: <i>μ</i> = 30 の両側 <i>z</i> 検定。本当の母平均は <i>μ</i><sub>1</sub> = 34。<br>臨界値 1.960（5%）、2.576（1%）。Φ(0.04) = 0.5160、Φ(2.04) = 0.9793、Φ(−0.58) = 0.2810、Φ<sup>−1</sup>(0.80) = 0.842。左の裾の確率（Φ(−<i>δ</i> − <i>c</i>)）は 0.0001 未満なので 0 としてよい。</div>
+<ol>
+<li><i>n</i> = 16、有意水準5%のときの <i>δ</i> と検出力を求めよ。</li>
+<li><i>n</i> = 64 にすると検出力はいくつになるか。<i>δ</i> が何倍になったかも答えよ。</li>
+<li><i>n</i> = 16 のまま有意水準を1%にすると、検出力はいくつになるか。</li>
+<li>有意水準5%で検出力を80%以上にするには、何人以上必要か。</li>
+</ol>
+<details><summary>答えと解き方</summary><div class="ans">
+<p>(1) sd(<i>Ȳ</i>) = 8/√16 = 2、<i>δ</i> = (34 − 30)/2 = <span class="str">2</span>。検出力 = Φ(2 − 1.96) = Φ(0.04) ≈ <span class="str">0.516</span>。</p>
+<p>(2) sd = 8/√64 = 1、<i>δ</i> = 4/1 = 4（<i>n</i> を4倍にすると √4 = 2 倍）。検出力 = Φ(4 − 1.96) = Φ(2.04) ≈ <span class="str">0.979</span>。</p>
+<p>(3) <i>c</i> = 2.576 なので Φ(2 − 2.576) = Φ(−0.58) ≈ <span class="str">0.281</span>。有意水準を下げると棄却しにくくなるので、検出力は下がる（第二種の過誤は増える）。</p>
+<p>(4) <i>n</i> ≥ {(1.960 + 0.842) × 8 / 4}² = 5.604² ≈ 31.4 なので <span class="str">32人以上</span>。</p>
+</div></details>
+</div>
 <button class="donebtn" data-done="ch6" aria-pressed="false"><svg class="ic"><use href="#i-check"/></svg><span>第6回を完了にする</span></button>
 </section>
 
@@ -613,11 +663,12 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 <li><i>t</i> = (<span class="h"><i>β</i></span><sub>1</sub> − <i>b</i><sub>0</sub>)/se を <i>t</i><sub>0.975, <i>n</i>−2</sub> と比べる。</li>
 <li>95%信頼区間：<span class="h"><i>β</i></span><sub>1</sub> ± <i>t</i><sub>0.975, <i>n</i>−2</sub> × se。区間の外 ⇔ 5%で棄却。</li>
 <li>区間の幅 = 2 × 臨界値 × <i>s<sub>U</sub></i>/√<i>S<sub>XX</sub></i>。何を何倍すると幅が何倍か。</li>
+<li>被覆率：区間 <span class="h"><i>β</i></span><sub>1</sub> ± <i>c</i> × se の被覆率 = 2<i>F</i><sub><i>n</i>−2</sub>(<i>c</i>) − 1（<i>t</i> 分布の表で計算）。</li>
 </ol>
 </div>
 <div class="over">
 <h4><svg class="ic"><use href="#i-eye"/></svg>概要だけでよい</h4>
-<p>残差の二乗和の期待値が (<i>n</i> − 2)<i>σ</i>² になることの証明、<i>t</i> 分布の累積確率の表を使った被覆率の細かい計算。</p>
+<p>残差の二乗和の期待値が (<i>n</i> − 2)<i>σ</i>² になることの証明。結論の「<i>n</i> − 2 で割ると <i>σ</i>² の見積もりがちょうどよくなる」だけ使えれば十分です。</p>
 </div>
 
 <h3><svg class="ic"><use href="#i-book"/></svg>解説</h3>
@@ -663,6 +714,21 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 <figcaption>横軸：傾き、縦軸：何回目の標本か。真の傾き 1.5（縦の破線）のモデルから標本を20回作り直し、毎回95%信頼区間を作った模擬例。白丸の区間は真の値を外した回。</figcaption>
 </figure>
 <aside class="col"><svg class="ic"><use href="#i-alert"/></svg><div><b class="ct">つまずきポイント：観測した後の区間に「95%の確率」は使わない</b><p>一度計算して [0.38, 2.02] と決まった区間は、真の傾きを含んでいるか、いないかのどちらかです（上の図の1本1本）。「この区間が真の値を含む確率は95%」は誤り（問3オ）。正しくは「95%の確率で真の値を含むように作った手順で得た区間」です。</p><p>一方で「真の傾きが1.5のとき、区間が1.5を含む確率」と「<i>H</i><sub>0</sub>: <i>β</i><sub>1</sub> = 1.5 を5%で棄却しない確率」は同じ出来事を言い換えたもので、どちらも0.95です（問3エ）。</p></div></aside>
+
+<p><b>被覆率を計算する。</b>「<span class="h"><i>β</i></span><sub>1</sub> ± <i>c</i> × se」という作り方の被覆率は、<i>t</i> 分布の表から計算できます。</p>
+<div class="step"><b class="k">1</b><p>区間が真の傾き <i>β</i><sub>1</sub> を含むのは、<span class="h"><i>β</i></span><sub>1</sub> − <i>c</i> × se ≤ <i>β</i><sub>1</sub> ≤ <span class="h"><i>β</i></span><sub>1</sub> + <i>c</i> × se のとき。全体から <span class="h"><i>β</i></span><sub>1</sub> を引くと −<i>c</i> × se ≤ <i>β</i><sub>1</sub> − <span class="h"><i>β</i></span><sub>1</sub> ≤ <i>c</i> × se。</p></div>
+<div class="step"><b class="k">2</b><p>−1 を掛けると不等号の向きが逆になり、−<i>c</i> × se ≤ <span class="h"><i>β</i></span><sub>1</sub> − <i>β</i><sub>1</sub> ≤ <i>c</i> × se。se は正なので割っても向きは変わらず、−<i>c</i> ≤ <i>T</i> ≤ <i>c</i>。ここで <i>T</i> = (<span class="h"><i>β</i></span><sub>1</sub> − <i>β</i><sub>1</sub>)/se は自由度 <i>n</i> − 2 の <i>t</i> 分布に従う量。</p></div>
+<div class="step"><b class="k">3</b><p>よって被覆率 = Pr(−<i>c</i> ≤ <i>T</i> ≤ <i>c</i>) = <i>F</i><sub><i>n</i>−2</sub>(<i>c</i>) − <i>F</i><sub><i>n</i>−2</sub>(−<i>c</i>)。<i>t</i> 分布も左右対称なので <i>F</i>(−<i>c</i>) = 1 − <i>F</i>(<i>c</i>) で、</p></div>
+<div class="eq">被覆率 = 2<i>F</i><sub><i>n</i>−2</sub>(<i>c</i>) − 1</div>
+<p class="rd"><i>F</i><sub><i>n</i>−2</sub>(<i>c</i>) は自由度 <i>n</i> − 2 の <i>t</i> 分布で <i>c</i> より左の面積（正規分布の Φ の <i>t</i> 分布版）。真ん中の面積 = 全体 1 から両側の裾を引いたもの、と読めます。</p>
+<p class="why"><b>なぜ真の傾きや σ によらない？</b>　被覆率は <i>T</i> の分布だけで決まり、<i>T</i> の分布は自由度 <i>n</i> − 2 の <i>t</i> 分布で、真の傾きや <i>σ</i>、<i>X</i> の値が何であっても同じだからです。だから観測前に「95%」と決めておけます。</p>
+<div class="ex">
+<div class="lab"><svg class="ic"><use href="#i-pen"/></svg>例　自由度 8（<i>n</i> = 10）の場合</div>
+<div class="given"><i>F</i><sub>8</sub>(1.860) = 0.9500、<i>F</i><sub>8</sub>(2.306) = 0.9750、<i>F</i><sub>8</sub>(1.000) = 0.8267。</div>
+<div class="step"><b class="k">1</b><p><i>c</i> = 2.306：2 × 0.9750 − 1 = <span class="str">0.95</span>。これが「95%信頼区間」の <i>c</i> が <i>t</i><sub>0.975, 8</sub> である理由。</p></div>
+<div class="step"><b class="k">2</b><p><i>c</i> = 1.860：2 × 0.9500 − 1 = <span class="str">0.90</span>（90%信頼区間）。</p></div>
+<div class="step"><b class="k">3</b><p><i>c</i> = 1（「推定値 ± se 1個分」）：2 × 0.8267 − 1 ≈ <span class="str">0.653</span>。±se だけの区間は約65%しか真の値を含まない。</p></div>
+</div>
 
 <h4 id="c7-5">5. 区間の幅を決めるもの</h4>
 <div class="eq">区間の幅 = 2 × <i>c</i> × <span class="fr"><span><i>s<sub>U</sub></i></span><span>√<i>S<sub>XX</sub></i></span></span></div>
@@ -751,13 +817,21 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 <span class="num">第8回　統計的推論とモデルの活用</span>
 <h2>区間を判断に使う／曲がった関係でも推論できる／モデルの複雑さ</h2>
 <div class="tags"><span class="tag">小テストの出題なし</span><span class="tag">第9回「線形射影」の前提</span><span class="tag">目安 15分</span></div>
-<div class="over">
-<h4><svg class="ic"><use href="#i-eye"/></svg>この回は全体が「概要だけでよい」</h4>
-<p>3つの話の結論だけ押さえれば十分です。2つ目の「線形射影」は第9回で使う言葉なので、意味だけは確認してください。</p>
+<div class="must">
+<h4><svg class="ic"><use href="#i-pen"/></svg>手で計算できるようにする</h4>
+<ol>
+<li>信頼区間を判断の基準と比べる：区間全体が基準より上 → 基準を超えると言える。区間が基準をまたぐ → まだ言えない。</li>
+<li>費用を回収する条件：<i>p</i><i>β</i><sub>1</sub> &gt; <i>c</i> ⇔ <i>β</i><sub>1</sub> &gt; <i>c</i>/<i>p</i>（<i>p</i>：1単位あたりの価格、<i>c</i>：追加費用）。</li>
+<li>大きい標本での正規近似：<span class="h"><i>β</i></span><sub>1</sub> ± 1.96 × se(<span class="h"><i>β</i></span><sub>1</sub>) で約95%の区間。</li>
+<li>言葉：条件付き期待値、線形射影、過学習（バイアスとバリアンス）。</li>
+</ol>
+<p class="dim">担当教員の補足資料によると、この回は小テストの出題向きではないため演習問題はありません。ただ、第9回の「線形射影」の前提で、計算も短いので、例題と練習で一通り手を動かしておきます。</p>
 </div>
 
 <h4>1. 信頼区間を「行動の基準」と比べる</h4>
 <p>少人数学級の実験では、少人数学級の平均点は通常学級より 5.82点高く、95%信頼区間は [2.19, 9.44] でした。導入するのに「最低2点は上がってほしい」なら区間全体が基準より上なので導入してよさそう。「8点は欲しい」なら区間が基準をまたぐので、まだ判断できません。推定値1つではなく、区間全体を基準と比べるのがポイントです。</p>
+<p class="why"><b>なぜ区間全体と比べる？</b>　区間は「5%で棄却されなかった候補の集まり」でした（第7回 解説3）。区間の下端 2.19 が基準 2 より上なら、「本当の差は 2 以下」という候補はどれも棄却されている、つまり「2 を超える」と言えます。区間が 8 をまたぐなら「本当の差が 8 以下」の候補が棄却されずに残っているので、8 を超えるとはまだ言えません。</p>
+<p><b>費用と比べる形。</b>肥料を1単位増やすと収穫が <i>β</i><sub>1</sub> 増え、売値が1単位 <i>p</i> 円、追加費用が <i>c</i> 円なら、元が取れるのは <i>p</i><i>β</i><sub>1</sub> &gt; <i>c</i>、両辺を <i>p</i>（正）で割って <i>β</i><sub>1</sub> &gt; <i>c</i>/<i>p</i> のとき。<i>c</i>/<i>p</i> を基準にして、上と同じように区間と比べます。</p>
 
 <h4 id="c8-2">2. 曲がった関係でも、大きい標本なら同じ式で推論できる</h4>
 <p>ここで2つの言葉を確認します。</p>
@@ -777,12 +851,36 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 <h4>3. 柔軟なモデルほど当たり外れが大きい</h4>
 <p>推定の誤差は「平均的なずれ（バイアス）」と「標本ごとのぶれ（バリアンス）」に分かれます（平均二乗誤差 = バイアス² + バリアンス）。直線は少しずれるがぶれが小さく、三次曲線はずれがないがぶれが大きい。手元のデータの偶然の凸凹にまで合わせてしまい、新しいデータで外すことを<span class="str">過学習</span>といいます。</p>
 
+<h3><svg class="ic"><use href="#i-pen"/></svg>例題</h3>
+<div class="ex">
+<div class="lab"><svg class="ic"><use href="#i-pen"/></svg>例題8-1　正規近似の区間で判断する</div>
+<div class="given">ある商品の広告費を1万円増やすと売上が何個増えるかを、<i>n</i> = 400 の店舗データで回帰した。<span class="h"><i>β</i></span><sub>1</sub> = 3.2（個）、se(<span class="h"><i>β</i></span><sub>1</sub>) = 0.5。商品1個の利益は 2000円、広告費の追加は 1万円。<i>n</i> が大きいので正規近似（1.96）を使う。</div>
+<div class="step"><b class="k">1</b><p><b>区間。</b>3.2 ± 1.96 × 0.5 = 3.2 ± 0.98 → <span class="str">[2.22, 4.18]</span>。</p></div>
+<div class="step"><b class="k">2</b><p><b>基準。</b>元が取れるのは 2000 × <i>β</i><sub>1</sub> &gt; 10000 ⇔ <i>β</i><sub>1</sub> &gt; <span class="str">5</span>。</p></div>
+<div class="step"><b class="k">3</b><p><b>比べる。</b>区間の上端 4.18 も 5 より下なので、「元が取れない」側に区間全体がある。推定値 3.2 だけでなく、区間で見ても広告の追加は割に合わない、と判断できる。</p></div>
+</div>
+
+<h3><svg class="ic"><use href="#i-target"/></svg>練習</h3>
 <div class="pr">
 <div class="lab"><svg class="ic"><use href="#i-target"/></svg>練習8-1</div>
 <div class="given">窒素肥料1kgあたりの増収量（穀物kg）の95%信頼区間は [10.73, 15.58]。穀物の価格 40円/kg、窒素1kgの追加費用 480円。</div>
 <ol><li>費用を回収するのに必要な増収量はいくつか。区間と比べて何が言えるか。</li></ol>
 <details><summary>答えと解き方</summary><div class="ans">
 <p>増収量 × 40 &gt; 480 ⇔ 増収量 &gt; <span class="str">12kg</span>。区間 [10.73, 15.58] は 12 をまたぐので、推定値が12を超えていても、費用を回収できるかには不確実性が残る。</p>
+</div></details>
+</div>
+<div class="pr">
+<div class="lab"><svg class="ic"><use href="#i-target"/></svg>練習8-2</div>
+<div class="given">大きな標本（<i>n</i> = 900）で、補習1時間あたりの得点の伸びを回帰した。<span class="h"><i>β</i></span><sub>1</sub> = 2.4、se(<span class="h"><i>β</i></span><sub>1</sub>) = 0.3。本当の関係は曲線かもしれないが、<i>n</i> が大きいので正規近似（1.96）を使う。</div>
+<ol>
+<li>約95%信頼区間を求めよ。</li>
+<li>この区間は、何の値を約95%の確率で含むように作ったものか。「条件付き期待値」「線形射影」のどちらかの言葉を使って答えよ。</li>
+<li>学校が「1時間で最低2点伸びるなら補習を続ける」と決めているとき、区間から何が言えるか。</li>
+</ol>
+<details><summary>答えと解き方</summary><div class="ans">
+<p>(1) 2.4 ± 1.96 × 0.3 = 2.4 ± 0.588 → <span class="str">[1.81, 2.99]</span>。</p>
+<p>(2) <span class="str">線形射影の傾き</span>。OLS が推定しているのは、曲線の条件付き期待値に一番よく当てた直線（線形射影）の係数なので、区間もその傾きを含むように作られている。</p>
+<p>(3) 区間 [1.81, 2.99] が基準 2 をまたぐので、「2点以上伸びる」とはまだ言えない（推定値 2.4 は 2 を超えていても）。</p>
 </div></details>
 </div>
 <button class="donebtn" data-done="ch8" aria-pressed="false"><svg class="ic"><use href="#i-check"/></svg><span>第8回を完了にする</span></button>
