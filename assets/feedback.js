@@ -4,7 +4,10 @@
 // 回答は評価専用の Google フォームに送る（誤り報告フォームとは別）。FORM.id が空の間は、評価欄を出さない。
 {
 // フォームの公開 URL の /d/e/ と /viewform の間の文字と、各質問の番号（entry.◯◯）
-const FORM = { id: '', entry: { id: '', volume: '', chapter: '', rating: '', sections: '', reasons: '' } };
+const FORM = {
+  id: '1FAIpQLScTSetAoDE2XfmRpLWo3j1wqROz-VZvL7n602XRFgNuGOlSHw',
+  entry: { id: 1236982940, volume: 898285193, chapter: 949890431, rating: 1932532737, sections: 1368632669, reasons: 979663339 },
+};
 const SAMPLE = !!window.PFT_FEEDBACK_SAMPLE;   // 見本ページ用：送らずに画面だけ動かす
 const LOW = 3;   // この点以下のとき、くわしく聞く
 const WHAT = ['記号が分からない', '式が飛んでいる', '何のためか分からない', 'その他'];
