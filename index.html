@@ -12,9 +12,8 @@
 <body>
 <header class="top hero">
 <div class="wrap">
-<p class="brand">Prep For Tests</p>
-<h1>難しい単位を、<br>高校数学から分かるように。</h1>
-<p class="lead">参考書も問題集もない大学の講義のために、解説と練習問題を作って無料で公開しています。</p>
+<h1>Prep For Tests</h1>
+<p class="lead">参考書や問題集がない、大学の勉強しにくい講義の補助教材を目指して作っています。無料で読めます。</p>
 </div>
 </header>
 
@@ -42,17 +41,27 @@
 
 <section aria-labelledby="about">
 <h2 class="ttl" id="about">どんな教材か</h2>
-<p class="intro">講義の式を、記号の意味からほどいて説明します。たとえば統計の授業に出てくるこの式は、次のように読みます。</p>
-<figure class="read">
-<div class="fx" role="img" aria-label="シグマ割るルートエヌ">
-<span class="lb">1人ずつの点数の<br>ばらつき</span><span class="sy"><i>σ</i></span>
-<span class="bar"></span>
-<span class="lb">調べた人数の<br>ルート</span><span class="sy">√<i>n</i></span>
+<p class="intro">下は「計量経済学I vol.2」の第5回から、実際のページの一部を抜き出したものです。点線の付いた記号を押してみてください。</p>
+<!-- econometrics/vol2/ の #c5-1 から抜粋。元の文を直したら、ここもそろえる -->
+<div class="sample" id="sample">
+<h3>平均をとると、<span style="display:inline-block">ぶれは 1/√<i>n</i> になる</span></h3>
+<p>得点 <span class="gl" role="button" tabindex="0" data-g="y"><i>Y</i><sub>1</sub></span>, …, <span class="gl" role="button" tabindex="0" data-g="y"><i>Y<sub>n</sub></i></span> が独立で、どれも期待値 <span class="gl" role="button" tabindex="0" data-g="mu"><i>μ</i></span>、分散 <span class="gl" role="button" tabindex="0" data-g="s"><i>σ</i></span>² だとします。第0章の計算ルールを順に使うと：</p>
+<p class="goal"><b>この節でやること</b>平均 <span class="gl" role="button" tabindex="0" data-g="yb"><i>Ȳ</i></span> が、標本を取り直すたびにどのくらいぶれるか（分散）を、第0章の計算ルールだけで出す。</p>
+<details><summary><span aria-hidden="true">↩</span> 思い出す：分散の計算ルール</summary><div>Var(<i>a</i> + <i>bY</i>) = <i>b</i>² Var(<i>Y</i>)（定数を足しても散らばりは同じ、<i>b</i> 倍すると分散は <i>b</i>² 倍）　／　<i>A</i>, <i>B</i> が独立なら Var(<i>A</i> ± <i>B</i>) = Var(<i>A</i>) + Var(<i>B</i>)</div></details>
+<ol>
+<li>独立なので、和の分散は足し算：Var(<span class="gl" role="button" tabindex="0" data-g="y"><i>Y</i><sub>1</sub></span> + … + <span class="gl" role="button" tabindex="0" data-g="y"><i>Y<sub>n</sub></i></span>) = <span class="gl" role="button" tabindex="0" data-g="s"><i>σ</i></span>² + … + <span class="gl" role="button" tabindex="0" data-g="s"><i>σ</i></span>² = <span class="gl" role="button" tabindex="0" data-g="n"><i>n</i></span><span class="gl" role="button" tabindex="0" data-g="s"><i>σ</i></span>²。</li>
+<li>平均は和の 1/<span class="gl" role="button" tabindex="0" data-g="n"><i>n</i></span> 倍。定数倍すると分散は二乗倍なので：Var(<span class="gl" role="button" tabindex="0" data-g="yb"><i>Ȳ</i></span>) = (1/<span class="gl" role="button" tabindex="0" data-g="n"><i>n</i></span>)² × <span class="gl" role="button" tabindex="0" data-g="n"><i>n</i></span><span class="gl" role="button" tabindex="0" data-g="s"><i>σ</i></span>² = <span class="gl" role="button" tabindex="0" data-g="s"><i>σ</i></span>²/<span class="gl" role="button" tabindex="0" data-g="n"><i>n</i></span>。</li>
+<li>平方根をとって標準偏差：sd(<span class="gl" role="button" tabindex="0" data-g="yb"><i>Ȳ</i></span>) = <span class="gl" role="button" tabindex="0" data-g="s"><i>σ</i></span>/√<span class="gl" role="button" tabindex="0" data-g="n"><i>n</i></span>。期待値は E[<span class="gl" role="button" tabindex="0" data-g="yb"><i>Ȳ</i></span>] = <span class="gl" role="button" tabindex="0" data-g="mu"><i>μ</i></span> のまま。</li>
+</ol>
+<div class="trap"><b>つまずきポイント：<i>n</i> ではなく √<i>n</i></b>人数を4倍にしても、ぶれ（標準偏差）は 1/4 ではなく 1/2 にしかなりません（√4 = 2）。</div>
+<a class="more" href="econometrics/vol2/#c5-1">このページの続きを読む →</a>
+<div class="gpop" id="gpop" role="status" hidden></div>
 </div>
-<figcaption>これは「平均点が、調べるたびにどれくらいぶれるか」を表す式です。ばらつきが10点で25人を調べたなら、10 ÷ √25 = 2点ほどぶれます。人数を増やすほど、ぶれは小さくなります。</figcaption>
-</figure>
 <ul class="points">
-<li><h3>高校数学から始める</h3><p>記号や用語は、使う前にその場で説明します。</p></li>
+<li><h3>記号の意味をその場で確認できる</h3><p>点線の記号を押すと、読み方と意味が出ます。</p></li>
+<li><h3>難しい式を一つずつ読む</h3><p>途中の計算を省かず、なぜそう変形するのかも書きます。前の内容は「思い出す」で確認できます。</p></li>
+<li><h3>身近な例や図に置きかえる</h3><p>講義の言葉の言い換えで終わらせず、小さな数字の例や図で確かめます。</p></li>
+<li><h3>科目に合わせた所から始める</h3><p>たとえば数学を使う科目なら、高校数学からつなげて説明します。</p></li>
 <li><h3>自分で解けるようにする</h3><p>例題と練習問題は、どれも自作で解説つきです。</p></li>
 <li><h3>テストの区切りで読める</h3><p>講義を数回ずつまとめ、テスト前に見直しやすくしています。</p></li>
 </ul>
@@ -87,6 +96,17 @@
 <div class="wrap">Prep For Tests　非公式・学生作成</div>
 </footer>
 <script>
+{
+// 抜粋の記号をタップすると意味を出す（文は assets/glossary.js と同じ）
+const G={n:['n','エヌ','標本サイズ。集めたデータの個数（人数）。'],mu:['μ','ミュー','母平均（期待値）。母集団で決まっている本当の平均で、ふつうは分からない。'],s:['σ','シグマ','母標準偏差。本当のばらつき。σ² は分散。'],yb:['Ȳ','ワイバー','Y の標本平均。大文字なので「標本を取り直すたびに変わる平均」。'],y:['Yᵢ','ワイ・アイ','i 番目の人の Y。大文字は「まだ観測していない、取り直すたびに変わる値」。i は何番目かを表す番号。']};
+const box=document.getElementById('sample'),pop=document.getElementById('gpop');let on=null;
+const close=()=>{pop.hidden=true;on=null};
+const open=el=>{if(on===el)return close();on=el;const [a,b,c]=G[el.dataset.g];pop.innerHTML=`<b>${a}</b>${b}<p>${c}</p>`;pop.hidden=false;const r=el.getBoundingClientRect(),o=box.getBoundingClientRect();pop.style.top=r.bottom-o.top+8+'px';pop.style.left=Math.max(16,Math.min(r.left-o.left,o.width-pop.offsetWidth-16))+'px'};
+document.addEventListener('click',e=>{const g=e.target.closest('#sample .gl');if(g)open(g);else close()});
+box.addEventListener('keydown',e=>{const g=e.target.closest('.gl');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();open(g)}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+let w=innerWidth;addEventListener('resize',()=>{if(innerWidth!==w){w=innerWidth;close()}});
+}
 document.getElementById('reqform').addEventListener('submit',e=>{e.preventDefault();document.getElementById('reqdone').textContent='これは見本なので、まだ送信されていません。'});
 </script>
 </body>

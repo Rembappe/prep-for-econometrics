@@ -97,8 +97,6 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--ink);outline-offset
 
 /* 1枚目（大学を選ぶページ） */
 .hero{padding:40px 0 32px}
-.brand{font-weight:600;margin:0 0 24px}
-.hero h1{font-size:clamp(26px,5vw,48px)}
 main>section+section{margin-top:80px}
 .ttl{font-size:24px;margin:0 0 24px}
 .intro{color:var(--ink2);max-width:40em;margin:0 0 24px}
@@ -114,11 +112,25 @@ main>section+section{margin-top:80px}
 .uni.soon h3{color:var(--ink2)}
 .uni.soon p{margin-bottom:0}
 a.uni:hover h3{text-decoration:underline;text-underline-offset:4px}
-.read{margin:0;padding:32px;border-radius:16px;background:var(--panel);display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px 48px;align-items:center}
-.fx{display:grid;grid-template-columns:auto 96px;gap:8px 24px;align-items:center;justify-content:center}
-.fx .lb{font-size:14px;line-height:1.6;text-align:right;color:var(--ink2)}
-.fx .sy{font:400 48px/1.2 "Source Serif 4",Georgia,serif;text-align:center}
-.fx .bar{grid-column:2;height:2px;background:var(--ink)}
+/* 教材の抜粋（見た目は assets/volume.css に合わせる） */
+.sample{position:relative;padding:32px;border:1px solid var(--ink);border-radius:16px}
+.sample>h3{font-size:20px;margin:0 0 16px}
+.sample .goal{border:solid var(--line);border-width:1px 0;padding:8px 0;font-size:15px;color:var(--ink2)}
+.sample .goal b{margin-right:16px;color:var(--ink);font-size:13px}
+.sample summary{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:24px;font-size:14px;font-weight:600;color:var(--ink2);cursor:pointer;list-style:none}
+.sample summary::-webkit-details-marker{display:none}
+.sample details>div,.trap{margin-top:8px;padding:16px 24px;border-radius:8px;background:var(--panel);font-size:15px;color:var(--ink2)}
+.sample ol{list-style:none;counter-reset:k;margin:24px 0;padding:0}
+.sample li{position:relative;counter-increment:k;padding-left:40px;margin-bottom:16px}
+.sample li::before{content:counter(k);position:absolute;left:0;top:4px;width:24px;height:24px;border:1px solid var(--ink);border-radius:50%;font-size:13px;font-weight:600;line-height:22px;text-align:center}
+.trap b{display:block;margin-bottom:8px;color:var(--ink);font-size:14px}
+.sample .more{display:inline-flex;align-items:center;min-height:44px;margin-top:16px;text-underline-offset:4px}
+.gl{text-decoration:underline dotted var(--ink3);text-decoration-thickness:1px;text-underline-offset:4px;cursor:help;border-radius:2px}
+.gl:hover,.gl:focus-visible{outline:none;background:var(--line)}
+.gpop{position:absolute;z-index:5;width:288px;max-width:calc(100% - 32px);padding:16px;border:1px solid var(--ink);border-radius:12px;background:var(--bg);font-size:14px;color:var(--ink3);box-shadow:0 8px 24px rgba(0,0,0,.16)}
+.gpop[hidden]{display:none}
+.gpop b{margin-right:16px;font:italic 600 19px "Source Serif 4",Georgia,serif;color:var(--ink)}
+.gpop p{margin:8px 0 0;font-size:15px;color:var(--ink2)}
 .points{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 32px}
 .points h3{font-size:17px}
 .points p{margin:8px 0 0;font-size:15px;color:var(--ink2)}
@@ -134,8 +146,8 @@ a.uni:hover h3{text-decoration:underline;text-underline-offset:4px}
 .req .done{margin:16px 0 0;min-height:32px}
 .notes{padding-top:16px;border-top:1px solid var(--line)}
 @media(max-width:720px){
-.unis,.read,.points{grid-template-columns:minmax(0,1fr)}
-.read{padding:24px}
+.unis,.points{grid-template-columns:minmax(0,1fr)}
+.sample{padding:24px 16px}
 main>section+section{margin-top:64px}
 .hero+main.wrap{padding-top:32px}
 }
