@@ -1,0 +1,6 @@
+// 前のリンクから新しいリンクへ移すだけの Worker の設定（サイト本体の設定は、一つ上の wrangler.jsonc）
+{
+  "name": "prep-for-econometrics",
+  "main": "index.js",
+  "compatibility_date": "2026-12-01"
+}

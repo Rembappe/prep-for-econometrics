@@ -1,6 +1,6 @@
 # Prep For Tests
 
-大学の授業ごとに「解説＋問題集」のページを作って公開する静的サイト（GitHub → Cloudflare Workers で自動公開。URL は https://prep-for-econometrics.flick-tasks.workers.dev 。古い Vercel の URL は vercel.json で転送）。
+大学の授業ごとに「解説＋問題集」のページを作って公開する静的サイト（GitHub → Cloudflare Workers で自動公開。URL は https://prep-for-tests.flick-tasks.workers.dev 。古い Vercel の URL は vercel.json で転送）。
 読者は大学1年生。授業資料から、テスト・演習問題を自力で解けるようになる教材を作る。
 サイトの目的・今の状態・これからの予定・れんとの進め方は `docs/プロジェクトの現状と展望.md` にある。作業を始める前に読む。
 
