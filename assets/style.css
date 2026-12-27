@@ -115,15 +115,22 @@ a.uni:hover h3{text-decoration:underline;text-underline-offset:4px}
 /* 教材の抜粋（見た目は assets/volume.css に合わせる） */
 .sample{position:relative;padding:32px;border:1px solid var(--ink);border-radius:16px}
 .sample>h3{text-wrap:wrap;font-size:20px;margin:0 0 16px}
-.sample .goal{border:solid var(--line);border-width:1px 0;padding:8px 0;font-size:15px;color:var(--ink2)}
-.sample .goal b{margin-right:16px;color:var(--ink);font-size:13px}
-.sample summary{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:24px;font-size:14px;font-weight:600;color:var(--ink2);cursor:pointer;list-style:none}
-.sample summary::-webkit-details-marker{display:none}
-.sample details>div,.trap{margin-top:8px;padding:16px 24px;border-radius:8px;background:var(--panel);font-size:15px;color:var(--ink2)}
-.sample ol{list-style:none;counter-reset:k;margin:24px 0;padding:0}
-.sample li{position:relative;counter-increment:k;padding-left:40px;margin-bottom:16px}
-.sample li::before{content:counter(k);position:absolute;left:0;top:4px;width:24px;height:24px;border:1px solid var(--ink);border-radius:50%;font-size:13px;font-weight:600;line-height:22px;text-align:center}
-.trap b{display:block;margin-bottom:8px;color:var(--ink);font-size:14px}
+.sample{--panel2:light-dark(#e9e9e9,#262626)}
+.sample .eq{padding:16px 24px;border-radius:8px;background:var(--panel);font-size:18px}
+.sample .eq>span{white-space:nowrap}
+.sample sub{line-height:1}
+.sample figure{margin:24px 0}
+.sample svg{display:block;width:100%;height:auto}
+.sample svg text{fill:var(--ink2);font:13px "Klee One",sans-serif;paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.sample svg .b{fill:var(--ink);font-size:15px;font-weight:600}
+.sample .narrow{display:none}
+.sample figcaption{margin-top:8px;font-size:14px;color:var(--ink3)}
+.sample table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.6}
+.sample th,.sample td{padding:8px 0;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.sample th{border-color:var(--ink);font-size:14px;color:var(--ink2)}
+.sample tr>:last-child{padding-left:16px;text-align:right;white-space:nowrap}
+.big{font-size:20px;margin:0 0 8px}
+.intro+.big{margin-top:40px}
 .sample .more{display:inline-flex;align-items:center;min-height:44px;margin-top:16px;text-underline-offset:4px}
 .gl{text-decoration:underline dotted var(--ink3);text-decoration-thickness:1px;text-underline-offset:4px;cursor:help;border-radius:2px}
 .gl:hover,.gl:focus-visible{outline:none;background:var(--line)}
@@ -148,6 +155,9 @@ a.uni:hover h3{text-decoration:underline;text-underline-offset:4px}
 @media(max-width:720px){
 .unis,.points{grid-template-columns:minmax(0,1fr)}
 .sample{padding:24px 16px}
+.sample .wide{display:none}
+.sample .narrow{display:block}
+.sample .eq{padding:16px}
 main>section+section{margin-top:64px}
 .hero+main.wrap{padding-top:32px}
 }
