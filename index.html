@@ -110,8 +110,8 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
 let w=innerWidth;addEventListener('resize',()=>{if(innerWidth!==w){w=innerWidth;close()}});
 }
 {
-// リクエスト欄 → Googleフォーム。id が空の間は送らない
-const FORM={id:'',entry:{university:'',course:'',trouble:'',contact:''}};
+// リクエスト欄 → Googleフォーム「授業のリクエスト」。id が空なら送らない
+const FORM={id:'1FAIpQLSdOCN7KEP-MEZRlrRHtHhL6_wXtOi9OAjKp_9_Ec1n1sthMcg',entry:{university:'1920523838',course:'417253494',trouble:'72484775',contact:'2141006944'}};
 const f=document.getElementById('reqform'),done=document.getElementById('reqdone'),btn=f.querySelector('button');
 f.addEventListener('submit',async e=>{
 e.preventDefault();
