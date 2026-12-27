@@ -10,7 +10,7 @@ const FORM = {
 };
 const SAMPLE = !!window.PFT_FEEDBACK_SAMPLE;   // 見本ページ用：送らずに画面だけ動かす
 const LOW = 3;   // この点以下のとき、くわしく聞く
-const WHAT = ['記号が分からない', '式が飛んでいる', '何をしているのか分からない', '何がしたいのか目的が分からない', 'その他'];
+const WHAT = ['記号が分からない', '式が飛んでいる', '何をしているのか分からない', '何がしたいのか目的が分からない', '説明が難しい', '図や表で見たい', 'その他'];
 const VOL = location.pathname.replace(/index\.html$/, '').replace(/^\/|\/$/g, '');
 const KEY = 'feedback-' + (document.body.dataset.notes || VOL);
 let saved = {};
