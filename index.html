@@ -72,7 +72,7 @@
 <section id="request" aria-labelledby="reqttl">
 <h2 class="ttl" id="reqttl">この授業を作ってほしい</h2>
 <p class="intro">声の多い授業から作っていく予定です。すべての授業は作れないかもしれません。ここではファイルは送れません。</p>
-<!-- 送信先は未接続（見本）。公開する前に、送信先を決めてつなぐ -->
+<!-- 送信先は下の FORM（Googleフォーム「授業のリクエスト」） -->
 <form class="req" id="reqform">
 <label for="r-uni">大学・学部名</label>
 <input id="r-uni" type="text" required maxlength="60" placeholder="例：〇〇大学 経済学部">
@@ -109,7 +109,21 @@ box.addEventListener('keydown',e=>{const g=e.target.closest('.gl');if(g&&(e.key=
 document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
 let w=innerWidth;addEventListener('resize',()=>{if(innerWidth!==w){w=innerWidth;close()}});
 }
-document.getElementById('reqform').addEventListener('submit',e=>{e.preventDefault();document.getElementById('reqdone').textContent='これは見本なので、まだ送信されていません。'});
+{
+// リクエスト欄 → Googleフォーム。id が空の間は送らない
+const FORM={id:'',entry:{university:'',course:'',trouble:'',contact:''}};
+const f=document.getElementById('reqform'),done=document.getElementById('reqdone'),btn=f.querySelector('button');
+f.addEventListener('submit',async e=>{
+e.preventDefault();
+if(!FORM.id){done.textContent='これは見本なので、まだ送信されていません。';return}
+const d=new URLSearchParams();
+for(const k in FORM.entry)d.set('entry.'+FORM.entry[k],document.getElementById({university:'r-uni',course:'r-course',trouble:'r-trouble',contact:'r-contact'}[k]).value.trim());
+btn.disabled=true;done.textContent='送っています…';
+try{await fetch(`https://docs.google.com/forms/d/e/${FORM.id}/formResponse`,{method:'POST',mode:'no-cors',body:d});f.reset();done.textContent='送りました。ありがとうございます。'}
+catch(x){done.textContent='送れませんでした。電波のよい所で、もう一度押してください。'}
+btn.disabled=false;
+});
+}
 </script>
 </body>
 </html>
