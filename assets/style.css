@@ -114,7 +114,7 @@ main>section+section{margin-top:80px}
 a.uni:hover h3{text-decoration:underline;text-underline-offset:4px}
 /* 教材の抜粋（見た目は assets/volume.css に合わせる） */
 .sample{position:relative;padding:32px;border:1px solid var(--ink);border-radius:16px}
-.sample>h3{font-size:20px;margin:0 0 16px}
+.sample>h3{text-wrap:wrap;font-size:20px;margin:0 0 16px}
 .sample .goal{border:solid var(--line);border-width:1px 0;padding:8px 0;font-size:15px;color:var(--ink2)}
 .sample .goal b{margin-right:16px;color:var(--ink);font-size:13px}
 .sample summary{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:24px;font-size:14px;font-weight:600;color:var(--ink2);cursor:pointer;list-style:none}
