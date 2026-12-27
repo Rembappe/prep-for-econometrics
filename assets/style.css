@@ -94,3 +94,70 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--ink);outline-offset
 .news a{color:var(--ink)}
 .news-note{font-size:13px;color:var(--ink3);margin-top:8px}
 @media(max-width:600px){.news li{grid-template-columns:1fr;gap:0}}
+
+/* 1枚目（大学を選ぶページ） */
+.hero{padding:40px 0 32px}
+main>section+section{margin-top:80px}
+.ttl{font-size:24px;margin:0 0 24px}
+.intro{color:var(--ink2);max-width:40em;margin:0 0 24px}
+.unis{display:grid;grid-template-columns:2fr 1fr;gap:16px}
+.uni{display:flex;flex-direction:column;padding:24px;border:1px solid var(--ink);border-radius:16px;text-decoration:none}
+.uni h3{font-size:20px}
+.uni p{margin:8px 0 16px;font-size:15px;color:var(--ink2)}
+.uni .go{margin-top:auto;font-size:15px}
+.uni.open{background:var(--ink);color:var(--bg)}
+.uni.open h3{font-size:28px}
+.uni.open p{color:inherit}
+.uni.soon{border:1px dashed var(--ink3)}
+.uni.soon h3{color:var(--ink2)}
+.uni.soon p{margin-bottom:0}
+a.uni:hover h3{text-decoration:underline;text-underline-offset:4px}
+/* 教材の抜粋（見た目は assets/volume.css に合わせる） */
+.sample{position:relative;padding:32px;border:1px solid var(--ink);border-radius:16px}
+.sample>h3{text-wrap:wrap;font-size:20px;margin:0 0 16px}
+.sample{--panel2:light-dark(#e9e9e9,#262626)}
+.sample .eq{padding:16px 24px;border-radius:8px;background:var(--panel);font-size:18px}
+.sample .eq>span{white-space:nowrap}
+.sample sub{line-height:1}
+.sample figure{margin:24px 0}
+.sample svg{display:block;width:100%;height:auto}
+.sample svg text{fill:var(--ink2);font:13px "Klee One",sans-serif;paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.sample svg .b{fill:var(--ink);font-size:15px;font-weight:600}
+.sample .narrow{display:none}
+.sample figcaption{margin-top:8px;font-size:14px;color:var(--ink3)}
+.sample table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.6}
+.sample th,.sample td{padding:8px 0;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.sample th{border-color:var(--ink);font-size:14px;color:var(--ink2)}
+.sample tr>:last-child{padding-left:16px;text-align:right;white-space:nowrap}
+.big{font-size:20px;margin:0 0 8px}
+.intro+.big{margin-top:40px}
+.sample .more{display:inline-flex;align-items:center;min-height:44px;margin-top:16px;text-underline-offset:4px}
+.gl{text-decoration:underline dotted var(--ink3);text-decoration-thickness:1px;text-underline-offset:4px;cursor:help;border-radius:2px}
+.gl:hover,.gl:focus-visible{outline:none;background:var(--line)}
+.gpop{position:absolute;z-index:5;width:288px;max-width:calc(100% - 32px);padding:16px;border:1px solid var(--ink);border-radius:12px;background:var(--bg);font-size:14px;color:var(--ink3);box-shadow:0 8px 24px rgba(0,0,0,.16)}
+.gpop[hidden]{display:none}
+.gpop b{margin-right:16px;font:italic 600 19px "Source Serif 4",Georgia,serif;color:var(--ink)}
+.gpop p{margin:8px 0 0;font-size:15px;color:var(--ink2)}
+.points{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 32px}
+.points h3{font-size:17px}
+.points p{margin:8px 0 0;font-size:15px;color:var(--ink2)}
+.req{max-width:560px}
+.req label{display:block;margin:0 0 8px;font-weight:600}
+.req label span{font-weight:400;font-size:14px;color:var(--ink2)}
+.req input,.req textarea{display:block;width:100%;min-height:48px;margin:0 0 24px;padding:8px 16px;border:1px solid var(--ink3);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit}
+.req textarea{resize:vertical}
+.req ::placeholder{color:var(--ink3);opacity:1}
+.req :focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.req .help{margin:-16px 0 24px;font-size:14px;color:var(--ink2)}
+.req button{min-height:48px;padding:0 40px;border:0;border-radius:24px;background:var(--ink);color:var(--bg);font:600 16px/1 "Klee One",system-ui,sans-serif;cursor:pointer}
+.req .done{margin:16px 0 0;min-height:32px}
+.notes{padding-top:16px;border-top:1px solid var(--line)}
+@media(max-width:720px){
+.unis,.points{grid-template-columns:minmax(0,1fr)}
+.sample{padding:24px 16px}
+.sample .wide{display:none}
+.sample .narrow{display:block}
+.sample .eq{padding:16px}
+main>section+section{margin-top:64px}
+.hero+main.wrap{padding-top:32px}
+}

@@ -8,78 +8,90 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&family=Source+Serif+4:ital,wght@1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
-<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
-<script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
-<header class="top">
+<header class="top hero">
 <div class="wrap">
 <h1>Prep For Tests</h1>
-<p class="lead">大学の各講義における参考書や問題集にあたるものを作り、使いやすい補助教材を目指しています。</p>
-<p class="note">※このサイトは、私的にテスト勉強のために作った教材を、参考として公開しているものです。実際のテストの出題範囲・傾向・難易度を保証するものではありません。このサイトで勉強した結果（テストの出来や点数など）について作成者は責任を負いかねますので、あくまで一つの学習補助としてお使いください。</p>
-<p class="note">※非公式の資料です。内容の誤りに気づいたら<a href="https://docs.google.com/forms/d/e/1FAIpQLSdwVJ8YQkkqmm0nMkQXGhc0m8_0N110NVN-8zI1FuLh92K8gQ/viewform" target="_blank" rel="noopener">Googleフォーム</a>でお知らせください。</p>
+<p class="lead">参考書や問題集がない、大学の勉強しにくい講義の補助教材を目指して作っています。無料で読めます。</p>
 </div>
 </header>
 
 <main class="wrap">
-<section class="carousel" aria-label="公開中の巻">
-<div class="carousel-head"><p class="sec">公開中の巻</p><div class="ctrl"><button type="button" id="prev" aria-label="前へ">‹</button><button type="button" id="next" aria-label="次へ">›</button></div></div>
-<div class="track" id="track" tabindex="0">
-<!-- 巻を足すときは <a class="slide"> を1つコピーして、記号（.art の中身）・題名・リンク先を書き換える -->
-<a class="slide" href="econometrics/vol1/"><div class="art"><span class="sym">E[<i>Y</i> | <i>X</i>]</span></div><div class="txt"><h3>計量経済学I　vol.1</h3><p>第1〜4回：因果効果、条件付き期待値と線形射影、最小二乗法、正規分布</p></div></a>
-<a class="slide" href="macroeconomics/vol2/"><div class="art"><span class="sym"><i>Y</i> = <i>C</i>+<i>I</i>+<i>G</i></span></div><div class="txt"><h3>マクロ経済学I　vol.2</h3><p>第5〜10回：財政と債務、乗数、IS-LM、AD-AS、インフレ、為替レート</p></div></a>
-<a class="slide" href="econometrics/vol2/"><div class="art"><span class="sym"><i>σ</i>/√<i>n</i></span></div><div class="txt"><h3>計量経済学I　vol.2</h3><p>第5〜9回：標本平均のぶれ、仮説検定、信頼区間、重回帰</p></div></a>
+<section aria-labelledby="choose">
+<h2 class="ttl" id="choose">大学を選ぶ</h2>
+<div class="unis">
+<!-- 大学を足すときは、公開中なら <a class="uni open">、まだなら <div class="uni soon"> をコピーして書き換える -->
+<a class="uni open" href="nagoya/">
+<h3>名古屋大学</h3>
+<p>経済学部：計量経済学I、マクロ経済学I</p>
+<span class="go">教材を見る →</span>
+</a>
+<a class="uni" href="#request">
+<h3>ほかの大学</h3>
+<p>困っている授業を教えてください。</p>
+<span class="go">リクエストする ↓</span>
+</a>
 </div>
-<div class="dots" id="dots" aria-hidden="true"></div>
 </section>
 
-<!-- 更新情報：新しいものを一番上に足し、4つ目以降は消す（最新3つだけ残す） -->
-<section class="news" aria-label="更新情報">
-<p class="sec">更新情報</p>
-<ul>
-<li><time datetime="2026-12-16T12:05+09:00">12/16 12:05</time><span><a href="macroeconomics/vol2/#c9-1">マクロ経済学I vol.2</a>：抜けていた第9回のインフレ期待（期待インフレ率の式と、物価が自己実現的に上がる仕組み）とデフレの要因、物価スライド制、デノミネーションを追加しました。実質金利の定義の式からフィッシャー方程式を導く手順と、テストでどちらの式を使うかも書き足し、練習9-2を追加しています。</span></li>
-<li><time datetime="2026-12-15T21:50+09:00">12/15 21:50</time><span><a href="macroeconomics/vol2/">マクロ経済学I vol.2</a>：各章に「イメージ」を足しました。乗数をお金のリレー、債務の式をカードの残高、金利をお金のレンタル料にたとえるなど、式や用語が実際に何をしているかを図つきで説明しています。投資の判断と円ベースの収益率の練習も追加しました。</span></li>
-<li><time datetime="2026-12-15T21:00+09:00">12/15 21:00</time><span><a href="macroeconomics/vol2/#words">マクロ経済学I vol.2</a>：「用語と概念の整理」を追加しました。第5〜10回の重要語句の意味と取り違えやすい点の表、意味を書く練習、正誤の練習があります。</span></li>
+<section aria-labelledby="about">
+<h2 class="ttl" id="about">どんな教材か</h2>
+<h3 class="big">各講義に対応</h3>
+<p class="intro">授業の流れや講義資料内の練習問題などに合わせて作っています。</p>
+<h3 class="big">教材の例</h3>
+<p class="intro">「計量経済学I vol.2」の第9回の一部です。重回帰分析で、事前テストの点が低い生徒（群0）と高い生徒（群1）の補習時間が同じだったら、得点がどれだけ違うかを説明しています。点線の記号を押すと意味が出ます。</p>
+<!-- econometrics/vol2/ の #c9-4 から抜粋。元の文や図を直したら、ここもそろえる。.narrow はスマホ用に文字を減らして同じ数値で描き直した図 -->
+<div class="sample" id="sample">
+<h3><span class="gl" role="button" tabindex="0" data-g="b2"><i>β</i><sub>2</sub></span>：平均点の差から<span style="display:inline-block">「時間の差のぶん」を引く</span></h3>
+<p class="eq"><span class="gl" role="button" tabindex="0" data-g="b2"><i>β</i><sub>2</sub></span> = <span>(<span class="gl" role="button" tabindex="0" data-g="y1"><i>μ</i><sub><i>Y</i>1</sub></span> − <span class="gl" role="button" tabindex="0" data-g="y0"><i>μ</i><sub><i>Y</i>0</sub></span>)</span> <span>− <span class="gl" role="button" tabindex="0" data-g="b1"><i>β</i><sub>1</sub></span>(<span class="gl" role="button" tabindex="0" data-g="x1"><i>μ</i><sub><i>X</i>1</sub></span> − <span class="gl" role="button" tabindex="0" data-g="x0"><i>μ</i><sub><i>X</i>0</sub></span>)</span></p>
+<p>群の平均点の差には「群が違うこと」と「平均の補習時間が違うこと」の両方の効果が混ざっています。時間の差のぶん <span class="gl" role="button" tabindex="0" data-g="b1"><i>β</i><sub>1</sub></span> × (時間差) を引くと、時間をそろえた群の差が残ります。</p>
+<p>図で読むと：群0の平均の点から群1の平均の点まで（①）は、「線に沿って時間をそろえる移動（②）」と「同じ時間での縦の移動（③）」に分けられます。</p>
+<figure><svg class="wide" viewBox="0 0 720 340" role="img" aria-label="β2 = 平均点の差 − 時間差のぶん を表す図"><defs><marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--ink)"/></marker></defs><line x1="70.0" y1="300.0" x2="690.0" y2="300.0" stroke="var(--ink3)" stroke-width="1"/><line x1="70.0" y1="20.0" x2="70.0" y2="300.0" stroke="var(--ink3)" stroke-width="1"/><text x="380.0" y="330.0" font-size="13" fill="var(--ink2)" text-anchor="middle">補習時間 x</text><text x="60.0" y="24.0" font-size="13" fill="var(--ink2)" text-anchor="end">得点</text><line x1="70.0" y1="264.0" x2="628.0" y2="156.0" stroke="var(--ink3)" stroke-width="2"/><line x1="70.0" y1="132.0" x2="442.0" y2="60.0" stroke="var(--ink)" stroke-width="2"/><text x="624.0" y="178.0" font-size="13" fill="var(--ink2)" text-anchor="end">群0の線</text><text x="448.0" y="64.0" font-size="13" fill="var(--ink2)" text-anchor="start">群1の線</text><line x1="318.0" y1="300.0" x2="318.0" y2="84.0" stroke="var(--line)" stroke-width="1" stroke-dasharray="4 4"/><line x1="442.0" y1="300.0" x2="442.0" y2="192.0" stroke="var(--line)" stroke-width="1" stroke-dasharray="4 4"/><text x="318.0" y="318.0" font-size="13" fill="var(--ink2)" text-anchor="middle">μ<tspan dy="4" font-size="10">X1</tspan><tspan dy="-4"> </tspan></text><text x="442.0" y="318.0" font-size="13" fill="var(--ink2)" text-anchor="middle">μ<tspan dy="4" font-size="10">X0</tspan><tspan dy="-4"> </tspan></text><line x1="438.0" y1="193.0" x2="324.0" y2="214.0" stroke="var(--ink)" stroke-width="3" marker-end="url(#arw)"/><text x="384.0" y="230.0" font-size="13" fill="var(--ink)" text-anchor="start">② 線に沿って時間を μ<tspan dy="4" font-size="10">X1</tspan><tspan dy="-4"> </tspan> にそろえる</text><text x="384.0" y="248.0" font-size="13" fill="var(--ink2)" text-anchor="start">　β₁(μ<tspan dy="4" font-size="10">X1</tspan><tspan dy="-4"> </tspan> − μ<tspan dy="4" font-size="10">X0</tspan><tspan dy="-4"> </tspan>) = 4 × (−2) = −8</text><line x1="306.0" y1="216.0" x2="306.0" y2="88.0" stroke="var(--ink)" stroke-width="3" marker-end="url(#arw)"/><text x="298.0" y="150.0" font-size="15" fill="var(--ink)" text-anchor="end" font-weight="600">③ β₂ = 44</text><text x="298.0" y="168.0" font-size="12" fill="var(--ink2)" text-anchor="end">同じ時間での2本の差</text><line x1="541.2" y1="192.0" x2="541.2" y2="84.0" stroke="var(--ink2)" stroke-width="1.5" stroke-dasharray="5 3" marker-end="url(#arw)"/><line x1="450.0" y1="192.0" x2="547.2" y2="192.0" stroke="var(--line)" stroke-width="1"/><line x1="326.0" y1="84.0" x2="547.2" y2="84.0" stroke="var(--line)" stroke-width="1"/><text x="549.2" y="108.0" font-size="13" fill="var(--ink)" text-anchor="start">① 平均点の差</text><text x="549.2" y="126.0" font-size="13" fill="var(--ink2)" text-anchor="start">μ<tspan dy="4" font-size="10">Y1</tspan><tspan dy="-4"> </tspan> − μ<tspan dy="4" font-size="10">Y0</tspan><tspan dy="-4"> </tspan> = 36</text><rect x="435.0" y="185.0" width="14" height="14" transform="rotate(45 442.0 192.0)" fill="var(--panel2)" stroke="var(--ink)" stroke-width="1.5"/><rect x="311.0" y="77.0" width="14" height="14" transform="rotate(45 318.0 84.0)" fill="var(--panel2)" stroke="var(--ink)" stroke-width="1.5"/><circle cx="318.0" cy="216.0" r="4" fill="var(--ink)" stroke="var(--ink)" stroke-width="1.5"/><text x="454.0" y="212.0" font-size="13" fill="var(--ink)" text-anchor="start">群0の平均 (μ<tspan dy="4" font-size="10">X0</tspan><tspan dy="-4"> </tspan>, μ<tspan dy="4" font-size="10">Y0</tspan><tspan dy="-4"> </tspan>)</text><text x="304.0" y="70.0" font-size="13" fill="var(--ink)" text-anchor="end">群1の平均 (μ<tspan dy="4" font-size="10">X1</tspan><tspan dy="-4"> </tspan>, μ<tspan dy="4" font-size="10">Y1</tspan><tspan dy="-4"> </tspan>)</text></svg><svg class="narrow" viewBox="0 0 320 300" role="img" aria-label="β2 = 平均点の差 − 時間差のぶん を表す図"><defs><marker id="arn" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--ink)"/></marker></defs><line x1="32" y1="270" x2="310" y2="270" stroke="var(--ink3)"/><line x1="32" y1="24" x2="32" y2="270" stroke="var(--ink3)"/><line x1="32" y1="215.0" x2="302" y2="125.0" stroke="var(--ink3)" stroke-width="2"/><line x1="32" y1="105.0" x2="212" y2="45.0" stroke="var(--ink)" stroke-width="2"/><line x1="212" y1="155.0" x2="212" y2="270" stroke="var(--ink3)" stroke-dasharray="3 4" opacity=".6"/><line x1="152" y1="65.0" x2="152" y2="270" stroke="var(--ink3)" stroke-dasharray="3 4" opacity=".6"/><line x1="212" y1="155.0" x2="270" y2="155.0" stroke="var(--ink3)" opacity=".6"/><line x1="152" y1="65.0" x2="270" y2="65.0" stroke="var(--ink3)" opacity=".6"/><line x1="264" y1="155.0" x2="264" y2="67.0" stroke="var(--ink2)" stroke-width="1.5" stroke-dasharray="5 3" marker-end="url(#arn)"/><line x1="207" y1="157.0" x2="158" y2="173.0" stroke="var(--ink)" stroke-width="3" marker-end="url(#arn)"/><line x1="142" y1="178.0" x2="142" y2="69.0" stroke="var(--ink)" stroke-width="3" marker-end="url(#arn)"/><rect x="206" y="149.0" width="12" height="12" transform="rotate(45 212 155.0)" fill="var(--panel2)" stroke="var(--ink)" stroke-width="1.5"/><rect x="146" y="59.0" width="12" height="12" transform="rotate(45 152 65.0)" fill="var(--panel2)" stroke="var(--ink)" stroke-width="1.5"/><circle cx="152" cy="175.0" r="4" fill="var(--ink)"/><text x="134" y="128" class="b" text-anchor="end">③ β₂ = 44</text><text x="164" y="194" class="b">② −8</text><text x="272" y="114" class="b">① 36</text><text x="32" y="14" text-anchor="middle">得点</text><text x="310" y="290" text-anchor="end">補習時間</text><text x="146" y="46" text-anchor="end">群1の平均</text><text x="218" y="172" >群0の平均</text><text x="218" y="40" >群1の線</text><text x="44" y="236" >群0の線</text><text x="152" y="290" text-anchor="middle">4</text><text x="212" y="290" text-anchor="middle">6</text></svg>
+<figcaption>数値例（<i>β</i><sub>1</sub> = 4）で描いた模式図。薄い線が群0、濃い線が群1。黒丸は「群0の線の上で、時間を群1の平均にそろえた点」。</figcaption></figure>
+<table>
+<thead><tr><th>図</th><th>この例</th></tr></thead>
+<tbody>
+<tr><td>① 平均の点どうしの縦の差</td><td>82 − 46 = 36</td></tr>
+<tr><td>② 線に沿って時間をそろえたぶん</td><td>4 × (4 − 6) = −8</td></tr>
+<tr><td>③ 残り＝同じ時間での2本の差</td><td>36 − (−8) = 44</td></tr>
+</tbody></table>
+<a class="more" href="econometrics/vol2/#c9-4">このページの続きを読む →</a>
+<div class="gpop" id="gpop" role="status" hidden></div>
+</div>
+<ul class="points">
+<li><h3>記号の説明つき</h3><p>点線の記号を押すと、読み方と意味が出ます。</p></li>
+<li><h3>途中式を省かない</h3><p>計算を1行ずつ進めて、なぜそうなるかも書いています。</p></li>
+<li><h3>身近な例と図</h3><p>バイト代や買い物など、身近な場面や小さい数字で説明しています。</p></li>
+<li><h3>数学を使う科目は高校数学から</h3><p>たとえば計量経済学は、高校数学からつなげて説明しています。</p></li>
+<li><h3>自分で解けるようにする</h3><p>例題と練習問題に、解き方の解説をつけています。</p></li>
+<li><h3>テストの区切りで読める</h3><p>講義を数回ずつまとめています。テスト前の見直しにも使えます。</p></li>
 </ul>
-<p class="news-note">表示が変わっていない人は、ページを再読み込みしてみてください。</p>
 </section>
 
-<p class="sec">科目</p>
+<section id="request" aria-labelledby="reqttl">
+<h2 class="ttl" id="reqttl">この授業を作ってほしい</h2>
+<p class="intro">声の多い授業から作っていく予定です。すべての授業は作れないかもしれません。ここではファイルは送れません。</p>
+<!-- 送信先は下の FORM（Googleフォーム「授業のリクエスト」） -->
+<form class="req" id="reqform">
+<label for="r-uni">大学・学部名</label>
+<input id="r-uni" type="text" required maxlength="60" placeholder="例：〇〇大学 経済学部">
+<label for="r-course">授業名</label>
+<input id="r-course" type="text" required maxlength="80" placeholder="例：統計学I">
+<label for="r-trouble">困っていること</label>
+<textarea id="r-trouble" rows="4" maxlength="500" placeholder="例：式の意味が分からないまま進んで、練習問題もない"></textarea>
+<label for="r-contact">連絡がつくアカウント名<span>（書かなくても送れます）</span></label>
+<input id="r-contact" type="text" maxlength="60" placeholder="例：Instagram の @〇〇〇、X の @〇〇〇" aria-describedby="r-help">
+<p class="help" id="r-help">教材作りに協力してもよい人だけ書いてください。こちらから連絡することがあります。</p>
+<button type="submit">送る</button>
+<p class="done" id="reqdone" role="status"></p>
+</form>
+</section>
 
-<!-- 科目を足すときは、この <a class="subject"> 〜 </a> を丸ごとコピーして書き換える -->
-<a class="subject" href="econometrics/">
-<div>
-<h2>計量経済学I</h2>
-<p>条件付き期待値、最小二乗法、中心極限定理、仮説検定、信頼区間、重回帰</p>
-</div>
-<span class="go">巻の一覧へ →</span>
-<div class="shelf" aria-hidden="true">
-<span class="spine"><span>vol.1</span><b>第1〜4回</b></span>
-<span class="spine"><span>vol.2</span><b>第5〜9回</b></span>
-</div>
-</a>
-
-<a class="subject" href="macroeconomics/">
-<div>
-<h2>マクロ経済学I</h2>
-<p>財政、乗数、IS-LM、AD-AS、インフレ、為替レート</p>
-</div>
-<span class="go">巻の一覧へ →</span>
-<div class="shelf" aria-hidden="true">
-<span class="spine soon"><span>vol.1</span><b>準備中</b></span>
-<span class="spine"><span>vol.2</span><b>第5〜10回</b></span>
-</div>
-</a>
-
-<p class="sec" style="margin-top:64px">交流</p>
-<a class="subject" href="board/">
-<div>
-<h2>みんなの掲示板</h2>
-<p>科目に関係なく、勉強の相談や教え合いができる場所です。ニックネームで書き込めます。</p>
-</div>
-<span class="go">掲示板へ →</span>
-</a>
-
+<section class="notes" aria-label="注意書き">
+<p class="note">※このサイトは、何から手をつけていいか分かりにくい難しい科目の理解を助ける、参考書のような補助教材を目指しています。実際のテストの出題範囲・傾向・難易度を保証するものではありません。このサイトで勉強した結果（テストの出来や点数など）について作成者は責任を負いかねますので、あくまで一つの学習補助としてお使いください。</p>
+<p class="note">※内容の誤りに気づいたら<a href="https://docs.google.com/forms/d/e/1FAIpQLSdwVJ8YQkkqmm0nMkQXGhc0m8_0N110NVN-8zI1FuLh92K8gQ/viewform" target="_blank" rel="noopener">Googleフォーム</a>でお知らせください。</p>
+</section>
 </main>
 
 <footer>
@@ -87,15 +99,30 @@
 </footer>
 <script>
 {
-const t=document.getElementById('track'),sl=[...t.children],dots=document.getElementById('dots'),pv=document.getElementById('prev'),nx=document.getElementById('next');
-dots.innerHTML=sl.map(()=>'<span></span>').join('');
-const ds=[...dots.children];
-const cur=()=>{const x=t.scrollLeft;let k=0,b=1e9;sl.forEach((s,i)=>{const d=Math.abs(s.offsetLeft-t.offsetLeft-x);if(d<b){b=d;k=i}});return k};
-const car=t.closest('.carousel');const upd=()=>{const one=t.scrollWidth<=t.clientWidth+2;car.classList.toggle('single',one);const k=cur();ds.forEach((d,i)=>d.classList.toggle('on',i===k));pv.disabled=t.scrollLeft<=2;nx.disabled=t.scrollLeft+t.clientWidth>=t.scrollWidth-2};
-const go=k=>{k=Math.max(0,Math.min(sl.length-1,k));t.scrollTo({left:sl[k].offsetLeft-t.offsetLeft,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
-pv.addEventListener('click',()=>go(cur()-1));nx.addEventListener('click',()=>go(cur()+1));
-t.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(cur()+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(cur()-1)}});
-t.addEventListener('scroll',upd,{passive:true});const ro=new ResizeObserver(upd);ro.observe(t);upd();
+// 抜粋の記号をタップすると意味を出す（文は assets/glossary.js をもとに、この抜粋だけで分かるようにした）
+const G={b1:['β₁','ベータワン','同じ群の中で、補習時間が1時間長いと得点がいくつ高いか。2本の線に共通の傾き。'],b2:['β₂','ベータツー','同じ補習時間で、群が違うときの得点の差。'],y1:['μ_Y1','ミュー・ワイワン','群1の得点 Y の平均。'],y0:['μ_Y0','ミュー・ワイゼロ','群0の得点 Y の平均。'],x1:['μ_X1','ミュー・エックスワン','群1の補習時間 X の平均。'],x0:['μ_X0','ミュー・エックスゼロ','群0の補習時間 X の平均。']};
+const box=document.getElementById('sample'),pop=document.getElementById('gpop');let on=null;
+const close=()=>{pop.hidden=true;on=null};
+const open=el=>{if(on===el)return close();on=el;const [,b,c]=G[el.dataset.g];pop.innerHTML=`<b>${el.innerHTML}</b>${b}<p>${c}</p>`;pop.hidden=false;const r=el.getBoundingClientRect(),o=box.getBoundingClientRect();pop.style.top=r.bottom-o.top+8+'px';pop.style.left=Math.max(16,Math.min(r.left-o.left,o.width-pop.offsetWidth-16))+'px'};
+document.addEventListener('click',e=>{const g=e.target.closest('#sample .gl');if(g)open(g);else close()});
+box.addEventListener('keydown',e=>{const g=e.target.closest('.gl');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();open(g)}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+let w=innerWidth;addEventListener('resize',()=>{if(innerWidth!==w){w=innerWidth;close()}});
+}
+{
+// リクエスト欄 → Googleフォーム「授業のリクエスト」。id が空なら送らない
+const FORM={id:'1FAIpQLSdOCN7KEP-MEZRlrRHtHhL6_wXtOi9OAjKp_9_Ec1n1sthMcg',entry:{university:'1920523838',course:'417253494',trouble:'72484775',contact:'2141006944'}};
+const f=document.getElementById('reqform'),done=document.getElementById('reqdone'),btn=f.querySelector('button');
+f.addEventListener('submit',async e=>{
+e.preventDefault();
+if(!FORM.id){done.textContent='これは見本なので、まだ送信されていません。';return}
+const d=new URLSearchParams();
+for(const k in FORM.entry)d.set('entry.'+FORM.entry[k],document.getElementById({university:'r-uni',course:'r-course',trouble:'r-trouble',contact:'r-contact'}[k]).value.trim());
+btn.disabled=true;done.textContent='送っています…';
+try{await fetch(`https://docs.google.com/forms/d/e/${FORM.id}/formResponse`,{method:'POST',mode:'no-cors',body:d});f.reset();done.textContent='送りました。ありがとうございます。'}
+catch(x){done.textContent='送れませんでした。電波のよい所で、もう一度押してください。'}
+btn.disabled=false;
+});
 }
 </script>
 </body>
