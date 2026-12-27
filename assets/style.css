@@ -94,3 +94,48 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--ink);outline-offset
 .news a{color:var(--ink)}
 .news-note{font-size:13px;color:var(--ink3);margin-top:8px}
 @media(max-width:600px){.news li{grid-template-columns:1fr;gap:0}}
+
+/* 1枚目（大学を選ぶページ） */
+.hero{padding:40px 0 32px}
+.brand{font-weight:600;margin:0 0 24px}
+.hero h1{font-size:clamp(26px,5vw,48px)}
+main>section+section{margin-top:80px}
+.ttl{font-size:24px;margin:0 0 24px}
+.intro{color:var(--ink2);max-width:40em;margin:0 0 24px}
+.unis{display:grid;grid-template-columns:2fr 1fr 1fr;gap:16px}
+.uni{display:flex;flex-direction:column;padding:24px;border:1px solid var(--ink);border-radius:16px;text-decoration:none}
+.uni h3{font-size:20px}
+.uni p{margin:8px 0 16px;font-size:15px;color:var(--ink2)}
+.uni .go{margin-top:auto;font-size:15px}
+.uni.open{background:var(--ink);color:var(--bg)}
+.uni.open h3{font-size:28px}
+.uni.open p{color:inherit}
+.uni.soon{border:1px dashed var(--ink3)}
+.uni.soon h3{color:var(--ink2)}
+.uni.soon p{margin-bottom:0}
+a.uni:hover h3{text-decoration:underline;text-underline-offset:4px}
+.read{margin:0;padding:32px;border-radius:16px;background:var(--panel);display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px 48px;align-items:center}
+.fx{display:grid;grid-template-columns:auto 96px;gap:8px 24px;align-items:center;justify-content:center}
+.fx .lb{font-size:14px;line-height:1.6;text-align:right;color:var(--ink2)}
+.fx .sy{font:400 48px/1.2 "Source Serif 4",Georgia,serif;text-align:center}
+.fx .bar{grid-column:2;height:2px;background:var(--ink)}
+.points{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 32px}
+.points h3{font-size:17px}
+.points p{margin:8px 0 0;font-size:15px;color:var(--ink2)}
+.req{max-width:560px}
+.req label{display:block;margin:0 0 8px;font-weight:600}
+.req label span{font-weight:400;font-size:14px;color:var(--ink2)}
+.req input,.req textarea{display:block;width:100%;min-height:48px;margin:0 0 24px;padding:8px 16px;border:1px solid var(--ink3);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit}
+.req textarea{resize:vertical}
+.req ::placeholder{color:var(--ink3);opacity:1}
+.req :focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.req .help{margin:-16px 0 24px;font-size:14px;color:var(--ink2)}
+.req button{min-height:48px;padding:0 40px;border:0;border-radius:24px;background:var(--ink);color:var(--bg);font:600 16px/1 "Klee One",system-ui,sans-serif;cursor:pointer}
+.req .done{margin:16px 0 0;min-height:32px}
+.notes{padding-top:16px;border-top:1px solid var(--line)}
+@media(max-width:720px){
+.unis,.read,.points{grid-template-columns:minmax(0,1fr)}
+.read{padding:24px}
+main>section+section{margin-top:64px}
+.hero+main.wrap{padding-top:32px}
+}

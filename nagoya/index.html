@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>名古屋大学 | Prep For Tests</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&family=Source+Serif+4:ital,wght@1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+<header class="top">
+<div class="wrap">
+<nav class="crumbs" aria-label="現在地"><a href="../">Prep For Tests</a><span aria-hidden="true">›</span><span aria-current="page">名古屋大学</span></nav>
+<h1>名古屋大学</h1>
+<p class="lead">経済学部の講義について、参考書や問題集にあたる教材を公開しています。</p>
+<p class="note">※このサイトは、私的にテスト勉強のために作った教材を、参考として公開しているものです。実際のテストの出題範囲・傾向・難易度を保証するものではありません。このサイトで勉強した結果（テストの出来や点数など）について作成者は責任を負いかねますので、あくまで一つの学習補助としてお使いください。</p>
+<p class="note">※非公式の資料です。内容の誤りに気づいたら<a href="https://docs.google.com/forms/d/e/1FAIpQLSdwVJ8YQkkqmm0nMkQXGhc0m8_0N110NVN-8zI1FuLh92K8gQ/viewform" target="_blank" rel="noopener">Googleフォーム</a>でお知らせください。</p>
+</div>
+</header>
+
+<main class="wrap">
+<section class="carousel" aria-label="公開中の巻">
+<div class="carousel-head"><p class="sec">公開中の巻</p><div class="ctrl"><button type="button" id="prev" aria-label="前へ">‹</button><button type="button" id="next" aria-label="次へ">›</button></div></div>
+<div class="track" id="track" tabindex="0">
+<!-- 巻を足すときは <a class="slide"> を1つコピーして、記号（.art の中身）・題名・リンク先を書き換える -->
+<a class="slide" href="../econometrics/vol1/"><div class="art"><span class="sym">E[<i>Y</i> | <i>X</i>]</span></div><div class="txt"><h3>計量経済学I　vol.1</h3><p>第1〜4回：因果効果、条件付き期待値と線形射影、最小二乗法、正規分布</p></div></a>
+<a class="slide" href="../macroeconomics/vol2/"><div class="art"><span class="sym"><i>Y</i> = <i>C</i>+<i>I</i>+<i>G</i></span></div><div class="txt"><h3>マクロ経済学I　vol.2</h3><p>第5〜10回：財政と債務、乗数、IS-LM、AD-AS、インフレ、為替レート</p></div></a>
+<a class="slide" href="../econometrics/vol2/"><div class="art"><span class="sym"><i>σ</i>/√<i>n</i></span></div><div class="txt"><h3>計量経済学I　vol.2</h3><p>第5〜9回：標本平均のぶれ、仮説検定、信頼区間、重回帰</p></div></a>
+</div>
+<div class="dots" id="dots" aria-hidden="true"></div>
+</section>
+
+<!-- 更新情報：新しいものを一番上に足し、4つ目以降は消す（最新3つだけ残す） -->
+<section class="news" aria-label="更新情報">
+<p class="sec">更新情報</p>
+<ul>
+<li><time datetime="2026-12-16T12:05+09:00">12/16 12:05</time><span><a href="../macroeconomics/vol2/#c9-1">マクロ経済学I vol.2</a>：抜けていた第9回のインフレ期待（期待インフレ率の式と、物価が自己実現的に上がる仕組み）とデフレの要因、物価スライド制、デノミネーションを追加しました。実質金利の定義の式からフィッシャー方程式を導く手順と、テストでどちらの式を使うかも書き足し、練習9-2を追加しています。</span></li>
+<li><time datetime="2026-12-15T21:50+09:00">12/15 21:50</time><span><a href="../macroeconomics/vol2/">マクロ経済学I vol.2</a>：各章に「イメージ」を足しました。乗数をお金のリレー、債務の式をカードの残高、金利をお金のレンタル料にたとえるなど、式や用語が実際に何をしているかを図つきで説明しています。投資の判断と円ベースの収益率の練習も追加しました。</span></li>
+<li><time datetime="2026-12-15T21:00+09:00">12/15 21:00</time><span><a href="../macroeconomics/vol2/#words">マクロ経済学I vol.2</a>：「用語と概念の整理」を追加しました。第5〜10回の重要語句の意味と取り違えやすい点の表、意味を書く練習、正誤の練習があります。</span></li>
+</ul>
+<p class="news-note">表示が変わっていない人は、ページを再読み込みしてみてください。</p>
+</section>
+
+<p class="sec">科目</p>
+
+<!-- 科目を足すときは、この <a class="subject"> 〜 </a> を丸ごとコピーして書き換える -->
+<a class="subject" href="../econometrics/">
+<div>
+<h2>計量経済学I</h2>
+<p>条件付き期待値、最小二乗法、中心極限定理、仮説検定、信頼区間、重回帰</p>
+</div>
+<span class="go">巻の一覧へ →</span>
+<div class="shelf" aria-hidden="true">
+<span class="spine"><span>vol.1</span><b>第1〜4回</b></span>
+<span class="spine"><span>vol.2</span><b>第5〜9回</b></span>
+</div>
+</a>
+
+<a class="subject" href="../macroeconomics/">
+<div>
+<h2>マクロ経済学I</h2>
+<p>財政、乗数、IS-LM、AD-AS、インフレ、為替レート</p>
+</div>
+<span class="go">巻の一覧へ →</span>
+<div class="shelf" aria-hidden="true">
+<span class="spine soon"><span>vol.1</span><b>準備中</b></span>
+<span class="spine"><span>vol.2</span><b>第5〜10回</b></span>
+</div>
+</a>
+
+<p class="sec" style="margin-top:64px">交流</p>
+<a class="subject" href="../board/">
+<div>
+<h2>みんなの掲示板</h2>
+<p>科目に関係なく、勉強の相談や教え合いができる場所です。ニックネームで書き込めます。</p>
+</div>
+<span class="go">掲示板へ →</span>
+</a>
+
+</main>
+
+<footer>
+<div class="wrap">Prep For Tests　非公式・学生作成</div>
+</footer>
+<script>
+{
+const t=document.getElementById('track'),sl=[...t.children],dots=document.getElementById('dots'),pv=document.getElementById('prev'),nx=document.getElementById('next');
+dots.innerHTML=sl.map(()=>'<span></span>').join('');
+const ds=[...dots.children];
+const cur=()=>{const x=t.scrollLeft;let k=0,b=1e9;sl.forEach((s,i)=>{const d=Math.abs(s.offsetLeft-t.offsetLeft-x);if(d<b){b=d;k=i}});return k};
+const car=t.closest('.carousel');const upd=()=>{const one=t.scrollWidth<=t.clientWidth+2;car.classList.toggle('single',one);const k=cur();ds.forEach((d,i)=>d.classList.toggle('on',i===k));pv.disabled=t.scrollLeft<=2;nx.disabled=t.scrollLeft+t.clientWidth>=t.scrollWidth-2};
+const go=k=>{k=Math.max(0,Math.min(sl.length-1,k));t.scrollTo({left:sl[k].offsetLeft-t.offsetLeft,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+pv.addEventListener('click',()=>go(cur()-1));nx.addEventListener('click',()=>go(cur()+1));
+t.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(cur()+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(cur()-1)}});
+t.addEventListener('scroll',upd,{passive:true});const ro=new ResizeObserver(upd);ro.observe(t);upd();
+}
+</script>
+</body>
+</html>
