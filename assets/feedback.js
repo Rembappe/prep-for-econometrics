@@ -1,12 +1,15 @@
 // 章末の「分かりやすさ」評価欄。「完了にする」を押すと、そのボタンの下に出る。
 // 答えなくても完了になる。3以下を選んだ人にだけ「どの節？」「何が？」を聞く。名前は聞かない。
 // 使い方：assets/feedback.css と、このファイルを巻のページに読み込む（完了ボタン .donebtn があれば動く）。
-// 回答は document の 'pft-feedback' イベントで渡す。保存先への送信は、保存先が決まってから足す。
+// 回答は評価専用の Google フォームに送る（誤り報告フォームとは別）。FORM.id が空の間は、評価欄を出さない。
 {
+// フォームの公開 URL の /d/e/ と /viewform の間の文字と、各質問の番号（entry.◯◯）
+const FORM = { id: '', entry: { id: '', volume: '', chapter: '', rating: '', sections: '', reasons: '' } };
+const SAMPLE = !!window.PFT_FEEDBACK_SAMPLE;   // 見本ページ用：送らずに画面だけ動かす
 const LOW = 3;   // この点以下のとき、くわしく聞く
 const WHAT = ['記号が分からない', '式が飛んでいる', '何のためか分からない', 'その他'];
-const VOL = document.body.dataset.notes || location.pathname;
-const KEY = 'feedback-' + VOL;
+const VOL = location.pathname.replace(/index\.html$/, '').replace(/^\/|\/$/g, '');
+const KEY = 'feedback-' + (document.body.dataset.notes || VOL);
 let saved = {};
 try { saved = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch { saved = {}; }
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch {} };
@@ -45,6 +48,14 @@ function options(list, onChange) {
   return box;
 }
 
+// Google フォームは別サイトなので、届いたかどうかは読み取れない。失敗しても読者の画面は止めない
+function submit(d) {
+  if (SAMPLE || !FORM.id) return;
+  const body = new URLSearchParams();
+  for (const [k, n] of Object.entries(FORM.entry)) body.set('entry.' + n, Array.isArray(d[k]) ? d[k].join('、') : String(d[k]));
+  fetch(`https://docs.google.com/forms/d/e/${FORM.id}/formResponse`, { method: 'POST', mode: 'no-cors', keepalive: true, body }).catch(() => {});
+}
+
 function build(btn) {
   const chId = btn.dataset.done, ch = btn.closest('section');
   // 点数を選び直したり、後からくわしく答えたりすると同じ id でもう一度送る。集計では最後の1件を使う
@@ -68,9 +79,15 @@ function build(btn) {
   if (secs.length) more.append(el('p', 'fbq', 'どの節が分かりにくかったですか？'), el('p', 'fbs', 'いくつでも選べます'), where);
   more.append(el('p', 'fbq', '何が分かりにくかったですか？'), el('p', 'fbs', 'いくつでも選べます'), what, send);
 
-  const emit = () => document.dispatchEvent(new CustomEvent('pft-feedback', { detail: {
-    id, volume: VOL, chapter: chId, rating, sections: rating <= LOW ? where.values() : [], reasons: rating <= LOW ? what.values() : [],
-  } }));
+  const toc = document.querySelector(`.toc a[data-s="${chId}"]`);
+  const chName = toc ? toc.textContent.trim() : chId;
+  const emit = () => {
+    const d = {
+      id, volume: VOL, chapter: chName, rating, sections: rating <= LOW ? where.values() : [], reasons: rating <= LOW ? what.values() : [],
+    };
+    submit(d);
+    document.dispatchEvent(new CustomEvent('pft-feedback', { detail: { ...d, chapterId: chId } }));
+  };
   const finish = () => { ask.hidden = true; thanks.hidden = false; thanks.focus({ preventScroll: true }); };
 
   for (let n = 1; n <= 5; n++) {
@@ -101,5 +118,5 @@ function build(btn) {
     }, 0);
   });
 }
-document.querySelectorAll('.donebtn').forEach(build);
+if (FORM.id || SAMPLE) document.querySelectorAll('.donebtn').forEach(build);
 }
