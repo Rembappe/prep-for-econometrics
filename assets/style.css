@@ -100,7 +100,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--ink);outline-offset
 main>section+section{margin-top:80px}
 .ttl{font-size:24px;margin:0 0 24px}
 .intro{color:var(--ink2);max-width:40em;margin:0 0 24px}
-.unis{display:grid;grid-template-columns:2fr 1fr 1fr;gap:16px}
+.unis{display:grid;grid-template-columns:2fr 1fr;gap:16px}
 .uni{display:flex;flex-direction:column;padding:24px;border:1px solid var(--ink);border-radius:16px;text-decoration:none}
 .uni h3{font-size:20px}
 .uni p{margin:8px 0 16px;font-size:15px;color:var(--ink2)}
