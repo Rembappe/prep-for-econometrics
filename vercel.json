@@ -3,7 +3,7 @@
     {
       "src": "/(.*)",
       "status": 307,
-      "headers": { "Location": "https://prep-for-econometrics.flick-tasks.workers.dev/$1" }
+      "headers": { "Location": "https://prep-for-tests.flick-tasks.workers.dev/$1" }
     }
   ]
 }

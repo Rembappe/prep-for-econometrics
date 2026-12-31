@@ -6,6 +6,7 @@
 .dev.vars*
 node_modules
 wrangler.jsonc
+redirect
 worker
 api
 supabase
