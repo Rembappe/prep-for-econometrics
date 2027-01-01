@@ -109,7 +109,7 @@ function build(btn) {
   send.addEventListener('click', () => { emit(); finish(); });
   skip.addEventListener('click', () => { box.hidden = true; });
 
-  ask.append(el('p', 'fbq', 'この章の分かりやすさ'), el('p', 'fbs', '※回答は任意で、匿名で送信されます。'), scale, ends, more, skip);
+  ask.append(el('p', 'fbq', 'この章の分かりやすさ'), el('p', 'fbs', '※回答は任意で、匿名で送信されます。答えなくても、この章は完了になります。'), scale, ends, more, skip);
   box.append(ask, thanks);
   btn.after(box);
 

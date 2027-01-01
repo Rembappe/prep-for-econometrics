@@ -8,7 +8,7 @@ const setNick = v => { try { localStorage.setItem(NICK_KEY, v); } catch {} };
 const ERR = {
   not_configured: '掲示板は準備中です。もうしばらくお待ちください。',
   too_fast: '続けて投稿するときは、30秒ほど空けてください。',
-  daily_limit: '1日に投稿できる回数の上限に達しました。',
+  daily_limit: '1日に投稿できる回数の上限に達しました。明日また投稿してください。',
   empty: '本文を入力してください。',
   too_many_links: 'リンクは1つの投稿に2つまでです。',
   bad_parent: '返信先の投稿が見つかりませんでした。ページを再読み込みしてください。',
