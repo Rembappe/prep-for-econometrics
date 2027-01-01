@@ -1,0 +1,24 @@
+/* 各巻の最初の画面（題名・絵・一文・学習の道筋・この教材について）。全巻で読み込む */
+.cover{display:grid;gap:16px}
+.cover h1 .sub{display:block;font-size:16px;font-weight:400;color:var(--ink2);line-height:1.6;letter-spacing:0;margin-bottom:8px}
+.cover h1 .ln{display:inline-block}
+.cover .lead{margin-top:0}
+.art{display:block;width:100%;max-width:400px;height:auto}
+.art .l{fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.art .s{fill:none;stroke:var(--ink3);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.art .f{fill:var(--panel2);stroke:var(--ink);stroke-width:2;stroke-linejoin:round}
+.art .b{fill:var(--bg);stroke:var(--ink);stroke-width:2;stroke-linejoin:round}
+.art .k{fill:var(--ink);stroke:none}
+.art text{fill:var(--ink2);font:13px "Klee One",sans-serif;stroke:none}
+.taphint{display:flex;align-items:center;gap:8px;margin:0;font-size:14px;color:var(--ink2)}
+.taphint .ic{flex:none}
+.about{margin-top:32px;font-size:14px;color:var(--ink3)}
+.about>p{margin:0;max-width:46em}
+.about summary{min-height:44px;padding:0;border:0;border-radius:0;font-size:14px;font-weight:400;color:var(--ink2);text-decoration:underline;text-underline-offset:4px;background:none}
+.about details[open]>summary{background:none;color:var(--ink)}
+.about .note{margin:0 0 16px}
+@media(min-width:760px){
+.cover{grid-template-columns:minmax(0,1fr) 360px;column-gap:48px;align-items:center}
+.cover .art{grid-column:2;grid-row:1/span 3}
+.cover h1,.cover .lead,.cover .taphint{grid-column:1}
+}

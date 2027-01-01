@@ -19,15 +19,13 @@
 <header class="top">
 <div class="wrap">
 <nav class="crumbs" aria-label="現在地"><a href="../../">Prep For Tests</a><span aria-hidden="true">›</span><a href="../../nagoya/">名古屋大学</a><span aria-hidden="true">›</span><a href="../">{{科目名}}</a><span aria-hidden="true">›</span><span aria-current="page">vol.{{N}}</span></nav>
-<h1>{{科目名}}　{{範囲}}の復習と{{テスト名}}対策</h1>
-<p class="lead">{{目標にする問題}}を自力で解けるようになることを目標にしています。第0章で必要な記号と用語を復習し、各回を解説、例題、練習の順に進めたあと、本番形式の{{問題数}}問に取り組む構成です。</p>
-<p class="note">※このサイトは、何から手をつけていいか分かりにくい難しい科目の理解を助ける、参考書のような補助教材を目指しています。実際のテストの出題範囲・傾向・難易度を保証するものではありません。このサイトで勉強した結果（テストの出来や点数など）について作成者は責任を負いかねますので、あくまで一つの学習補助としてお使いください。</p>
-<p class="note">※非公式・学生作成の資料です。「演習」の問題は、授業の練習問題と同じ型で、数字や設定を変えて当サイトで作ったものです。講義スライドや配布問題そのものは載せていません。内容の誤りに気づいたら<a href="{{誤り報告フォームのURL（科目・巻を入力済み）}}" target="_blank" rel="noopener">Googleフォーム</a>でお知らせください（科目と巻は入力済みです）。</p>
-<div class="meta">
-<span><svg class="ic"><use href="#i-hash"/></svg>点線の下線が付いた記号や用語は、タップ（クリック）すると意味が出ます</span>
-<span><svg class="ic"><use href="#i-alert"/></svg>つまずきやすい所には「ひとこと」を置いています</span>
+<div class="cover">
+<h1><span class="sub">{{科目名}}　vol.{{N}}</span><span class="ln">{{範囲}}の復習と</span><span class="ln">{{テスト名}}対策</span></h1>
+<!-- 表紙の絵：その巻のたとえに出てくる物と、代表的な図を組み合わせた線画。クラスは assets/cover.css の .l .s .f .b .k だけを使う -->
+<svg class="art" viewBox="0 0 360 180" role="img" aria-label="{{絵の説明}}">{{絵}}</svg>
+<p class="lead">{{何の復習から始めるか}}から始めて、{{目標にする問題}}を自力で解けるようになることを目標にした教材です。</p>
+<p class="taphint"><svg class="ic"><use href="#i-hash"/></svg>点線の記号や用語を押すと、意味が出ます。</p>
 </div>
-<!-- 学習の道筋：章ごとに1つ。data-ch は各章 section の id と同じにする。完了チェックの数はここの数で決まる -->
 <nav class="route" aria-label="学習の道筋">
 <div class="st" data-ch="ch0"><a href="#ch0"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">第0章</span><span class="t">記号と前提</span><span class="qq">高校の復習</span></a></div>
 <div class="st" data-ch="ch1"><a href="#ch1"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">第{{回}}回</span><span class="t">{{テーマ}}</span><span class="qq">{{本番の何問目につながるか}}</span></a></div>
@@ -35,6 +33,14 @@
 <div class="st" data-ch="test"><a href="#test"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">本番</span><span class="t">{{本番の問題名}}</span><span class="qq">{{範囲}}</span></a></div>
 </nav>
 <div class="prog"><span id="progTxt">0 / 0 完了</span><span class="bar"><span id="progBar"></span></span></div>
+<div class="about">
+<p>※学生が作った非公式の資料で、テストの範囲や点数を保証するものではありません。</p>
+<details><summary>この教材について</summary>
+<p class="note">第0章で必要な記号と用語を復習し、各回を解説、例題、練習の順に進めたあと、本番形式の{{問題数}}問に取り組みます。{{テストの形式}}つまずきやすい所には「ひとこと」を置いています。</p>
+<p class="note">※このサイトは、何から手をつけていいか分かりにくい難しい科目の理解を助ける、参考書のような補助教材を目指しています。実際のテストの出題範囲・傾向・難易度を保証するものではありません。このサイトで勉強した結果（テストの出来や点数など）について作成者は責任を負いかねますので、あくまで一つの学習補助としてお使いください。</p>
+<p class="note">※非公式・学生作成の資料です。「演習」の問題は、授業の練習問題と同じ型で、数字や設定を変えて当サイトで作ったものです。講義スライドや配布問題そのものは載せていません。内容の誤りに気づいたら<a href="{{誤り報告フォームのURL（科目・巻を入力済み）}}" target="_blank" rel="noopener">Googleフォーム</a>でお知らせください（科目と巻は入力済みです）。</p>
+</details>
+</div>
 </div>
 </header>
 
