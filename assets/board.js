@@ -8,7 +8,7 @@ const setNick = v => { try { localStorage.setItem(NICK_KEY, v); } catch {} };
 const ERR = {
   not_configured: '掲示板は準備中です。もうしばらくお待ちください。',
   too_fast: '続けて投稿するときは、30秒ほど空けてください。',
-  daily_limit: '1日に投稿できる回数の上限に達しました。また明日どうぞ。',
+  daily_limit: '1日に投稿できる回数の上限に達しました。明日また投稿してください。',
   empty: '本文を入力してください。',
   too_many_links: 'リンクは1つの投稿に2つまでです。',
   bad_parent: '返信先の投稿が見つかりませんでした。ページを再読み込みしてください。',
@@ -120,7 +120,7 @@ async function mount(root) {
       posts.filter(p => p.parent_id !== null).forEach(p => (kids[p.parent_id] ||= []).push(p));
       const shown = tops.reduce((n, t) => n + (kids[t.id] || []).length, 0);
       count.textContent = `${tops.length} 件の話題・${shown} 件の返信`;
-      if (!tops.length) { list.replaceChildren(el('p', { class: 'empty', text: 'まだ書き込みはありません。最初の質問をどうぞ。' })); return; }
+      if (!tops.length) { list.replaceChildren(el('p', { class: 'empty', text: 'まだ書き込みはありません。' })); return; }
       list.replaceChildren(...tops.map(t => {
         const rs = (kids[t.id] || []).sort((a, b) => a.created_at.localeCompare(b.created_at));
         return el('div', { class: 'thread' },

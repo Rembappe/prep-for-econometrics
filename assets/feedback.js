@@ -72,15 +72,15 @@ function build(btn) {
   const ends = el('div', 'fbends');
   ends.append(el('span', '', '分かりにくい'), el('span', '', '分かりやすい'));
   const more = el('div', 'fbmore'); more.hidden = true;
-  const skip = el('button', 'fbskip', '答えずに閉じる');
+  const skip = el('button', 'fbskip', '閉じる');
   const thanks = el('p', '', '回答ありがとうございます。教材を直すときの参考にします。');
   thanks.hidden = true; thanks.tabIndex = -1;
 
   const secs = sections(ch);
   const send = el('button', 'fbsend', '送る');
   const where = options(secs, () => {}), what = options(WHAT, () => {});
-  if (secs.length) more.append(el('p', 'fbq', 'どの節が分かりにくかったですか？'), el('p', 'fbs', 'いくつでも選べます'), where);
-  more.append(el('p', 'fbq', '何が分かりにくかったですか？'), el('p', 'fbs', 'いくつでも選べます'), what, send);
+  if (secs.length) more.append(el('p', 'fbq', '分かりにくかった節'), el('p', 'fbs', '複数選択可'), where);
+  more.append(el('p', 'fbq', '分かりにくかった理由'), el('p', 'fbs', '複数選択可'), what, send);
 
   const toc = document.querySelector(`.toc a[data-s="${chId}"]`);
   const chName = toc ? toc.textContent.trim() : chId;
@@ -109,7 +109,7 @@ function build(btn) {
   send.addEventListener('click', () => { emit(); finish(); });
   skip.addEventListener('click', () => { box.hidden = true; });
 
-  ask.append(el('p', 'fbq', 'この章の分かりやすさは？'), el('p', 'fbs', '名前は聞きません。答えなくても完了になっています。'), scale, ends, more, skip);
+  ask.append(el('p', 'fbq', 'この章の分かりやすさ'), el('p', 'fbs', '※回答は任意で、匿名で送信されます。答えなくても、この章は完了になります。'), scale, ends, more, skip);
   box.append(ask, thanks);
   btn.after(box);
 

@@ -20,7 +20,7 @@
 <div class="wrap">
 <nav class="crumbs" aria-label="現在地"><a href="../../">Prep For Tests</a><span aria-hidden="true">›</span><a href="../../nagoya/">名古屋大学</a><span aria-hidden="true">›</span><a href="../">{{科目名}}</a><span aria-hidden="true">›</span><span aria-current="page">vol.{{N}}</span></nav>
 <h1>{{科目名}}　{{範囲}}の復習と{{テスト名}}対策</h1>
-<p class="lead">ゴールは、{{ゴールにする問題}}を自力で解けるようになること。最初の第0章で、この先に出てくる記号と言葉を高校の知識からつなぎ直します。そのあと各回を「解説 → 例題 → 練習」の順で進め、最後に本番形式の問題を解きます。</p>
+<p class="lead">{{目標にする問題}}を自力で解けるようになることを目標にしています。第0章で必要な記号と用語を復習し、各回を解説、例題、練習の順に進めたあと、本番形式の{{問題数}}問に取り組む構成です。</p>
 <p class="note">※このサイトは、何から手をつけていいか分かりにくい難しい科目の理解を助ける、参考書のような補助教材を目指しています。実際のテストの出題範囲・傾向・難易度を保証するものではありません。このサイトで勉強した結果（テストの出来や点数など）について作成者は責任を負いかねますので、あくまで一つの学習補助としてお使いください。</p>
 <p class="note">※非公式・学生作成の資料です。「演習」の問題は、授業の練習問題と同じ型で、数字や設定を変えて当サイトで作ったものです。講義スライドや配布問題そのものは載せていません。内容の誤りに気づいたら<a href="{{誤り報告フォームのURL（科目・巻を入力済み）}}" target="_blank" rel="noopener">Googleフォーム</a>でお知らせください（科目と巻は入力済みです）。</p>
 <div class="meta">
@@ -32,7 +32,7 @@
 <div class="st" data-ch="ch0"><a href="#ch0"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">第0章</span><span class="t">記号と前提</span><span class="qq">高校の復習</span></a></div>
 <div class="st" data-ch="ch1"><a href="#ch1"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">第{{回}}回</span><span class="t">{{テーマ}}</span><span class="qq">{{本番の何問目につながるか}}</span></a></div>
 <!-- 出題されない回は class="st soft" にして qq に「出題なし。概要のみ」 -->
-<div class="st" data-ch="test"><a href="#test"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">本番</span><span class="t">{{本番の問題名}}</span><span class="qq">全問自力で</span></a></div>
+<div class="st" data-ch="test"><a href="#test"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span><span class="n">本番</span><span class="t">{{本番の問題名}}</span><span class="qq">{{範囲}}</span></a></div>
 </nav>
 <div class="prog"><span id="progTxt">0 / 0 完了</span><span class="bar"><span id="progBar"></span></span></div>
 </div>
@@ -52,9 +52,9 @@
 
 <!-- ===================== 第0章：前提と記号 ===================== -->
 <section class="ch" id="ch0">
-<span class="num">第0章　{{何の復習か}}</span>
-<h2>まず記号と言葉をそろえる</h2>
-<div class="tags"><span class="tag k">ここが分かれば後の話が読める</span><span class="tag">目安 {{分}}分</span></div>
+<span class="num">第0章</span>
+<h2>{{何の復習か（例：高校数学と確率の基本）}}</h2>
+<div class="tags"><span class="tag k">{{範囲}}の準備</span><span class="tag">目安 {{分}}分</span></div>
 <p>{{この章の役割を2〜3文}}</p>
 
 <h3 id="s-xxx"><svg class="ic"><use href="#i-book"/></svg>0-1　{{見出し}}</h3>
@@ -74,7 +74,7 @@
 <div class="tags"><span class="tag k">本番 {{問}} に直結</span><span class="tag">目安 {{分}}分</span></div>
 
 <!-- 前提の確認：前の章の内容を使う所には必ず置く。短く言い直し＋移動リンク -->
-<details class="recall"><summary><span aria-hidden="true">↩</span> 思い出す：{{前提の名前}}</summary><div>
+<details class="recall"><summary><span aria-hidden="true">↩</span> 復習：{{前提の名前}}</summary><div>
 <p>{{前提を2〜3文で言い直す。式があれば式も}}</p>
 <p class="go"><a class="jump" href="#s-xxx">第0章 0-1（{{見出し}}）へ移動する →</a></p></div></details>
 
@@ -82,10 +82,10 @@
 <div class="syms"><span>この章の記号</span><a href="#s-xxx">{{記号の名前}}</a></div>
 <!-- 章の最初に「手でできるようにすること」を宣言する。「概要だけでよい」(div.over) は原則使わない。使うのは、れんが省いてよいと認めた極端に難しい証明だけ（指示書 2-13） -->
 <div class="must">
-<h4><svg class="ic"><use href="#i-pen"/></svg>手で計算できるようにする</h4>
+<h4><svg class="ic"><use href="#i-pen"/></svg>到達目標</h4>
 <ol><li>{{本番で使う手順・公式}}</li></ol>
 </div>
-<div class="goal"><b>この節でやること</b>　{{この回で何ができるようになるかを1〜2文}}</div>
+<div class="goal"><b>この節の内容</b>　{{この回で何ができるようになるかを1〜2文}}</div>
 
 <h3><svg class="ic"><use href="#i-book"/></svg>解説</h3>
 <h4 id="c1-1">1. {{小見出し}}</h4>
@@ -131,7 +131,7 @@
 <!-- ===================== まとめ ===================== -->
 <section class="ch" id="sheet">
 <span class="num">まとめ</span>
-<h2>{{公式・用語の一枚まとめ}}</h2>
+<h2>{{公式と用語}}</h2>
 <div class="scroll"><table>
 <thead><tr><th>何を求める</th><th>式・要点</th><th>どこで使う</th></tr></thead>
 <tbody><tr><td>{{}}</td><td>{{}}</td><td>{{}}</td></tr></tbody></table></div>
@@ -148,15 +148,15 @@
 
 <!-- ===================== 補足資料の演習（配布の演習問題がある場合） ===================== -->
 <section class="ch" id="drill">
-<div class="chh"><div><span class="num">演習</span><h2>補足資料の演習問題を解く</h2></div></div>
-<div class="goal"><b>進め方</b>　まず紙に自分で解く。止まったら「思い出す」で前提を確認し、それでも進まなければ「ヒント」、最後に「答えと解き方」で答え合わせ。</div>
+<div class="chh"><div><span class="num">演習</span><h2>補足資料の演習問題</h2></div></div>
+<div class="goal"><b>進め方</b>　まずは紙に自分で解いてみて、分からないときは「復習」で前提を確認し、それでも難しければ「ヒント」を見てください。最後に「答えと解き方」で答え合わせをしてください。</div>
 <nav class="drillnav" aria-label="演習の問題一覧"><a href="#d1-1">{{回}}-1 {{短い名前}}</a></nav>
 <div class="pr" id="d1-1">
 <span class="lab">第{{回}}回 問1　{{問題名}}</span>
 <div class="given">{{問題文は配布資料のまま}}</div>
 <p class="sq"><b>（1）</b>{{小問}}</p>
 <div class="tv"><b>この問題で使う表の値</b>{{必要な表の値・公式をここにまとめる}}</div>
-<details class="recall"><summary><span aria-hidden="true">↩</span> 思い出す：{{前提}}</summary><div><p>{{}}</p><p class="go"><a class="jump" href="#fv-xxx">{{図}}を見る →</a>　<a class="jump" href="#c1-1">{{節}}へ移動する →</a></p></div></details>
+<details class="recall"><summary><span aria-hidden="true">↩</span> 復習：{{前提}}</summary><div><p>{{}}</p><p class="go"><a class="jump" href="#fv-xxx">{{図}}を見る →</a>　<a class="jump" href="#c1-1">{{節}}へ移動する →</a></p></div></details>
 <details class="hint"><summary>ヒント</summary><div class="ans"><p>（1）{{答えは言わずに、最初の一歩}}</p></div></details>
 <details><summary>答えと解き方</summary><div class="ans"><p><b>（1）</b>{{}}</p><div class="eq">{{}}</div></div></details>
 </div>
@@ -166,7 +166,7 @@
 <!-- ===================== 本番（選択式の採点つき） ===================== -->
 <section class="ch" id="test">
 <div class="chh"><div><span class="num">本番</span><h2>{{本番の問題名}}</h2></div></div>
-<p>各問、正しいものをすべて選んで「採点」。採点後に全選択肢の解説が出ます。</p>
+<p>正しいものをすべて選んで「採点」を押すと、全選択肢の解説が表示されます。</p>
 <p class="score" id="totalScore">採点済み 0 問</p>
 <div class="qz" data-q="1">
 <h3>問1</h3>
@@ -183,8 +183,8 @@
 <!-- ===================== 掲示板 ===================== -->
 <section class="ch" id="qa" style="border-bottom:0">
 <span class="num">掲示板</span>
-<h2>この巻の質問・相談</h2>
-<p>この巻の内容で分からなかった所、間違えた理由、ほかの人への回答などを自由に書いてください。ニックネームで投稿できます。科目や巻に関係ない話は<a href="/board/">全体の掲示板</a>へどうぞ。</p>
+<h2>質問・相談</h2>
+<p>この巻の内容で分からなかった所や間違えた理由、ほかの人への回答などを、ニックネームで自由に書き込んでください。科目や巻に関係ない話は<a href="/board/">全体の掲示板</a>にお願いします。</p>
 <!-- data-board の値は api/posts.js の BOARDS にも足す -->
 <section class="board" data-board="{{科目フォルダ}}-vol{{N}}"></section>
 </section>
